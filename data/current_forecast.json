@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 11,
   "status": "official",
-  "updated_at": "2026-11-27 16:28 UTC",
+  "updated_at": "2026-11-29 21:47 UTC",
   "simulations": 12000,
   "model": {
     "native_mean": [
@@ -377,7 +377,7 @@
         ]
       }
     },
-    "playoff_swing_runtime_seconds": 0.014,
+    "playoff_swing_runtime_seconds": 0.008,
     "weekly_sigma": 37.564286332466324,
     "clinching": {
       "method": "score-coupled-clinch-v1-real",
@@ -385,8 +385,8 @@
       "complete": false,
       "unresolved_checks": 5
     },
-    "forecast_runtime_seconds": 4.686,
-    "base_forecast_runtime_seconds": 4.672,
+    "forecast_runtime_seconds": 2.775,
+    "base_forecast_runtime_seconds": 2.767,
     "playoff_swing_matchups": 16
   },
   "conferences": {
@@ -408,19 +408,37 @@
         "pot": 272.8545454545454,
         "off": 110.87272727272726,
         "deff": 122.34545454545454,
-        "wins": 16.779666666666667,
-        "predPct": 76.24791666666665,
+        "wins": 16.728458333333332,
+        "predPct": 75.81533378136201,
         "finish": 1,
         "playoffSeed": "1",
         "odds": "100%",
         "div": "100%",
-        "bye": "98%",
+        "bye": "97%",
         "playoffProbability": 1.0,
         "divisionProbability": 1.0,
-        "byeProbability": 0.9786666666666667,
-        "projectedPoints": 2782.3316746450764,
-        "projectedPPG": 216.9316746450766,
-        "projectedPotentialPoints": 3260.6771161888637,
+        "byeProbability": 0.9655,
+        "seedProbabilities": [
+          0.9655,
+          0.03375,
+          0.00075,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2773.394315103101,
+        "projectedPPG": 207.99431510310134,
+        "projectedPotentialPoints": 3252.566175364669,
         "winDetails": {
           "currentWins": 14.0,
           "matchups": [
@@ -430,9 +448,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
               "opponentAbbr": "GBP",
               "site": "v.",
-              "projectedScore": 217.01229166666667,
-              "opponentProjectedScore": 175.26830833333332,
-              "probability": 0.7796666666666666
+              "projectedScore": 208.07492500000004,
+              "opponentProjectedScore": 174.84810833333336,
+              "probability": 0.7284583333333333
             }
           ],
           "bonusGames": [
@@ -734,19 +752,37 @@
         "pot": 255.4909090909091,
         "off": 122.8,
         "deff": 101.17272727272726,
-        "wins": 11.704625,
-        "predPct": 70.01167114695342,
+        "wins": 11.710583333333334,
+        "predPct": 70.13020833333333,
         "finish": 2,
         "playoffSeed": "2",
         "odds": "100%",
         "div": "92%",
-        "bye": "2%",
+        "bye": "3%",
         "playoffProbability": 1.0,
-        "divisionProbability": 0.9235,
-        "byeProbability": 0.020916666666666667,
-        "projectedPoints": 2684.992737707203,
-        "projectedPPG": 221.29273770720266,
-        "projectedPotentialPoints": 3071.9912534541795,
+        "divisionProbability": 0.9199166666666667,
+        "byeProbability": 0.033916666666666664,
+        "seedProbabilities": [
+          0.033916666666666664,
+          0.7206666666666667,
+          0.23325,
+          0.012166666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2685.786557432916,
+        "projectedPPG": 222.08655743291592,
+        "projectedPotentialPoints": 3072.1467144339804,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -756,16 +792,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
               "opponentAbbr": "NYG",
               "site": "v.",
-              "projectedScore": 220.9545916666667,
-              "opponentProjectedScore": 191.22494166666664,
-              "probability": 0.704875
+              "projectedScore": 221.74803333333332,
+              "opponentProjectedScore": 191.18945833333333,
+              "probability": 0.7107083333333334
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.99975
+              "probability": 0.9998750000000001
             },
             {
               "label": "Regular Season Bonus Game",
@@ -1060,8 +1096,8 @@
         "pot": 265.4909090909091,
         "off": 115.83636363636364,
         "deff": 110.01818181818182,
-        "wins": 11.672583333333334,
-        "predPct": 67.73811603942652,
+        "wins": 11.664,
+        "predPct": 67.81350806451614,
         "finish": 3,
         "playoffSeed": "3",
         "odds": "100%",
@@ -1069,10 +1105,28 @@
         "bye": "0%",
         "playoffProbability": 1.0,
         "divisionProbability": 1.0,
-        "byeProbability": 0.0004166666666666667,
-        "projectedPoints": 2693.2827200037786,
-        "projectedPPG": 208.88272000377867,
-        "projectedPotentialPoints": 3172.345600138616,
+        "byeProbability": 0.0005833333333333334,
+        "seedProbabilities": [
+          0.0005833333333333334,
+          0.24175,
+          0.6603333333333333,
+          0.09733333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2693.234162841173,
+        "projectedPPG": 208.83416284117294,
+        "projectedPotentialPoints": 3172.3914395029715,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -1082,9 +1136,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
               "opponentAbbr": "ARI",
               "site": "@",
-              "projectedScore": 209.09323333333333,
-              "opponentProjectedScore": 184.91580833333336,
-              "probability": 0.672625
+              "projectedScore": 209.044875,
+              "opponentProjectedScore": 185.87841666666668,
+              "probability": 0.6640416666666666
             }
           ],
           "bonusGames": [
@@ -1386,19 +1440,37 @@
         "pot": 261.6181818181819,
         "off": 101.61818181818181,
         "deff": 109.8090909090909,
-        "wins": 11.543875,
-        "predPct": 63.57205421146953,
+        "wins": 11.531291666666666,
+        "predPct": 63.53797043010753,
         "finish": 4,
         "playoffSeed": "4",
         "odds": "100%",
-        "div": "18%",
+        "div": "17%",
         "bye": "0%",
         "playoffProbability": 1.0,
-        "divisionProbability": 0.17525,
+        "divisionProbability": 0.16741666666666666,
         "byeProbability": 0.0,
-        "projectedPoints": 2541.1659622579673,
-        "projectedPPG": 215.4659622579677,
-        "projectedPotentialPoints": 3136.1978396136647,
+        "seedProbabilities": [
+          0.0,
+          0.003833333333333333,
+          0.10566666666666667,
+          0.8574166666666667,
+          0.03308333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2539.2277851466856,
+        "projectedPPG": 213.52778514668591,
+        "projectedPotentialPoints": 3134.5287137585206,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -1408,16 +1480,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
               "opponentAbbr": "CAR",
               "site": "v.",
-              "projectedScore": 215.89705833333335,
-              "opponentProjectedScore": 199.43456666666665,
-              "probability": 0.624875
+              "projectedScore": 213.95835000000002,
+              "opponentProjectedScore": 199.10698333333332,
+              "probability": 0.614
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.919
+              "probability": 0.9172916666666666
             },
             {
               "label": "Regular Season Bonus Game",
@@ -1712,19 +1784,37 @@
         "pot": 237.0818181818182,
         "off": 113.3818181818182,
         "deff": 91.92727272727272,
-        "wins": 12.731791666666666,
-        "predPct": 57.20511872759857,
+        "wins": 12.7505,
+        "predPct": 57.26932123655914,
         "finish": 5,
         "playoffSeed": "5",
         "odds": "100%",
-        "div": "82%",
+        "div": "83%",
         "bye": "0%",
         "playoffProbability": 1.0,
-        "divisionProbability": 0.82475,
+        "divisionProbability": 0.8325833333333333,
         "byeProbability": 0.0,
-        "projectedPoints": 2457.8266322299073,
-        "projectedPPG": 199.42663222990706,
-        "projectedPotentialPoints": 2850.3271356856544,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.03308333333333333,
+          0.8668333333333333,
+          0.09916666666666667,
+          0.0009166666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2457.498217988778,
+        "projectedPPG": 199.09821798877763,
+        "projectedPotentialPoints": 2849.967708858258,
         "winDetails": {
           "currentWins": 10.5,
           "matchups": [
@@ -1734,16 +1824,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
               "opponentAbbr": "NOS",
               "site": "@",
-              "projectedScore": 199.43456666666665,
-              "opponentProjectedScore": 215.89705833333335,
-              "probability": 0.375125
+              "projectedScore": 199.10698333333332,
+              "opponentProjectedScore": 213.95835000000002,
+              "probability": 0.386
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.8567083333333333
+              "probability": 0.8645416666666667
             },
             {
               "label": "Regular Season Bonus Game",
@@ -2038,19 +2128,37 @@
         "pot": 238.80909090909088,
         "off": 94.91818181818181,
         "deff": 103.82727272727271,
-        "wins": 9.444125,
-        "predPct": 52.847614247311824,
+        "wins": 9.401708333333334,
+        "predPct": 52.671494175627245,
         "finish": 6,
         "playoffSeed": "6",
-        "odds": "88%",
+        "odds": "87%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.8810833333333333,
+        "playoffProbability": 0.86625,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2375.7217072917347,
-        "projectedPPG": 189.52170729173463,
-        "projectedPotentialPoints": 2861.593300966618,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.09908333333333333,
+          0.7,
+          0.06716666666666667,
+          0.05491666666666667,
+          0.058833333333333335,
+          0.01925,
+          0.00075,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2371.4126783819565,
+        "projectedPPG": 185.21267838195695,
+        "projectedPotentialPoints": 2858.043120796381,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -2060,21 +2168,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
               "opponentAbbr": "WAS",
               "site": "@",
-              "projectedScore": 189.7271,
-              "opponentProjectedScore": 200.55234166666665,
-              "probability": 0.4197916666666667
+              "projectedScore": 185.41819166666664,
+              "opponentProjectedScore": 198.506875,
+              "probability": 0.40191666666666664
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.12425
+              "probability": 0.11308333333333334
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.9000833333333333
+              "probability": 0.8867083333333333
             }
           ]
         },
@@ -2364,19 +2472,37 @@
         "pot": 234.99090909090907,
         "off": 109.00909090909092,
         "deff": 83.57272727272728,
-        "wins": 8.814166666666667,
-        "predPct": 48.64437724014337,
+        "wins": 8.824916666666667,
+        "predPct": 48.727027329749106,
         "finish": 7,
         "playoffSeed": "7",
         "odds": "50%",
         "div": "8%",
         "bye": "0%",
-        "playoffProbability": 0.4990833333333333,
-        "divisionProbability": 0.0765,
+        "playoffProbability": 0.5006666666666667,
+        "divisionProbability": 0.08008333333333334,
         "byeProbability": 0.0,
-        "projectedPoints": 2309.3505982910647,
-        "projectedPPG": 190.95059829106458,
-        "projectedPotentialPoints": 2821.5292327787765,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0003333333333333333,
+          0.14208333333333334,
+          0.35825,
+          0.07691666666666666,
+          0.14983333333333335,
+          0.17408333333333334,
+          0.08791666666666667,
+          0.010583333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2309.3149541090747,
+        "projectedPPG": 190.91495410907459,
+        "projectedPotentialPoints": 2821.4105540392425,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -2386,21 +2512,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
               "opponentAbbr": "PHI",
               "site": "@",
-              "projectedScore": 191.22494166666664,
-              "opponentProjectedScore": 220.9545916666667,
-              "probability": 0.295125
+              "projectedScore": 191.18945833333333,
+              "opponentProjectedScore": 221.74803333333332,
+              "probability": 0.28929166666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.14104166666666668
+              "probability": 0.14716666666666667
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.378
+              "probability": 0.3884583333333333
             }
           ]
         },
@@ -2690,19 +2816,37 @@
         "pot": 219.9090909090909,
         "off": 97.25454545454545,
         "deff": 97.41818181818184,
-        "wins": 7.083666666666667,
-        "predPct": 48.85862455197133,
+        "wins": 7.105791666666667,
+        "predPct": 48.961816756272405,
         "finish": 8,
         "playoffSeed": "NA",
         "odds": "12%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.11566666666666667,
+        "playoffProbability": 0.11575,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2331.2872316735416,
-        "projectedPPG": 189.8872316735421,
-        "projectedPotentialPoints": 2651.8226736905604,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0006666666666666666,
+          0.042666666666666665,
+          0.07241666666666667,
+          0.3754166666666667,
+          0.2803333333333333,
+          0.16058333333333333,
+          0.06183333333333333,
+          0.006083333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2331.5741348295073,
+        "projectedPPG": 190.17413482950775,
+        "projectedPotentialPoints": 2652.1866359376154,
         "winDetails": {
           "currentWins": 5.5,
           "matchups": [
@@ -2712,21 +2856,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
               "opponentAbbr": "TBB",
               "site": "@",
-              "projectedScore": 190.5237,
-              "opponentProjectedScore": 196.08829166666666,
-              "probability": 0.461
+              "projectedScore": 190.80973333333333,
+              "opponentProjectedScore": 197.167675,
+              "probability": 0.45345833333333335
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.7142083333333333
+              "probability": 0.7294999999999999
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.40845833333333337
+              "probability": 0.4228333333333333
             }
           ]
         },
@@ -3016,8 +3160,8 @@
         "pot": 236.80909090909097,
         "off": 81.17272727272729,
         "deff": 107.41818181818184,
-        "wins": 5.731375,
-        "predPct": 47.99889112903226,
+        "wins": 5.767833333333333,
+        "predPct": 48.15346102150538,
         "finish": 9,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -3026,9 +3170,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2270.7650428000134,
-        "projectedPPG": 196.26504280001313,
-        "projectedPotentialPoints": 2845.790246419285,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3928333333333333,
+          0.2748333333333333,
+          0.19066666666666668,
+          0.11475,
+          0.026916666666666665,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2271.8449919070877,
+        "projectedPPG": 197.3449919070875,
+        "projectedPotentialPoints": 2846.7749544796734,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -3038,21 +3200,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
               "opponentAbbr": "ATL",
               "site": "v.",
-              "projectedScore": 196.08829166666666,
-              "opponentProjectedScore": 190.5237,
-              "probability": 0.539
+              "projectedScore": 197.167675,
+              "opponentProjectedScore": 190.80973333333333,
+              "probability": 0.5465416666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.89425
+              "probability": 0.9054583333333334
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.298125
+              "probability": 0.3158333333333333
             }
           ]
         },
@@ -3342,19 +3504,37 @@
         "pot": 230.6818181818182,
         "off": 89.88181818181819,
         "deff": 98.13636363636364,
-        "wins": 7.523041666666667,
-        "predPct": 46.232381272401426,
+        "wins": 7.504583333333334,
+        "predPct": 46.17349910394265,
         "finish": 10,
         "playoffSeed": "NA",
-        "odds": "9%",
+        "odds": "8%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.08633333333333333,
+        "playoffProbability": 0.08166666666666667,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2254.7159195445875,
-        "projectedPPG": 186.5159195445873,
-        "projectedPotentialPoints": 2770.144093547552,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.015166666666666667,
+          0.0665,
+          0.08775,
+          0.1635,
+          0.2505833333333333,
+          0.3050833333333333,
+          0.11141666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2252.349736266071,
+        "projectedPPG": 184.14973626607065,
+        "projectedPotentialPoints": 2767.8757450689595,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -3364,21 +3544,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
               "opponentAbbr": "LAR",
               "site": "@",
-              "projectedScore": 187.00010833333332,
-              "opponentProjectedScore": 165.98275,
-              "probability": 0.64725
+              "projectedScore": 184.6338666666667,
+              "opponentProjectedScore": 164.17663333333334,
+              "probability": 0.6427916666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.7654583333333334
+              "probability": 0.7579166666666666
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.11033333333333334
+              "probability": 0.103875
             }
           ]
         },
@@ -3668,19 +3848,37 @@
         "pot": 233.9818181818182,
         "off": 81.75454545454545,
         "deff": 105.38181818181819,
-        "wins": 8.590833333333334,
-        "predPct": 44.368974014336914,
+        "wins": 8.607833333333334,
+        "predPct": 44.32872983870968,
         "finish": 11,
         "playoffSeed": "NA",
-        "odds": "42%",
+        "odds": "43%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.4170833333333333,
+        "playoffProbability": 0.43466666666666665,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2259.2078299337854,
-        "projectedPPG": 200.70782993378555,
-        "projectedPotentialPoints": 2818.116932033256,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0009166666666666666,
+          0.43375,
+          0.008333333333333333,
+          0.043,
+          0.10358333333333333,
+          0.20266666666666666,
+          0.19641666666666666,
+          0.01125,
+          8.333333333333333e-05,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2257.1612124095686,
+        "projectedPPG": 198.66121240956852,
+        "projectedPotentialPoints": 2816.700401795252,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -3690,21 +3888,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
               "opponentAbbr": "DAL",
               "site": "v.",
-              "projectedScore": 200.55234166666665,
-              "opponentProjectedScore": 189.7271,
-              "probability": 0.5802083333333333
+              "projectedScore": 198.506875,
+              "opponentProjectedScore": 185.41819166666664,
+              "probability": 0.5980833333333333
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.003416666666666667
+              "probability": 0.003375
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.007208333333333333
+              "probability": 0.006375
             }
           ]
         },
@@ -3994,19 +4192,37 @@
         "pot": 228.87272727272727,
         "off": 76.7909090909091,
         "deff": 106.58181818181819,
-        "wins": 6.654833333333333,
-        "predPct": 42.740132168458786,
+        "wins": 6.636958333333333,
+        "predPct": 42.72325268817204,
         "finish": 12,
         "playoffSeed": "NA",
         "odds": "0%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.00075,
+        "playoffProbability": 0.001,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2208.1236139841476,
-        "projectedPPG": 191.02361398414746,
-        "projectedPotentialPoints": 2754.1146286163726,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001,
+          0.003833333333333333,
+          0.029666666666666668,
+          0.10125,
+          0.2215,
+          0.5779166666666666,
+          0.06158333333333333,
+          0.00325,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2206.461943614331,
+        "projectedPPG": 189.3619436143314,
+        "projectedPotentialPoints": 2752.6001506400758,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -4016,21 +4232,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
               "opponentAbbr": "MIN",
               "site": "v.",
-              "projectedScore": 191.34865,
-              "opponentProjectedScore": 179.12910000000002,
-              "probability": 0.5932083333333333
+              "projectedScore": 189.687125,
+              "opponentProjectedScore": 179.71728333333337,
+              "probability": 0.5754583333333333
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.06133333333333334
+              "probability": 0.061125
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.0002916666666666667
+              "probability": 0.000375
             }
           ]
         },
@@ -4320,8 +4536,8 @@
         "pot": 204.21818181818182,
         "off": 89.50909090909092,
         "deff": 85.46363636363635,
-        "wins": 4.616791666666667,
-        "predPct": 36.801948924731185,
+        "wins": 4.676708333333333,
+        "predPct": 36.85877016129032,
         "finish": 13,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -4330,9 +4546,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2100.172566872945,
-        "projectedPPG": 175.472566872945,
-        "projectedPotentialPoints": 2466.1808945201337,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00525,
+          0.056916666666666664,
+          0.5309166666666667,
+          0.35108333333333336,
+          0.05583333333333333,
+          0.0
+        ],
+        "projectedPoints": 2099.7522155238717,
+        "projectedPPG": 175.05221552387178,
+        "projectedPotentialPoints": 2465.8886337902954,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -4342,16 +4576,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
               "opponentAbbr": "CHI",
               "site": "@",
-              "projectedScore": 175.26830833333332,
-              "opponentProjectedScore": 217.01229166666667,
-              "probability": 0.22033333333333333
+              "projectedScore": 174.84810833333336,
+              "opponentProjectedScore": 208.07492500000004,
+              "probability": 0.2715416666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.39645833333333336
+              "probability": 0.4051666666666667
             },
             {
               "label": "Regular Season Bonus Game",
@@ -4646,8 +4880,8 @@
         "pot": 215.84545454545457,
         "off": 60.77272727272728,
         "deff": 115.80909090909091,
-        "wins": 6.327375,
-        "predPct": 35.36244399641577,
+        "wins": 6.335958333333333,
+        "predPct": 35.504961917562724,
         "finish": 14,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -4656,9 +4890,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2127.3517445075777,
-        "projectedPPG": 184.9517445075779,
-        "projectedPotentialPoints": 2604.790388229268,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00025,
+          0.01375,
+          0.33858333333333335,
+          0.49033333333333334,
+          0.15708333333333332,
+          0.0
+        ],
+        "projectedPoints": 2128.3143663122746,
+        "projectedPPG": 185.91436631227464,
+        "projectedPotentialPoints": 2605.3460093493486,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -4668,9 +4920,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
               "opponentAbbr": "SFO",
               "site": "v.",
-              "projectedScore": 184.91580833333336,
-              "opponentProjectedScore": 209.09323333333333,
-              "probability": 0.327375
+              "projectedScore": 185.87841666666668,
+              "opponentProjectedScore": 209.044875,
+              "probability": 0.33595833333333336
             }
           ],
           "bonusGames": [
@@ -4972,8 +5224,8 @@
         "pot": 206.08181818181814,
         "off": 76.14545454545454,
         "deff": 96.65454545454546,
-        "wins": 3.6323333333333334,
-        "predPct": 32.37615367383512,
+        "wins": 3.633208333333333,
+        "predPct": 32.3544914874552,
         "finish": 15,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -4982,9 +5234,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2066.286296687253,
-        "projectedPPG": 165.48629668725326,
-        "projectedPotentialPoints": 2478.71697769475,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.057666666666666665,
+          0.15525,
+          0.7870833333333334,
+          0.0
+        ],
+        "projectedPoints": 2064.4808627655143,
+        "projectedPPG": 163.6808627655144,
+        "projectedPotentialPoints": 2477.039586619411,
         "winDetails": {
           "currentWins": 3.0,
           "matchups": [
@@ -4994,16 +5264,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
               "opponentAbbr": "SEA",
               "site": "v.",
-              "projectedScore": 165.98275,
-              "opponentProjectedScore": 187.00010833333332,
-              "probability": 0.35275
+              "projectedScore": 164.17663333333334,
+              "opponentProjectedScore": 184.6338666666667,
+              "probability": 0.35720833333333335
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.27958333333333335
+              "probability": 0.276
             },
             {
               "label": "Regular Season Bonus Game",
@@ -5298,8 +5568,8 @@
         "pot": 184.13636363636363,
         "off": 59.77272727272727,
         "deff": 86.98181818181818,
-        "wins": 3.329458333333333,
-        "predPct": 19.540714605734767,
+        "wins": 3.3544583333333335,
+        "predPct": 19.65986783154122,
         "finish": 16,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -5308,9 +5578,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 1793.6557364183404,
-        "projectedPPG": 179.3557364183406,
-        "projectedPotentialPoints": 2250.5473810136223,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "projectedPoints": 1794.2439979593605,
+        "projectedPPG": 179.9439979593606,
+        "projectedPotentialPoints": 2250.6650330289217,
         "winDetails": {
           "currentWins": 2.0,
           "matchups": [
@@ -5320,16 +5608,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
               "opponentAbbr": "DET",
               "site": "@",
-              "projectedScore": 179.12910000000002,
-              "opponentProjectedScore": 191.34865,
-              "probability": 0.40679166666666666
+              "projectedScore": 179.71728333333337,
+              "opponentProjectedScore": 189.687125,
+              "probability": 0.42454166666666665
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.9226666666666667
+              "probability": 0.9299166666666666
             },
             {
               "label": "Regular Season Bonus Game",
@@ -5626,19 +5914,37 @@
         "pot": 277.41818181818184,
         "off": 122.37272727272726,
         "deff": 107.92727272727271,
-        "wins": 14.719875,
-        "predPct": 72.99106182795698,
+        "wins": 14.713833333333334,
+        "predPct": 73.02838261648746,
         "finish": 1,
         "playoffSeed": "1",
         "odds": "100%",
         "div": "100%",
-        "bye": "97%",
+        "bye": "98%",
         "playoffProbability": 1.0,
         "divisionProbability": 1.0,
-        "byeProbability": 0.9730833333333333,
-        "projectedPoints": 2754.2297684494533,
-        "projectedPPG": 220.92976844945355,
-        "projectedPotentialPoints": 3314.3195654316005,
+        "byeProbability": 0.9768333333333333,
+        "seedProbabilities": [
+          0.9768333333333333,
+          0.023166666666666665,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2753.5328128020524,
+        "projectedPPG": 220.23281280205282,
+        "projectedPotentialPoints": 3313.8909272063406,
         "winDetails": {
           "currentWins": 12.0,
           "matchups": [
@@ -5648,9 +5954,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
               "opponentAbbr": "HOU",
               "site": "v.",
-              "projectedScore": 221.17906666666664,
-              "opponentProjectedScore": 189.09575,
-              "probability": 0.7199166666666666
+              "projectedScore": 220.4822166666667,
+              "opponentProjectedScore": 189.18604166666665,
+              "probability": 0.713875
             }
           ],
           "bonusGames": [
@@ -5952,19 +6258,37 @@
         "pot": 248.5,
         "off": 108.32727272727271,
         "deff": 108.43636363636365,
-        "wins": 12.482833333333334,
-        "predPct": 66.6263664874552,
+        "wins": 12.389166666666666,
+        "predPct": 66.35061603942653,
         "finish": 2,
         "playoffSeed": "2",
         "odds": "100%",
-        "div": "65%",
-        "bye": "3%",
+        "div": "60%",
+        "bye": "2%",
         "playoffProbability": 1.0,
-        "divisionProbability": 0.6481666666666667,
-        "byeProbability": 0.026916666666666665,
-        "projectedPoints": 2584.3469287788866,
-        "projectedPPG": 199.9469287788865,
-        "projectedPotentialPoints": 2976.18269116234,
+        "divisionProbability": 0.5995833333333334,
+        "byeProbability": 0.023166666666666665,
+        "seedProbabilities": [
+          0.023166666666666665,
+          0.834,
+          0.14283333333333334,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2578.5076193163827,
+        "projectedPPG": 194.10761931638262,
+        "projectedPotentialPoints": 2970.600499667987,
         "winDetails": {
           "currentWins": 10.5,
           "matchups": [
@@ -5974,16 +6298,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
               "opponentAbbr": "DEN",
               "site": "@",
-              "projectedScore": 199.66610000000003,
-              "opponentProjectedScore": 202.22574166666666,
-              "probability": 0.4844583333333333
+              "projectedScore": 193.82674166666666,
+              "opponentProjectedScore": 202.46113333333335,
+              "probability": 0.43654166666666666
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.498375
+              "probability": 0.452625
             },
             {
               "label": "Regular Season Bonus Game",
@@ -6278,19 +6602,37 @@
         "pot": 252.2545454545455,
         "off": 120.63636363636364,
         "deff": 99.49090909090908,
-        "wins": 11.515541666666667,
-        "predPct": 62.35467069892473,
+        "wins": 11.563458333333333,
+        "predPct": 62.45333781362007,
         "finish": 3,
         "playoffSeed": "3",
         "odds": "100%",
-        "div": "35%",
+        "div": "40%",
         "bye": "0%",
         "playoffProbability": 1.0,
-        "divisionProbability": 0.35183333333333333,
+        "divisionProbability": 0.40041666666666664,
         "byeProbability": 0.0,
-        "projectedPoints": 2624.039288312574,
-        "projectedPPG": 202.63928831257385,
-        "projectedPotentialPoints": 3019.4459495872866,
+        "seedProbabilities": [
+          0.0,
+          0.14283333333333334,
+          0.80475,
+          0.051333333333333335,
+          0.001,
+          8.333333333333333e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2624.274748183364,
+        "projectedPPG": 202.87474818336386,
+        "projectedPotentialPoints": 3019.752667671895,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -6300,9 +6642,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
               "opponentAbbr": "LVR",
               "site": "v.",
-              "projectedScore": 202.22574166666666,
-              "opponentProjectedScore": 199.66610000000003,
-              "probability": 0.5155416666666667
+              "projectedScore": 202.46113333333335,
+              "opponentProjectedScore": 193.82674166666666,
+              "probability": 0.5634583333333333
             }
           ],
           "bonusGames": [
@@ -6604,8 +6946,8 @@
         "pot": 248.13636363636368,
         "off": 114.9909090909091,
         "deff": 94.9818181818182,
-        "wins": 10.588791666666667,
-        "predPct": 56.89892473118279,
+        "wins": 10.603625,
+        "predPct": 57.04450044802868,
         "finish": 4,
         "playoffSeed": "4",
         "odds": "100%",
@@ -6614,9 +6956,27 @@
         "playoffProbability": 1.0,
         "divisionProbability": 1.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2516.697624002928,
-        "projectedPPG": 206.9976240029284,
-        "projectedPotentialPoints": 2980.1675044445924,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.050916666666666666,
+          0.6906666666666667,
+          0.16691666666666666,
+          0.0755,
+          0.016,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2517.768477790944,
+        "projectedPPG": 208.06847779094403,
+        "projectedPotentialPoints": 2981.2892592965245,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -6626,9 +6986,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
               "opponentAbbr": "CLE",
               "site": "@",
-              "projectedScore": 207.72565833333337,
-              "opponentProjectedScore": 194.63231666666664,
-              "probability": 0.589
+              "projectedScore": 208.79692499999996,
+              "opponentProjectedScore": 193.80384166666667,
+              "probability": 0.603875
             }
           ],
           "bonusGames": [
@@ -6640,7 +7000,7 @@
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.9997916666666667
+              "probability": 0.99975
             }
           ]
         },
@@ -6930,19 +7290,37 @@
         "pot": 228.9090909090909,
         "off": 100.5,
         "deff": 95.5090909090909,
-        "wins": 10.231875,
-        "predPct": 53.62199820788531,
+        "wins": 10.240208333333333,
+        "predPct": 53.71247759856631,
         "finish": 5,
         "playoffSeed": "5",
         "odds": "96%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.959,
+        "playoffProbability": 0.9585,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2345.3107912729834,
-        "projectedPPG": 189.21079127298344,
-        "projectedPotentialPoints": 2751.031679915276,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0004166666666666667,
+          0.13125,
+          0.31708333333333333,
+          0.30683333333333335,
+          0.20291666666666666,
+          0.009833333333333333,
+          0.01475,
+          0.015416666666666667,
+          0.0015,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2345.4011692771082,
+        "projectedPPG": 189.30116927710844,
+        "projectedPotentialPoints": 2750.903154484191,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -6952,9 +7330,9 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
               "opponentAbbr": "JAC",
               "site": "@",
-              "projectedScore": 189.09575,
-              "opponentProjectedScore": 221.17906666666664,
-              "probability": 0.28008333333333335
+              "projectedScore": 189.18604166666665,
+              "opponentProjectedScore": 220.4822166666667,
+              "probability": 0.286125
             }
           ],
           "bonusGames": [
@@ -6966,7 +7344,7 @@
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.9517916666666666
+              "probability": 0.9540833333333333
             }
           ]
         },
@@ -7256,19 +7634,37 @@
         "pot": 236.65454545454548,
         "off": 74.6,
         "deff": 122.81818181818181,
-        "wins": 9.544166666666667,
-        "predPct": 51.37466397849463,
+        "wins": 9.579333333333333,
+        "predPct": 51.46370967741936,
         "finish": 6,
         "playoffSeed": "6",
-        "odds": "61%",
+        "odds": "63%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.6075833333333334,
+        "playoffProbability": 0.6275,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2354.7266028672243,
-        "projectedPPG": 183.12660286722422,
-        "projectedPotentialPoints": 2831.8354170162684,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.029583333333333333,
+          0.15533333333333332,
+          0.22425,
+          0.21833333333333332,
+          0.014583333333333334,
+          0.1025,
+          0.19225,
+          0.058583333333333334,
+          0.0045,
+          8.333333333333333e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2354.8440725806945,
+        "projectedPPG": 183.2440725806944,
+        "projectedPotentialPoints": 2831.8440948611533,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -7278,21 +7674,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
               "opponentAbbr": "KCC",
               "site": "@",
-              "projectedScore": 182.9148833333333,
-              "opponentProjectedScore": 195.9689,
-              "probability": 0.40191666666666664
+              "projectedScore": 183.03263333333334,
+              "opponentProjectedScore": 194.85716666666667,
+              "probability": 0.41229166666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.40891666666666665
+              "probability": 0.4259583333333333
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.7333333333333334
+              "probability": 0.7410833333333333
             }
           ]
         },
@@ -7582,19 +7978,37 @@
         "pot": 238.34545454545452,
         "off": 92.2818181818182,
         "deff": 101.75454545454546,
-        "wins": 9.575166666666666,
-        "predPct": 49.6193100358423,
+        "wins": 9.526916666666667,
+        "predPct": 49.5487791218638,
         "finish": 7,
         "playoffSeed": "7",
-        "odds": "67%",
-        "div": "60%",
+        "odds": "65%",
+        "div": "58%",
         "bye": "0%",
-        "playoffProbability": 0.6660833333333334,
-        "divisionProbability": 0.60375,
+        "playoffProbability": 0.6455833333333333,
+        "divisionProbability": 0.58175,
         "byeProbability": 0.0,
-        "projectedPoints": 2321.5590581565657,
-        "projectedPPG": 187.15905815656612,
-        "projectedPotentialPoints": 2854.6165077197284,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0025833333333333333,
+          0.03825,
+          0.13541666666666666,
+          0.4693333333333333,
+          0.0025833333333333333,
+          0.025166666666666667,
+          0.15475,
+          0.13758333333333334,
+          0.03216666666666667,
+          0.0021666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2319.035964959767,
+        "projectedPPG": 184.63596495976762,
+        "projectedPotentialPoints": 2852.5782344754866,
         "winDetails": {
           "currentWins": 8.5,
           "matchups": [
@@ -7604,21 +8018,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
               "opponentAbbr": "NEP",
               "site": "v.",
-              "projectedScore": 187.41748333333337,
-              "opponentProjectedScore": 180.89605833333334,
-              "probability": 0.547625
+              "projectedScore": 184.895,
+              "opponentProjectedScore": 182.8982583333333,
+              "probability": 0.5147083333333333
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.029375
+              "probability": 0.028333333333333335
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.4981666666666667
+              "probability": 0.483875
             }
           ]
         },
@@ -7908,19 +8322,37 @@
         "pot": 229.23636363636362,
         "off": 87.13636363636364,
         "deff": 114.68181818181819,
-        "wins": 8.156208333333334,
-        "predPct": 53.85553315412186,
+        "wins": 8.031666666666666,
+        "predPct": 53.41475134408602,
         "finish": 8,
         "playoffSeed": "NA",
-        "odds": "25%",
-        "div": "14%",
+        "odds": "21%",
+        "div": "12%",
         "bye": "0%",
-        "playoffProbability": 0.24575,
-        "divisionProbability": 0.13908333333333334,
+        "playoffProbability": 0.2075,
+        "divisionProbability": 0.12391666666666666,
         "byeProbability": 0.0,
-        "projectedPoints": 2402.068040152708,
-        "projectedPPG": 182.0680401527075,
-        "projectedPotentialPoints": 2747.514868232654,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0010833333333333333,
+          0.0515,
+          0.09783333333333333,
+          0.04641666666666667,
+          0.010666666666666666,
+          0.47675,
+          0.27291666666666664,
+          0.042,
+          0.0008333333333333334,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2393.2241409513313,
+        "projectedPPG": 173.2241409513307,
+        "projectedPotentialPoints": 2739.1405829303435,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -7930,21 +8362,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
               "opponentAbbr": "NYJ",
               "site": "v.",
-              "projectedScore": 182.00001666666668,
-              "opponentProjectedScore": 199.32254166666667,
-              "probability": 0.370875
+              "projectedScore": 173.15575833333335,
+              "opponentProjectedScore": 198.96353333333332,
+              "probability": 0.3114166666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.8085833333333333
+              "probability": 0.75225
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.97675
+              "probability": 0.968
             }
           ]
         },
@@ -8234,19 +8666,37 @@
         "pot": 234.4818181818182,
         "off": 93.05454545454546,
         "deff": 107.18181818181819,
-        "wins": 8.861083333333333,
-        "predPct": 52.1055891577061,
+        "wins": 8.937208333333333,
+        "predPct": 52.17198700716846,
         "finish": 9,
         "playoffSeed": "NA",
-        "odds": "48%",
-        "div": "26%",
+        "odds": "52%",
+        "div": "29%",
         "bye": "0%",
-        "playoffProbability": 0.4816666666666667,
-        "divisionProbability": 0.25716666666666665,
+        "playoffProbability": 0.5194166666666666,
+        "divisionProbability": 0.29433333333333334,
         "byeProbability": 0.0,
-        "projectedPoints": 2402.4714835467935,
-        "projectedPPG": 199.8714835467937,
-        "projectedPotentialPoints": 2822.0067436789113,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.04175,
+          0.21325,
+          0.19783333333333333,
+          0.06658333333333333,
+          0.10925,
+          0.18266666666666667,
+          0.15366666666666667,
+          0.0335,
+          0.0015,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2402.113116521494,
+        "projectedPPG": 199.5131165214937,
+        "projectedPotentialPoints": 2821.8310315154777,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [
@@ -8256,21 +8706,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
               "opponentAbbr": "MIA",
               "site": "@",
-              "projectedScore": 199.32254166666667,
-              "opponentProjectedScore": 182.00001666666668,
-              "probability": 0.629125
+              "projectedScore": 198.96353333333332,
+              "opponentProjectedScore": 173.15575833333335,
+              "probability": 0.6885833333333333
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.3977916666666667
+              "probability": 0.40975
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.8341666666666667
+              "probability": 0.8388749999999999
             }
           ]
         },
@@ -8560,19 +9010,37 @@
         "pot": 223.78181818181818,
         "off": 103.89999999999999,
         "deff": 90.44545454545455,
-        "wins": 7.213541666666667,
-        "predPct": 51.51525537634408,
+        "wins": 7.184125,
+        "predPct": 51.46477374551971,
         "finish": 10,
         "playoffSeed": "NA",
         "odds": "3%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.02925,
+        "playoffProbability": 0.029333333333333333,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2331.9073006628755,
-        "projectedPPG": 194.1073006628752,
-        "projectedPotentialPoints": 2698.5236090113044,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0013333333333333333,
+          0.010333333333333333,
+          0.013583333333333333,
+          0.004083333333333333,
+          0.3785,
+          0.3264166666666667,
+          0.2035,
+          0.05708333333333333,
+          0.005083333333333333,
+          8.333333333333333e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2329.6912111647803,
+        "projectedPPG": 191.89121116478015,
+        "projectedPotentialPoints": 2697.1477374857427,
         "winDetails": {
           "currentWins": 5.5,
           "matchups": [
@@ -8582,21 +9050,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
               "opponentAbbr": "IND",
               "site": "v.",
-              "projectedScore": 194.41488333333334,
-              "opponentProjectedScore": 186.63405,
-              "probability": 0.5519583333333333
+              "projectedScore": 192.19885000000002,
+              "opponentProjectedScore": 185.7942,
+              "probability": 0.542
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.4159166666666667
+              "probability": 0.4076666666666667
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.7456666666666666
+              "probability": 0.7344583333333333
             }
           ]
         },
@@ -8886,8 +9354,8 @@
         "pot": 223.14545454545458,
         "off": 98.75454545454545,
         "deff": 91.00909090909092,
-        "wins": 5.439416666666666,
-        "predPct": 46.63922491039427,
+        "wins": 5.431541666666667,
+        "predPct": 46.65627240143369,
         "finish": 11,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -8896,9 +9364,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2283.121440257583,
-        "projectedPPG": 195.72144025758263,
-        "projectedPotentialPoints": 2693.592798771244,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.008416666666666666,
+          0.06925,
+          0.18591666666666667,
+          0.417,
+          0.23716666666666666,
+          0.08033333333333334,
+          0.0019166666666666666,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2282.009123184563,
+        "projectedPPG": 194.60912318456295,
+        "projectedPotentialPoints": 2692.9279362654033,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -8908,21 +9394,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
               "opponentAbbr": "LAC",
               "site": "v.",
-              "projectedScore": 195.9689,
-              "opponentProjectedScore": 182.9148833333333,
-              "probability": 0.5980833333333333
+              "projectedScore": 194.85716666666667,
+              "opponentProjectedScore": 183.03263333333334,
+              "probability": 0.5877083333333334
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.70025
+              "probability": 0.7047916666666666
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.14108333333333334
+              "probability": 0.13904166666666667
             }
           ]
         },
@@ -9212,8 +9698,8 @@
         "pot": 214.39999999999998,
         "off": 91.43636363636362,
         "deff": 94.7818181818182,
-        "wins": 5.557625,
-        "predPct": 44.3236335125448,
+        "wins": 5.570416666666667,
+        "predPct": 44.354401881720435,
         "finish": 12,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -9222,9 +9708,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2235.264419952461,
-        "projectedPPG": 186.8644199524611,
-        "projectedPotentialPoints": 2588.308480170522,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.333333333333333e-05,
+          0.006333333333333333,
+          0.04958333333333333,
+          0.20425,
+          0.39916666666666667,
+          0.3035,
+          0.037083333333333336,
+          0.0,
+          0.0
+        ],
+        "projectedPoints": 2234.423996737871,
+        "projectedPPG": 186.02399673787113,
+        "projectedPotentialPoints": 2587.0297218968612,
         "winDetails": {
           "currentWins": 5.0,
           "matchups": [
@@ -9234,21 +9738,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
               "opponentAbbr": "TEN",
               "site": "@",
-              "projectedScore": 186.63405,
-              "opponentProjectedScore": 194.41488333333334,
-              "probability": 0.44804166666666667
+              "projectedScore": 185.7942,
+              "opponentProjectedScore": 192.19885000000002,
+              "probability": 0.458
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.09316666666666666
+              "probability": 0.09625
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.016416666666666666
+              "probability": 0.016166666666666666
             }
           ]
         },
@@ -9538,19 +10042,37 @@
         "pot": 224.9090909090909,
         "off": 86.36363636363636,
         "deff": 98.06363636363636,
-        "wins": 7.5865833333333335,
-        "predPct": 42.67772177419354,
+        "wins": 7.5765416666666665,
+        "predPct": 42.71215277777778,
         "finish": 13,
         "playoffSeed": "NA",
         "odds": "1%",
         "div": "0%",
         "bye": "0%",
-        "playoffProbability": 0.010666666666666666,
+        "playoffProbability": 0.012166666666666666,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2224.0254968429367,
-        "projectedPPG": 195.3254968429369,
-        "projectedPotentialPoints": 2713.3686506774175,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.333333333333333e-05,
+          0.012083333333333333,
+          0.0,
+          0.0,
+          0.002916666666666667,
+          0.08866666666666667,
+          0.29241666666666666,
+          0.47191666666666665,
+          0.12758333333333333,
+          0.004333333333333333,
+          0.0
+        ],
+        "projectedPoints": 2223.197759967443,
+        "projectedPPG": 194.49775996744287,
+        "projectedPotentialPoints": 2712.503737105452,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [
@@ -9560,21 +10082,21 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
               "opponentAbbr": "BAL",
               "site": "v.",
-              "projectedScore": 194.63231666666664,
-              "opponentProjectedScore": 207.72565833333337,
-              "probability": 0.411
+              "projectedScore": 193.80384166666667,
+              "opponentProjectedScore": 208.79692499999996,
+              "probability": 0.396125
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.17520833333333333
+              "probability": 0.18016666666666667
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "probability": 0.000375
+              "probability": 0.00025
             }
           ]
         },
@@ -9864,8 +10386,8 @@
         "pot": 223.1545454545454,
         "off": 81.42727272727274,
         "deff": 99.73636363636363,
-        "wins": 5.804791666666667,
-        "predPct": 38.46199596774193,
+        "wins": 5.8697083333333335,
+        "predPct": 38.66444892473118,
         "finish": 14,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -9874,9 +10396,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2173.3554923930988,
-        "projectedPPG": 180.55549239309903,
-        "projectedPotentialPoints": 2681.887634081751,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001,
+          0.028,
+          0.136,
+          0.6724166666666667,
+          0.15925,
+          0.0033333333333333335
+        ],
+        "projectedPoints": 2175.3574386796804,
+        "projectedPPG": 182.5574386796804,
+        "projectedPotentialPoints": 2683.6097253448697,
         "winDetails": {
           "currentWins": 5.0,
           "matchups": [
@@ -9886,16 +10426,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
               "opponentAbbr": "BUF",
               "site": "@",
-              "projectedScore": 180.89605833333334,
-              "opponentProjectedScore": 187.41748333333337,
-              "probability": 0.452375
+              "projectedScore": 182.8982583333333,
+              "opponentProjectedScore": 184.895,
+              "probability": 0.4852916666666667
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.35241666666666666
+              "probability": 0.3844166666666667
             },
             {
               "label": "Regular Season Bonus Game",
@@ -10190,8 +10730,8 @@
         "pot": 210.9272727272727,
         "off": 67.87272727272727,
         "deff": 99.16363636363636,
-        "wins": 3.487041666666667,
-        "predPct": 34.83552867383513,
+        "wins": 3.5377083333333332,
+        "predPct": 34.97353270609319,
         "finish": 15,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -10200,9 +10740,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2013.476957463916,
-        "projectedPPG": 176.0769574639159,
-        "projectedPotentialPoints": 2543.1783162175607,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005916666666666666,
+          0.1545,
+          0.6756666666666666,
+          0.16391666666666665
+        ],
+        "projectedPoints": 2014.4101046521378,
+        "projectedPPG": 177.01010465213776,
+        "projectedPotentialPoints": 2544.255550034108,
         "winDetails": {
           "currentWins": 3.0,
           "matchups": [
@@ -10212,16 +10770,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
               "opponentAbbr": "CIN",
               "site": "@",
-              "projectedScore": 176.03975833333334,
-              "opponentProjectedScore": 184.16351666666668,
-              "probability": 0.44516666666666665
+              "projectedScore": 176.97214999999997,
+              "opponentProjectedScore": 178.51557499999998,
+              "probability": 0.490375
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 0.041875
+              "probability": 0.04733333333333333
             },
             {
               "label": "Regular Season Bonus Game",
@@ -10516,8 +11074,8 @@
         "pot": 207.5909090909091,
         "off": 80.88181818181819,
         "deff": 95.76363636363637,
-        "wins": 5.054916666666666,
-        "predPct": 31.551388888888887,
+        "wins": 5.00975,
+        "predPct": 31.302161738351252,
         "finish": 16,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -10526,9 +11084,27 @@
         "playoffProbability": 0.0,
         "divisionProbability": 0.0,
         "byeProbability": 0.0,
-        "projectedPoints": 2127.980540524382,
-        "projectedPPG": 184.88054052438173,
-        "projectedPotentialPoints": 2511.926195820053,
+        "seedProbabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0065,
+          0.16075,
+          0.83275
+        ],
+        "projectedPoints": 2122.332183460017,
+        "projectedPPG": 179.23218346001676,
+        "projectedPotentialPoints": 2506.8701642600836,
         "winDetails": {
           "currentWins": 4.5,
           "matchups": [
@@ -10538,16 +11114,16 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
               "opponentAbbr": "PIT",
               "site": "v.",
-              "projectedScore": 184.16351666666668,
-              "opponentProjectedScore": 176.03975833333334,
-              "probability": 0.5548333333333333
+              "projectedScore": 178.51557499999998,
+              "opponentProjectedScore": 176.97214999999997,
+              "probability": 0.509625
             }
           ],
           "bonusGames": [
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "probability": 8.333333333333333e-05
+              "probability": 0.000125
             },
             {
               "label": "Regular Season Bonus Game",
