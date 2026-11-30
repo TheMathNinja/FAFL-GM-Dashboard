@@ -2,12 +2,12 @@
   "season": 2026,
   "through_week": 11,
   "status": "official",
-  "updated_at": "2026-11-30 05:43 UTC",
+  "updated_at": "2026-11-30 05:52 UTC",
   "simulations": 12000,
   "model": {
     "native_mean": [
       [
-        182.64252797541795,
+        182.64252797541798,
         193.3940737715995,
         233.8777657298429,
         210.3919156130471,
@@ -15,13 +15,13 @@
         190.761102455544,
         175.99482089896392,
         176.72215976809116,
-        180.40704956120905,
+        180.40704956120902,
         198.39464250549358,
         216.14484447321664,
         195.86049548896716,
-        190.00209120794491,
+        190.00209120794494,
         168.92740538970511,
-        216.55226904443802,
+        216.55226904443805,
         192.83068602103342,
         187.4685219926996,
         185.75176441356388,
@@ -29,16 +29,16 @@
         197.69493540185175,
         209.05072668186173,
         186.5429373058737,
-        203.42743487599856,
-        179.7397176024679,
+        203.42743487599859,
+        179.73971760246786,
         184.84391729503247,
-        184.22834105687224,
+        184.22834105687227,
         224.29924918923837,
         205.5927467241389,
         190.18777906348575,
-        199.61507491861713,
-        204.96912388137375,
-        182.4718465282651
+        199.6150749186171,
+        204.96912388137378,
+        182.47184652826513
       ]
     ],
     "upcoming_sharks_weight": 0.5,
@@ -86,20 +86,20 @@
     ],
     "coefficients": [
       [
-        194.96687500000004,
-        233.98062500000006
+        194.966875,
+        233.980625
       ],
       [
-        12.253289043575277,
-        14.059167721877062
+        12.25328904357528,
+        14.059167721877074
       ],
       [
-        12.041725883661634,
-        7.053940788342835
+        12.041725883661643,
+        7.0539407883428185
       ],
       [
-        -5.674977996551182,
-        0.1287260387911653
+        -5.674977996551186,
+        0.12872603879119057
       ]
     ],
     "feature_means": [
@@ -195,7 +195,7 @@
     "quarterly_bonus_model": {
       "native_mean": [
         [
-          182.64252797541795,
+          182.64252797541798,
           193.3940737715995,
           233.8777657298429,
           210.3919156130471,
@@ -203,13 +203,13 @@
           190.761102455544,
           175.99482089896392,
           176.72215976809116,
-          180.40704956120905,
+          180.40704956120902,
           198.39464250549358,
           216.14484447321664,
           195.86049548896716,
-          190.00209120794491,
+          190.00209120794494,
           168.92740538970511,
-          216.55226904443802,
+          216.55226904443805,
           192.83068602103342,
           187.4685219926996,
           185.75176441356388,
@@ -217,16 +217,16 @@
           197.69493540185175,
           209.05072668186173,
           186.5429373058737,
-          203.42743487599856,
-          179.7397176024679,
+          203.42743487599859,
+          179.73971760246786,
           184.84391729503247,
-          184.22834105687224,
+          184.22834105687227,
           224.29924918923837,
           205.5927467241389,
           190.18777906348575,
-          199.61507491861713,
-          204.96912388137375,
-          182.4718465282651
+          199.6150749186171,
+          204.96912388137378,
+          182.47184652826513
         ]
       ],
       "upcoming_sharks_weight": 0.5,
@@ -274,20 +274,20 @@
       ],
       "coefficients": [
         [
-          194.96687500000004,
-          233.98062500000006
+          194.966875,
+          233.980625
         ],
         [
-          12.253289043575277,
-          14.059167721877062
+          12.25328904357528,
+          14.059167721877074
         ],
         [
-          12.041725883661634,
-          7.053940788342835
+          12.041725883661643,
+          7.0539407883428185
         ],
         [
-          -5.674977996551182,
-          0.1287260387911653
+          -5.674977996551186,
+          0.12872603879119057
         ]
       ],
       "feature_means": [
@@ -385,8 +385,8 @@
       "complete": false,
       "unresolved_checks": 5
     },
-    "forecast_runtime_seconds": 5.151,
-    "base_forecast_runtime_seconds": 5.137,
+    "forecast_runtime_seconds": 4.65,
+    "base_forecast_runtime_seconds": 4.636,
     "playoff_swing_matchups": 16
   },
   "conferences": {
@@ -438,7 +438,7 @@
         ],
         "projectedPoints": 2773.394315103101,
         "projectedPPG": 207.99431510310131,
-        "projectedPotentialPoints": 3252.551166569662,
+        "projectedPotentialPoints": 3252.566175364669,
         "winDetails": {
           "currentWins": 14.0,
           "matchups": [
@@ -781,8 +781,8 @@
           0.0
         ],
         "projectedPoints": 2685.786557432916,
-        "projectedPPG": 222.08655743291595,
-        "projectedPotentialPoints": 3072.112284699415,
+        "projectedPPG": 222.0865574329159,
+        "projectedPotentialPoints": 3072.1467144339804,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -1126,7 +1126,7 @@
         ],
         "projectedPoints": 2693.234162841173,
         "projectedPPG": 208.83416284117288,
-        "projectedPotentialPoints": 3172.5018287042035,
+        "projectedPotentialPoints": 3172.3914395029715,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -1469,8 +1469,8 @@
           0.0
         ],
         "projectedPoints": 2539.2277851466856,
-        "projectedPPG": 213.52778514668591,
-        "projectedPotentialPoints": 3134.473132784379,
+        "projectedPPG": 213.52778514668586,
+        "projectedPotentialPoints": 3134.5287137585206,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -1814,7 +1814,7 @@
         ],
         "projectedPoints": 2457.498217988778,
         "projectedPPG": 199.09821798877763,
-        "projectedPotentialPoints": 2849.879784216367,
+        "projectedPotentialPoints": 2849.967708858258,
         "winDetails": {
           "currentWins": 10.5,
           "matchups": [
@@ -2158,7 +2158,7 @@
         ],
         "projectedPoints": 2371.4126783819565,
         "projectedPPG": 185.21267838195695,
-        "projectedPotentialPoints": 2858.196678724685,
+        "projectedPotentialPoints": 2858.043120796381,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -2502,7 +2502,7 @@
         ],
         "projectedPoints": 2308.8384296154745,
         "projectedPPG": 190.4384296154746,
-        "projectedPotentialPoints": 2821.04714208531,
+        "projectedPotentialPoints": 2821.015200247579,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -2846,7 +2846,7 @@
         ],
         "projectedPoints": 2331.5741348295073,
         "projectedPPG": 190.17413482950775,
-        "projectedPotentialPoints": 2652.2583087922476,
+        "projectedPotentialPoints": 2652.1866359376154,
         "winDetails": {
           "currentWins": 5.5,
           "matchups": [
@@ -3190,7 +3190,7 @@
         ],
         "projectedPoints": 2271.8449919070877,
         "projectedPPG": 197.3449919070875,
-        "projectedPotentialPoints": 2846.5999639905167,
+        "projectedPotentialPoints": 2846.7749544796734,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -3534,7 +3534,7 @@
         ],
         "projectedPoints": 2252.349736266071,
         "projectedPPG": 184.14973626607065,
-        "projectedPotentialPoints": 2767.724466339263,
+        "projectedPotentialPoints": 2767.8757450689595,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -3878,7 +3878,7 @@
         ],
         "projectedPoints": 2257.410184627647,
         "projectedPPG": 198.91018462764708,
-        "projectedPotentialPoints": 2816.6213895365368,
+        "projectedPotentialPoints": 2816.713674353132,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -4222,7 +4222,7 @@
         ],
         "projectedPoints": 2206.461943614331,
         "projectedPPG": 189.3619436143314,
-        "projectedPotentialPoints": 2752.5871218590255,
+        "projectedPotentialPoints": 2752.6001506400758,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -4566,7 +4566,7 @@
         ],
         "projectedPoints": 2100.4128998658716,
         "projectedPPG": 175.71289986587175,
-        "projectedPotentialPoints": 2466.6662463245175,
+        "projectedPotentialPoints": 2466.741340163452,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -4910,7 +4910,7 @@
         ],
         "projectedPoints": 2128.3143663122746,
         "projectedPPG": 185.91436631227464,
-        "projectedPotentialPoints": 2605.3235312937477,
+        "projectedPotentialPoints": 2605.3460093493486,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -5254,7 +5254,7 @@
         ],
         "projectedPoints": 2064.4808627655143,
         "projectedPPG": 163.68086276551435,
-        "projectedPotentialPoints": 2476.888879523272,
+        "projectedPotentialPoints": 2477.039586619411,
         "winDetails": {
           "currentWins": 3.0,
           "matchups": [
@@ -5598,7 +5598,7 @@
         ],
         "projectedPoints": 1794.2439979593605,
         "projectedPPG": 179.9439979593606,
-        "projectedPotentialPoints": 2250.6490113246155,
+        "projectedPotentialPoints": 2250.6650330289217,
         "winDetails": {
           "currentWins": 2.0,
           "matchups": [
@@ -5943,8 +5943,8 @@
           0.0
         ],
         "projectedPoints": 2753.445721745661,
-        "projectedPPG": 220.1457217456615,
-        "projectedPotentialPoints": 3313.6029950318975,
+        "projectedPPG": 220.14572174566152,
+        "projectedPotentialPoints": 3313.611860269787,
         "winDetails": {
           "currentWins": 12.0,
           "matchups": [
@@ -6287,8 +6287,8 @@
           0.0
         ],
         "projectedPoints": 2578.5076193163827,
-        "projectedPPG": 194.1076193163826,
-        "projectedPotentialPoints": 2970.5673418812785,
+        "projectedPPG": 194.10761931638262,
+        "projectedPotentialPoints": 2970.600499667987,
         "winDetails": {
           "currentWins": 10.5,
           "matchups": [
@@ -6632,7 +6632,7 @@
         ],
         "projectedPoints": 2624.274748183364,
         "projectedPPG": 202.87474818336386,
-        "projectedPotentialPoints": 3019.803618780174,
+        "projectedPotentialPoints": 3019.752667671895,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -6976,7 +6976,7 @@
         ],
         "projectedPoints": 2517.768477790944,
         "projectedPPG": 208.06847779094403,
-        "projectedPotentialPoints": 2981.227876014686,
+        "projectedPotentialPoints": 2981.2892592965245,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -7320,7 +7320,7 @@
         ],
         "projectedPoints": 2345.4011692771082,
         "projectedPPG": 189.30116927710844,
-        "projectedPotentialPoints": 2750.9446037476073,
+        "projectedPotentialPoints": 2750.903154484191,
         "winDetails": {
           "currentWins": 9.0,
           "matchups": [
@@ -7664,7 +7664,7 @@
         ],
         "projectedPoints": 2354.844072580694,
         "projectedPPG": 183.24407258069436,
-        "projectedPotentialPoints": 2831.7072328384047,
+        "projectedPotentialPoints": 2831.8440948611533,
         "winDetails": {
           "currentWins": 8.0,
           "matchups": [
@@ -8007,8 +8007,8 @@
           0.0
         ],
         "projectedPoints": 2319.035964959767,
-        "projectedPPG": 184.63596495976762,
-        "projectedPotentialPoints": 2852.694338532511,
+        "projectedPPG": 184.6359649597676,
+        "projectedPotentialPoints": 2852.5782344754866,
         "winDetails": {
           "currentWins": 8.5,
           "matchups": [
@@ -8351,8 +8351,8 @@
           0.0
         ],
         "projectedPoints": 2393.2241409513313,
-        "projectedPPG": 173.22414095133067,
-        "projectedPotentialPoints": 2739.082045980162,
+        "projectedPPG": 173.2241409513307,
+        "projectedPotentialPoints": 2739.1405829303435,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [
@@ -8695,8 +8695,8 @@
           0.0
         ],
         "projectedPoints": 2402.113116521494,
-        "projectedPPG": 199.51311652149374,
-        "projectedPotentialPoints": 2821.7965235300007,
+        "projectedPPG": 199.5131165214937,
+        "projectedPotentialPoints": 2821.8310315154777,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [
@@ -9040,7 +9040,7 @@
         ],
         "projectedPoints": 2329.6912111647803,
         "projectedPPG": 191.89121116478015,
-        "projectedPotentialPoints": 2697.205069755155,
+        "projectedPotentialPoints": 2697.1477374857427,
         "winDetails": {
           "currentWins": 5.5,
           "matchups": [
@@ -9383,8 +9383,8 @@
           0.0
         ],
         "projectedPoints": 2282.009123184563,
-        "projectedPPG": 194.60912318456297,
-        "projectedPotentialPoints": 2692.805149415362,
+        "projectedPPG": 194.60912318456295,
+        "projectedPotentialPoints": 2692.9279362654033,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [
@@ -9728,7 +9728,7 @@
         ],
         "projectedPoints": 2234.423996737871,
         "projectedPPG": 186.02399673787113,
-        "projectedPotentialPoints": 2587.0143594354495,
+        "projectedPotentialPoints": 2587.0297218968612,
         "winDetails": {
           "currentWins": 5.0,
           "matchups": [
@@ -10071,8 +10071,8 @@
           0.0
         ],
         "projectedPoints": 2223.197759967443,
-        "projectedPPG": 194.49775996744287,
-        "projectedPotentialPoints": 2712.517082612382,
+        "projectedPPG": 194.4977599674429,
+        "projectedPotentialPoints": 2712.503737105452,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [
@@ -10416,7 +10416,7 @@
         ],
         "projectedPoints": 2175.3574386796804,
         "projectedPPG": 182.55743867968033,
-        "projectedPotentialPoints": 2683.473475676,
+        "projectedPotentialPoints": 2683.6097253448697,
         "winDetails": {
           "currentWins": 5.0,
           "matchups": [
@@ -10759,8 +10759,8 @@
           0.164
         ],
         "projectedPoints": 2014.4101046521378,
-        "projectedPPG": 177.01010465213776,
-        "projectedPotentialPoints": 2544.151291911234,
+        "projectedPPG": 177.01010465213773,
+        "projectedPotentialPoints": 2544.255550034108,
         "winDetails": {
           "currentWins": 3.0,
           "matchups": [
@@ -11104,7 +11104,7 @@
         ],
         "projectedPoints": 2122.332183460017,
         "projectedPPG": 179.23218346001673,
-        "projectedPotentialPoints": 2506.778097589269,
+        "projectedPotentialPoints": 2506.8701642600836,
         "winDetails": {
           "currentWins": 4.5,
           "matchups": [
