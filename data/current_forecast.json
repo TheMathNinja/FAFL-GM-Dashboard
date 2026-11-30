@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 11,
   "status": "official",
-  "updated_at": "2026-11-30 06:18 UTC",
+  "updated_at": "2026-11-30 06:49 UTC",
   "simulations": 12000,
   "model": {
     "native_mean": [
@@ -385,8 +385,8 @@
       "complete": false,
       "unresolved_checks": 5
     },
-    "forecast_runtime_seconds": 4.99,
-    "base_forecast_runtime_seconds": 4.976,
+    "forecast_runtime_seconds": 5.178,
+    "base_forecast_runtime_seconds": 5.164,
     "playoff_swing_matchups": 16
   },
   "conferences": {
@@ -437,7 +437,7 @@
           0.0
         ],
         "projectedPoints": 2773.394315103101,
-        "projectedPPG": 207.99431510310134,
+        "projectedPPG": 207.99431510310131,
         "projectedPotentialPoints": 3252.551166569662,
         "winDetails": {
           "currentWins": 14.0,
@@ -781,7 +781,7 @@
           0.0
         ],
         "projectedPoints": 2685.786557432916,
-        "projectedPPG": 222.08655743291595,
+        "projectedPPG": 222.08655743291592,
         "projectedPotentialPoints": 3072.112284699415,
         "winDetails": {
           "currentWins": 9.0,
@@ -1124,8 +1124,8 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2693.234162841173,
-        "projectedPPG": 208.83416284117288,
+        "projectedPoints": 2693.2341628411727,
+        "projectedPPG": 208.83416284117285,
         "projectedPotentialPoints": 3172.5018287042035,
         "winDetails": {
           "currentWins": 9.0,
@@ -1469,7 +1469,7 @@
           0.0
         ],
         "projectedPoints": 2539.2277851466856,
-        "projectedPPG": 213.52778514668591,
+        "projectedPPG": 213.52778514668586,
         "projectedPotentialPoints": 3134.473132784379,
         "winDetails": {
           "currentWins": 9.0,
@@ -3877,7 +3877,7 @@
           0.0
         ],
         "projectedPoints": 2257.410184627647,
-        "projectedPPG": 198.91018462764706,
+        "projectedPPG": 198.91018462764708,
         "projectedPotentialPoints": 2816.6213895365368,
         "winDetails": {
           "currentWins": 8.0,
@@ -5943,7 +5943,7 @@
           0.0
         ],
         "projectedPoints": 2753.445721745661,
-        "projectedPPG": 220.1457217456615,
+        "projectedPPG": 220.14572174566155,
         "projectedPotentialPoints": 3313.6029950318975,
         "winDetails": {
           "currentWins": 12.0,
@@ -6287,7 +6287,7 @@
           0.0
         ],
         "projectedPoints": 2578.5076193163827,
-        "projectedPPG": 194.10761931638262,
+        "projectedPPG": 194.1076193163826,
         "projectedPotentialPoints": 2970.5673418812785,
         "winDetails": {
           "currentWins": 10.5,
@@ -10415,7 +10415,7 @@
           0.0033333333333333335
         ],
         "projectedPoints": 2175.3574386796804,
-        "projectedPPG": 182.5574386796804,
+        "projectedPPG": 182.55743867968033,
         "projectedPotentialPoints": 2683.473475676,
         "winDetails": {
           "currentWins": 5.0,
@@ -11103,7 +11103,7 @@
           0.8326666666666667
         ],
         "projectedPoints": 2122.332183460017,
-        "projectedPPG": 179.23218346001673,
+        "projectedPPG": 179.2321834600167,
         "projectedPotentialPoints": 2506.778097589269,
         "winDetails": {
           "currentWins": 4.5,
