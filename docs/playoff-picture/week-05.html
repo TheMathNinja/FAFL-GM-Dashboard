@@ -52,10 +52,14 @@ function winDetailsMarkup(t){ const d=t.winDetails;if(!d)return '<div class="faf
  return g[key]!=null&&Number.isFinite(Number(g[key]))?Number(g[key]):null;
 }
 function weeklyScoresMarkup(t){
- const keys=[['offensePoints','Off','Offensive points'],['defensePoints','Def','Defensive points'],['points','Tot','Total points'],['potentialPoints','Pot*','Potential Points*'],['efficiency','Eff','Efficiency']];
+ const keys=[['offensePoints','Off','Offensive points'],['defensePoints','Def','Defensive points'],['points','Tot','Total points'],['potentialPoints','Pot','Potential Points'],['efficiency','Eff','Efficiency']];
  const cell=(g,key)=>{const value=weeklyScoreValue(g,key);if(value==null)return '<span class="fafl-weekly-score">&mdash;</span>';
   const values=Object.values(data).flat().map(x=>weeklyScoreValue((x.actualDetails?.weeks||[]).find(w=>Number(w.week)===Number(g.week)),key)).filter(x=>x!=null).map(x=>Math.round(x*1e6)),v=Math.round(value*1e6),rank=1+values.filter(x=>x>v).length,tied=values.filter(x=>x===v).length>1,rankLabel=(tied?'T-':'')+ordinal(rank);
-  return `<span class="fafl-weekly-score" style="color:${rankInk(rank)}" title="${value.toFixed(1)}${key==='efficiency'?'%':''}; Rank ${rankLabel}"><strong>${value.toFixed(1)}${key==='efficiency'?'%':''}</strong><small>(${tied?'T-':''}${rank})</small></span>`;
+  const mfl = key==='potentialPoints' && g.mflPotentialPoints!=null ? Number(g.mflPotentialPoints) : null;
+  const original = mfl;
+  const auditNote = '';
+  const changed = Number.isFinite(original) && original.toFixed(1)!==value.toFixed(1);
+  return `<span class="fafl-weekly-score" style="color:${rankInk(rank)}" title="${value.toFixed(1)}${key==='efficiency'?'%':''}; Rank ${rankLabel}${changed?'; MFL: '+original.toFixed(1):auditNote}"><strong>${value.toFixed(1)}${key==='efficiency'?'%':''}${changed?'<sup aria-label="differs from MFL">*</sup>':''}</strong><small>(${tied?'T-':''}${rank})</small></span>`;
  };
  return `<div class="fafl-weekly-scores"><div class="fafl-weekly-grid fafl-weekly-head"><span>Week</span>${keys.map(([,label,title])=>`<span title="${title}">${label}</span>`).join('')}</div>`+(t.actualDetails?.weeks||[]).map(g=>`<div class="fafl-weekly-grid fafl-weekly-score-row"><span class="fafl-weekly-week">W${g.week}${g.weeklyMoney?'<span class="fafl-weekly-money" title="Conference weekly money winner" aria-label="Conference weekly money winner">$</span>':''}</span>${keys.map(([key])=>cell(g,key)).join('')}</div>`).join('')+'</div>';
 }
