@@ -5,6 +5,7 @@ import sys
 GENERATED = (
     'data/clinching', 'docs/bonus-games', 'docs/playoff-picture',
     'data/current_forecast.json', 'data/weekly_sharks_team_means.csv', 'data/playoff_swing.csv',
+    'data/postseason_gotw_points.csv',
     'data/fafl_scoring_model.json', 'data/forward_bye_exposure.csv', 'data/forecast_bye_inputs',
 )
 MAX_REBUILDS = 2
