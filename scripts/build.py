@@ -89,6 +89,21 @@ def fit_means(history,current,year,week,links,train_years=None,excluded_years=No
  pred=Z@beta;pred[:,0]=np.maximum(pred[:,0],0);pred[:,1]=np.maximum(pred[:,1],pred[:,0])
  return pred,dict(training_rows=len(train),training_years=sorted(int(y) for y in train.season.unique()),features=FEATURES,coefficients=beta.tolist(),feature_means=mean.tolist(),feature_sd=sd.tolist())
 
+def write_postseason_gotw_points(history,regular,week):
+ if not 12 <= week < 17 or set(regular.week) != set(range(1,13)):
+  raise ValueError('Expected complete regular-season data for postseason GoTW')
+ ids=sorted(regular.franchise_id.unique())
+ if len(ids)!=32 or regular.duplicated(['week','franchise_id']).any() or len(regular)!=384:
+  raise ValueError('Incomplete or duplicated regular-season franchises')
+ predicted,_=fit_means(history,regular,SEASON,11,load_links())
+ means=np.maximum(0,predicted[:,0]-predicted[:,0].mean()+float(regular.points.mean()))
+ if not np.isfinite(means).all():raise ValueError('Nonfinite postseason point estimate')
+ pd.DataFrame(dict(season=SEASON,through_week=week,target_week=week+1,
+     franchise_id=ids,projected_points=means,
+     model='FAFL Playoff Picture team-scoring regression (Week 11 fit)')).to_csv(
+         ROOT/'data/postseason_gotw_points.csv',index=False)
+
+
 def strength_uncertainty(history,year,week,links):
  """Historical held-out-season mean error, net of weekly noise; no extra taper."""
  if week>=12:return 0.0
@@ -364,6 +379,10 @@ def main():
  details['base_forecast_runtime_seconds']=round(details['forecast_runtime_seconds']-details.get('playoff_swing_runtime_seconds',0),3)
  details['playoff_swing_matchups']=len(swing)
  pd.DataFrame(swing).to_csv(ROOT/'data/playoff_swing.csv',index=False)
+ if 12 <= week < 17 and os.getenv('REFRESH_PROCESS','preliminary') != 'corrections':
+  # Reuse the last identifiable regular-season fit with completed Week 12
+  # features. Do not import lineup-based or in-game projections.
+  write_postseason_gotw_points(history,regular,week)
  render(data,report_week,args.status,args.simulations,stamp,through_week=report_week)
  payload=dict(season=SEASON,through_week=week,status=args.status,updated_at=stamp,simulations=args.simulations,model=details,conferences=data)
  (ROOT/'data/current_forecast.json').write_text(json.dumps(payload,indent=2,allow_nan=False),encoding='utf8')
