@@ -95,3 +95,67 @@ season,event,start_week,end_week,franchise_id,franchise_name,all_play,points,pot
 2026,Q3,7,9,0030,Kansas City Chiefs,43.5,561.7,614.8,1.0
 2026,Q3,7,9,0031,Las Vegas Raiders,79.0,693.4,786.0,1.0
 2026,Q3,7,9,0032,Los Angeles Chargers,41.0,543.3000000000001,643.6,0.0
+2026,Q4,10,12,0001,Dallas Cowboys,38.0,534.3,602.1,0.0
+2026,Q4,10,12,0002,New York Giants,26.0,499.70000000000005,580.4,0.0
+2026,Q4,10,12,0003,Philadelphia Eagles,75.0,761.3,832.7,1.0
+2026,Q4,10,12,0004,Washington Commanders,20.0,475.5,574.1,0.0
+2026,Q4,10,12,0005,Chicago Bears,87.0,823.1,871.3,1.0
+2026,Q4,10,12,0006,Detroit Lions,22.0,477.40000000000003,594.5,0.0
+2026,Q4,10,12,0007,Green Bay Packers,43.0,579.1,644.3,0.0
+2026,Q4,10,12,0008,Minnesota Vikings,50.0,590.7,645.7,0.5
+2026,Q4,10,12,0009,Atlanta Falcons,52.0,599.7,656.9,1.0
+2026,Q4,10,12,0010,Carolina Panthers,53.0,631.6,779.6,1.0
+2026,Q4,10,12,0011,New Orleans Saints,51.0,613.4,707.9,1.0
+2026,Q4,10,12,0012,Tampa Bay Buccaneers,68.0,684.0,806.8,1.0
+2026,Q4,10,12,0013,Arizona Cardinals,34.0,529.6,628.9000000000001,0.0
+2026,Q4,10,12,0014,Los Angeles Rams,34.0,538.9,605.6,0.0
+2026,Q4,10,12,0015,San Francisco 49ers,56.0,681.7,791.3,1.0
+2026,Q4,10,12,0016,Seattle Seahawks,47.0,593.7,759.3,0.5
+2026,Q4,10,12,0017,Buffalo Bills,36.5,544.8,634.7,0.0
+2026,Q4,10,12,0018,Miami Dolphins,50.0,611.8,748.9,1.0
+2026,Q4,10,12,0019,New England Patriots,50.0,606.0999999999999,652.3,1.0
+2026,Q4,10,12,0020,New York Jets,37.0,548.7,657.6,0.0
+2026,Q4,10,12,0021,Baltimore Ravens,75.0,757.3,857.3,1.0
+2026,Q4,10,12,0022,Cincinnati Bengals,8.5,407.2,473.9,0.0
+2026,Q4,10,12,0023,Cleveland Browns,50.0,593.7,677.0,1.0
+2026,Q4,10,12,0024,Pittsburgh Steelers,33.0,482.90000000000003,599.1,0.0
+2026,Q4,10,12,0025,Houston Texans,5.0,365.0,467.0,0.0
+2026,Q4,10,12,0026,Indianapolis Colts,36.0,530.5999999999999,641.4,0.0
+2026,Q4,10,12,0027,Jacksonville Jaguars,77.0,758.4,854.8,1.0
+2026,Q4,10,12,0028,Tennessee Titans,44.0,573.0,653.6,0.0
+2026,Q4,10,12,0029,Denver Broncos,80.0,779.8,915.4,1.0
+2026,Q4,10,12,0030,Kansas City Chiefs,37.0,539.0999999999999,646.5,0.0
+2026,Q4,10,12,0031,Las Vegas Raiders,54.0,593.4,708.5,1.0
+2026,Q4,10,12,0032,Los Angeles Chargers,59.0,644.5999999999999,735.0,1.0
+2026,Season,1,12,0001,Dallas Cowboys,201.0,2397.7,2877.9,1.0
+2026,Season,1,12,0002,New York Giants,173.0,2288.8,2805.3,0.0
+2026,Season,1,12,0003,Philadelphia Eagles,264.0,2696.4,3101.9,1.0
+2026,Season,1,12,0004,Washington Commanders,158.0,2242.4,2787.4,0.0
+2026,Season,1,12,0005,Chicago Bears,294.0,2839.9999999999995,3305.3,1.0
+2026,Season,1,12,0006,Detroit Lions,150.0,2182.4,2743.0,0.0
+2026,Season,1,12,0007,Green Bay Packers,136.5,2110.5,2479.7,0.0
+2026,Season,1,12,0008,Minnesota Vikings,65.5,1775.8,2220.7,0.0
+2026,Season,1,12,0009,Atlanta Falcons,182.0,2341.8999999999996,2657.3,0.0
+2026,Season,1,12,0010,Carolina Panthers,210.0,2457.3,2905.0,1.0
+2026,Season,1,12,0011,New Orleans Saints,229.0,2520.6,3114.5,1.0
+2026,Season,1,12,0012,Tampa Bay Buccaneers,189.5,2308.4,2889.6,1.0
+2026,Season,1,12,0013,Arizona Cardinals,146.0,2196.2,2681.9,0.0
+2026,Season,1,12,0014,Los Angeles Rams,114.0,2051.7,2443.3,0.0
+2026,Season,1,12,0015,San Francisco 49ers,237.0,2644.1,3141.4,1.0
+2026,Season,1,12,0016,Seattle Seahawks,166.0,2243.5000000000005,2790.3,0.0
+2026,Season,1,12,0017,Buffalo Bills,192.5,2359.2,2860.4,1.0
+2026,Season,1,12,0018,Miami Dolphins,196.5,2401.2000000000003,2787.1,1.0
+2026,Season,1,12,0019,New England Patriots,151.5,2216.5,2705.1,0.0
+2026,Season,1,12,0020,New York Jets,189.0,2392.9,2812.4,0.5
+2026,Season,1,12,0021,Baltimore Ravens,213.0,2531.8999999999996,2995.6,1.0
+2026,Season,1,12,0022,Cincinnati Bengals,105.0,2057.4,2439.1,0.0
+2026,Season,1,12,0023,Cleveland Browns,173.0,2299.1,2765.6,0.0
+2026,Season,1,12,0024,Pittsburgh Steelers,134.0,2040.7,2544.6,0.0
+2026,Season,1,12,0025,Houston Texans,185.0,2264.4,2707.1,0.5
+2026,Season,1,12,0026,Indianapolis Colts,169.0,2257.1,2606.1,0.0
+2026,Season,1,12,0027,Jacksonville Jaguars,274.0,2764.7,3318.5,1.0
+2026,Season,1,12,0028,Tennessee Titans,193.0,2345.9,2699.1,1.0
+2026,Season,1,12,0029,Denver Broncos,237.5,2649.7000000000003,3084.0,1.0
+2026,Season,1,12,0030,Kansas City Chiefs,159.5,2231.1,2612.0,0.0
+2026,Season,1,12,0031,Las Vegas Raiders,257.0,2617.3,3010.5,1.0
+2026,Season,1,12,0032,Los Angeles Chargers,207.0,2432.0,2897.2,1.0

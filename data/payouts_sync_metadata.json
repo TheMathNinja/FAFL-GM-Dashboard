@@ -1,11 +1,11 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "through_week": 11,
-  "run_id": "45792546042",
+  "through_week": 12,
+  "run_id": "46583052266",
   "status": "success",
-  "verified_at": "2026-11-26T09:36:54.809747+00:00",
-  "source_sha256": "155f3045bce8ae3403b70eba305c6329c3ff1135325d1f288c4055259d02921e",
+  "verified_at": "2026-12-01T05:36:11.917979+00:00",
+  "source_sha256": "a3cd8a3a32327acded9bee543521519291c8bf7b1b3756792f569bc10d70f08a",
   "awards": {
     "Week 1": [
       "WAS",
@@ -118,14 +118,14 @@
       "JAC"
     ],
     "Week 12": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "CHI",
+      "CHI",
+      "CHI",
+      "ARI",
+      "CLE",
+      "LAC",
+      "JAC",
+      "DEN"
     ],
     "Week 13": [
       "",
@@ -208,24 +208,24 @@
       "JAC"
     ],
     "Q4 Cumulative": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "CHI",
+      "CHI",
+      "MIN",
+      "CHI",
+      "DEN",
+      "DEN",
+      "JAC",
+      "DEN"
     ],
     "Regular Season ($)": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "CHI",
+      "PHI",
+      "CHI",
+      "CHI",
+      "JAC",
+      "DEN",
+      "LAC",
+      "JAC"
     ],
     "Postseason Cumulative": [
       "",
