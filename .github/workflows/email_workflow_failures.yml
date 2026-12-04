@@ -10,7 +10,11 @@ permissions:
 
 jobs:
   report:
-    if: github.event.workflow_run.conclusion != 'skipped'
+    # Routine green polls need no urgent scan; the periodic reporter verifies recovery.
+    if: >-
+      github.event.workflow_run.conclusion != 'skipped' &&
+      !(github.event.workflow_run.name == 'Poll Thursday score corrections' &&
+        github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
