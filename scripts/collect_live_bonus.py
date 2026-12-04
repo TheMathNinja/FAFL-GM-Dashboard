@@ -252,14 +252,22 @@ class Collector:
         if not ttl:url+='&_='+str(int(now//60))
         req=urllib.request.Request(url,headers={'User-Agent':'GM-Dashboard-Live-Bonus-Watch/1.0'})
         if self.request_spacing:time.sleep(self.request_spacing)
-        for attempt,timeout in enumerate(self.read_timeouts):
+        # A cold Watch needs every completed week. Retry that specific read in
+        # place instead of starting another job and fetching every week again.
+        historical = self.league == 'FAFL' and kind == 'weeklyResults' and ttl > 0
+        timeouts = self.read_timeouts + (25, 25) if historical else self.read_timeouts
+        for attempt,timeout in enumerate(timeouts):
             try:
                 with urllib.request.urlopen(req,timeout=timeout) as response:data=json.load(response)
                 break
             except (OSError,IncompleteRead,json.JSONDecodeError) as error:
                 if not transient_public_read(error):raise
                 delay=max(self.request_spacing,public_read_delay(error,attempt))
-                if attempt==len(self.read_timeouts)-1 or delay>self.max_retry_delay:
+                rate_limited = isinstance(error,urllib.error.HTTPError) and error.code == 429
+                if historical and not rate_limited and attempt >= len(self.read_timeouts)-1:
+                    delay=max(delay, 10 if attempt == len(self.read_timeouts)-1 else 15)
+                last_attempt = len(self.read_timeouts)-1 if rate_limited else len(timeouts)-1
+                if attempt>=last_attempt or delay>self.max_retry_delay:
                     raise MFLReadExhausted('MFL public read retry exhausted: '+kind) from error
                 print('Retrying public MFL read:',kind,'attempt',attempt+2,flush=True)
                 time.sleep(delay)

@@ -36,7 +36,7 @@ class RolloverTests(unittest.TestCase):
     def test_exhausted_and_permanent_mfl_reads_do_not_cache_false_success(self):
         http = c.urllib.error.HTTPError
         for error, kind, attempts in (
-            (TimeoutError('lost'), c.MFLReadExhausted, 3),
+            (TimeoutError('lost'), c.MFLReadExhausted, 5),
             (http('https://example.test', 403, 'Forbidden', {}, None), http, 1),
             (c.urllib.error.URLError(ssl.SSLCertVerificationError('invalid')), c.urllib.error.URLError, 1),
         ):
@@ -46,6 +46,18 @@ class RolloverTests(unittest.TestCase):
                     with self.assertRaises(kind):collector.get('weeklyResults', '&W=11', ttl=1200)
                 self.assertEqual(request.call_count, attempts)
                 self.assertEqual(collector.cache, {})
+
+    def test_fafl_historical_read_recovers_in_same_watch(self):
+        collector = c.Collector('FAFL')
+        extra = '&W=12'
+        with patch.object(c.urllib.request, 'urlopen', side_effect=[
+            TimeoutError('lost'), TimeoutError('lost'), TimeoutError('lost'),
+            io.BytesIO(b'{"weeklyResults":{"week":"12"}}'),
+        ]) as request, patch.object(c.time, 'sleep') as sleep:
+            self.assertEqual(collector.get('weeklyResults', extra, ttl=1200)['week'], '12')
+            self.assertEqual(collector.get('weeklyResults', extra, ttl=1200)['week'], '12')
+        self.assertEqual([call.kwargs['timeout'] for call in request.call_args_list], [8, 12, 25, 25])
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2, 10])
 
     def test_mfl_rate_limit_respects_retry_after_or_yields_to_later_watch(self):
         http = c.urllib.error.HTTPError
