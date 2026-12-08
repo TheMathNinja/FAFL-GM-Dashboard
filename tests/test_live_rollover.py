@@ -15,6 +15,23 @@ import collect_live_bonus as c
 
 
 class RolloverTests(unittest.TestCase):
+    def test_watch_uses_monday_eastern_scoreboard_after_utc_midnight(self):
+        import nfl_live_calendar as calendar
+        now = dt.datetime(2026, 12, 8, 1, 32, tzinfo=dt.timezone.utc)
+        event = dict(id='dal-sea', date='2026-12-08T01:15Z',
+                     status=dict(type=dict(state='in', completed=False)))
+        with patch.dict(calendar._recently_live, clear=True), \
+                patch.object(calendar, 'games', return_value=[event]) as games:
+            self.assertTrue(calendar.active(now, 2026, lead_minutes=65))
+            games.assert_called_once_with(2026, dt.date(2026, 12, 7))
+
+    def test_watch_falls_back_if_daily_scoreboard_is_unavailable(self):
+        import nfl_live_calendar as calendar
+        now = dt.datetime(2026, 12, 8, 1, 32, tzinfo=dt.timezone.utc)
+        with patch.object(calendar, 'games', side_effect=[TimeoutError(), []]) as games:
+            self.assertFalse(calendar.active(now, 2026, lead_minutes=65))
+            self.assertEqual(games.call_args.args, (2026,))
+
     def test_final_grace_tracks_all_live_games_and_allows_collection_retry(self):
         import nfl_live_calendar as calendar
         now = dt.datetime(2026, 12, 4, 4, 5, tzinfo=dt.timezone.utc)
