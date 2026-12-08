@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "through_week": 12,
+  "through_week": 13,
   "status": "unofficial",
-  "updated_at": "2026-12-08 16:39 UTC",
+  "updated_at": "2026-12-08 16:48 UTC",
   "simulations": 12000,
   "model": {
     "training_years": [
@@ -14,12 +14,12 @@
     ],
     "clinching": {
       "method": "score-coupled-clinch-v1-real",
-      "input_hash": "86a5cecaccd0414cd4b5ed87719ccb1e471f2c25dedd95277ed54379cb276ec0",
+      "input_hash": "81904b559251c4054e8be6c47629b752a4a4738a8395aa2979595b0a894e5847",
       "complete": true,
       "unresolved_checks": 0
     },
-    "forecast_runtime_seconds": 0.111,
-    "base_forecast_runtime_seconds": 0.111,
+    "forecast_runtime_seconds": 1.938,
+    "base_forecast_runtime_seconds": 1.938,
     "playoff_swing_matchups": 0
   },
   "conferences": {
@@ -318,7 +318,7 @@
               "opponentAbbr": "GBP",
               "site": "v.",
               "teamScore": 274.6,
-              "opponentScore": 185.8,
+              "opponentScore": 183.3,
               "result": "W"
             }
           ],
@@ -704,7 +704,7 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 75.0,
-              "rank": 4,
+              "rank": 5,
               "result": "W"
             },
             {
@@ -1030,7 +1030,7 @@
               "opponentAbbr": "ARI",
               "site": "@",
               "teamScore": 159.7,
-              "opponentScore": 253.8,
+              "opponentScore": 257.8,
               "result": "L"
             }
           ],
@@ -1806,7 +1806,7 @@
       },
       {
         "division": "00",
-        "potentialPointsTotal": 2877.8999999999996,
+        "potentialPointsTotal": 2878.3999999999996,
         "pointsTotal": 2397.7,
         "franchise_id": "0001",
         "name": "Dallas Cowboys",
@@ -1816,13 +1816,13 @@
         "projectedQual": "x",
         "qual": "x",
         "record": "10-7",
-        "apPct": 0.5403225806451613,
+        "apPct": 0.5376344086021505,
         "ppg": "199.8",
-        "pot": 239.82499999999996,
+        "pot": 239.86666666666665,
         "off": 96.26666666666665,
         "deff": 103.54166666666667,
         "wins": 10.0,
-        "predPct": 54.03225806451613,
+        "predPct": 53.76344086021505,
         "finish": 6,
         "playoffSeed": "6",
         "odds": "100%",
@@ -1851,7 +1851,7 @@
         ],
         "projectedPoints": 2397.7,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2877.8999999999996,
+        "projectedPotentialPoints": 2878.3999999999996,
         "winDetails": {
           "currentWins": 10.0,
           "matchups": [],
@@ -1972,12 +1972,12 @@
             {
               "week": 12,
               "points": 211.5,
-              "potentialPoints": 251.0,
+              "potentialPoints": 251.5,
               "offensePoints": 111.1,
               "defensePoints": 100.4,
               "weeklyMoney": false,
-              "allPlayRecord": "19-12",
-              "allPlayPct": 0.6129032258064516
+              "allPlayRecord": "18-13",
+              "allPlayPct": 0.5806451612903226
             }
           ],
           "matchups": [
@@ -2127,23 +2127,23 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 38.0,
-              "rank": 20,
+              "allPlayWins": 37.0,
+              "rank": 23,
               "result": "L"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 201.0,
+              "allPlayWins": 200.0,
               "rank": 11,
               "result": "W"
             }
           ]
         },
-        "potentialApRecord": "213-159",
+        "potentialApRecord": "212-160",
         "h2hRecord": "7-5",
         "bonusRecord": "3-2",
-        "apRecord": "201-171",
+        "apRecord": "200-172",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -3596,13 +3596,13 @@
         "projectedQual": "",
         "qual": "",
         "record": "8-9",
-        "apPct": 0.42473118279569894,
+        "apPct": 0.4274193548387097,
         "ppg": "186.9",
         "pot": 232.28333333333333,
         "off": 80.49166666666666,
         "deff": 106.375,
         "wins": 8.0,
-        "predPct": 42.473118279569896,
+        "predPct": 42.74193548387097,
         "finish": 11,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -3756,8 +3756,8 @@
               "offensePoints": 66.60000000000001,
               "defensePoints": 117.3,
               "weeklyMoney": false,
-              "allPlayRecord": "10-21",
-              "allPlayPct": 0.3225806451612903
+              "allPlayRecord": "11-20",
+              "allPlayPct": 0.3548387096774194
             }
           ],
           "matchups": [
@@ -3907,14 +3907,14 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 20.0,
+              "allPlayWins": 21.0,
               "rank": 30,
               "result": "L"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 158.0,
+              "allPlayWins": 159.0,
               "rank": 24,
               "result": "L"
             }
@@ -3923,7 +3923,7 @@
         "potentialApRecord": "183-189",
         "h2hRecord": "7-5",
         "bonusRecord": "1-4",
-        "apRecord": "158-214",
+        "apRecord": "159-213",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -3942,8 +3942,8 @@
       },
       {
         "division": "01",
-        "potentialPointsTotal": 2743.0,
-        "pointsTotal": 2182.4,
+        "potentialPointsTotal": 2742.0,
+        "pointsTotal": 2183.9,
         "franchise_id": "0006",
         "name": "Detroit Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
@@ -3953,10 +3953,10 @@
         "qual": "",
         "record": "7-10",
         "apPct": 0.4032258064516129,
-        "ppg": "181.9",
-        "pot": 228.58333333333334,
+        "ppg": "182.0",
+        "pot": 228.5,
         "off": 73.86666666666667,
-        "deff": 108.0,
+        "deff": 108.125,
         "wins": 7.0,
         "predPct": 40.32258064516129,
         "finish": 12,
@@ -3985,9 +3985,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2182.4,
+        "projectedPoints": 2183.9,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2743.0,
+        "projectedPotentialPoints": 2742.0,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [],
@@ -4107,10 +4107,10 @@
             },
             {
               "week": 12,
-              "points": 165.3,
-              "potentialPoints": 225.4,
+              "points": 166.8,
+              "potentialPoints": 224.4,
               "offensePoints": 41.70000000000002,
-              "defensePoints": 123.6,
+              "defensePoints": 125.1,
               "weeklyMoney": false,
               "allPlayRecord": "6-25",
               "allPlayPct": 0.1935483870967742
@@ -4233,8 +4233,8 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
               "opponentAbbr": "MIN",
               "site": "v.",
-              "teamScore": 165.3,
-              "opponentScore": 161.5,
+              "teamScore": 166.8,
+              "opponentScore": 162.0,
               "result": "W"
             }
           ],
@@ -4276,7 +4276,7 @@
             }
           ]
         },
-        "potentialApRecord": "178-194",
+        "potentialApRecord": "177-194-1",
         "h2hRecord": "6-6",
         "bonusRecord": "1-4",
         "apRecord": "150-222",
@@ -4287,8 +4287,8 @@
             "tied": false
           },
           "deff": {
-            "rank": 9,
-            "tied": false
+            "rank": 8,
+            "tied": true
           },
           "pot": {
             "rank": 20,
@@ -4298,8 +4298,8 @@
       },
       {
         "division": "03",
-        "potentialPointsTotal": 2681.9,
-        "pointsTotal": 2196.2000000000003,
+        "potentialPointsTotal": 2684.9,
+        "pointsTotal": 2200.2000000000003,
         "franchise_id": "0013",
         "name": "Arizona Cardinals",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
@@ -4309,10 +4309,10 @@
         "qual": "",
         "record": "7-10",
         "apPct": 0.3924731182795699,
-        "ppg": "183.0",
-        "pot": 223.49166666666667,
+        "ppg": "183.4",
+        "pot": 223.74166666666667,
         "off": 66.58333333333334,
-        "deff": 116.43333333333334,
+        "deff": 116.76666666666667,
         "wins": 7.0,
         "predPct": 39.247311827956985,
         "finish": 13,
@@ -4341,9 +4341,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2196.2,
+        "projectedPoints": 2200.2,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2681.9,
+        "projectedPotentialPoints": 2684.9,
         "winDetails": {
           "currentWins": 7.0,
           "matchups": [],
@@ -4463,10 +4463,10 @@
             },
             {
               "week": 12,
-              "points": 253.8,
-              "potentialPoints": 307.6,
+              "points": 257.8,
+              "potentialPoints": 310.6,
               "offensePoints": 130.5,
-              "defensePoints": 123.3,
+              "defensePoints": 127.3,
               "weeklyMoney": false,
               "allPlayRecord": "28-3",
               "allPlayPct": 0.9032258064516129
@@ -4589,7 +4589,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
               "opponentAbbr": "SFO",
               "site": "v.",
-              "teamScore": 253.8,
+              "teamScore": 257.8,
               "opponentScore": 159.7,
               "result": "W"
             }
@@ -4632,7 +4632,7 @@
             }
           ]
         },
-        "potentialApRecord": "158-214",
+        "potentialApRecord": "159-213",
         "h2hRecord": "6-6",
         "bonusRecord": "1-4",
         "apRecord": "146-226",
@@ -4654,8 +4654,8 @@
       },
       {
         "division": "01",
-        "potentialPointsTotal": 2479.7000000000003,
-        "pointsTotal": 2110.5,
+        "potentialPointsTotal": 2477.2000000000003,
+        "pointsTotal": 2108.0,
         "franchise_id": "0007",
         "name": "Green Bay Packers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
@@ -4664,13 +4664,13 @@
         "projectedQual": "",
         "qual": "",
         "record": "4-13",
-        "apPct": 0.36693548387096775,
-        "ppg": "175.9",
-        "pot": 206.64166666666668,
+        "apPct": 0.364247311827957,
+        "ppg": "175.7",
+        "pot": 206.43333333333337,
         "off": 91.21666666666665,
-        "deff": 84.65833333333332,
+        "deff": 84.44999999999999,
         "wins": 4.0,
-        "predPct": 36.693548387096776,
+        "predPct": 36.424731182795696,
         "finish": 14,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -4697,9 +4697,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2110.5,
+        "projectedPoints": 2108.0,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2479.7000000000007,
+        "projectedPotentialPoints": 2477.2000000000007,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [],
@@ -4819,13 +4819,13 @@
             },
             {
               "week": 12,
-              "points": 185.8,
-              "potentialPoints": 233.3,
+              "points": 183.3,
+              "potentialPoints": 230.8,
               "offensePoints": 110.0,
-              "defensePoints": 75.8,
+              "defensePoints": 73.3,
               "weeklyMoney": false,
-              "allPlayRecord": "11-20",
-              "allPlayPct": 0.3548387096774194
+              "allPlayRecord": "10-21",
+              "allPlayPct": 0.3225806451612903
             }
           ],
           "matchups": [
@@ -4945,7 +4945,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
               "opponentAbbr": "CHI",
               "site": "@",
-              "teamScore": 185.8,
+              "teamScore": 183.3,
               "opponentScore": 274.6,
               "result": "L"
             }
@@ -4975,23 +4975,23 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 43.0,
+              "allPlayWins": 42.0,
               "rank": 19,
               "result": "L"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 136.5,
+              "allPlayWins": 135.5,
               "rank": 28,
               "result": "L"
             }
           ]
         },
-        "potentialApRecord": "107-265",
+        "potentialApRecord": "106-266",
         "h2hRecord": "3-9",
         "bonusRecord": "1-4",
-        "apRecord": "136-235-1",
+        "apRecord": "135-236-1",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -5366,8 +5366,8 @@
       },
       {
         "division": "01",
-        "potentialPointsTotal": 2220.7,
-        "pointsTotal": 1775.8,
+        "potentialPointsTotal": 2221.2,
+        "pointsTotal": 1776.3,
         "franchise_id": "0008",
         "name": "Minnesota Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
@@ -5375,13 +5375,13 @@
         "clinch": "e",
         "projectedQual": "",
         "qual": "",
-        "record": "2-14-1",
+        "record": "3-14",
         "apPct": 0.1760752688172043,
         "ppg": "148.0",
-        "pot": 185.0583333333333,
+        "pot": 185.1,
         "off": 57.833333333333336,
-        "deff": 90.14999999999999,
-        "wins": 2.5,
+        "deff": 90.19166666666666,
+        "wins": 3.0,
         "predPct": 17.607526881720432,
         "finish": 16,
         "playoffSeed": "NA",
@@ -5409,11 +5409,11 @@
           0.0,
           1.0
         ],
-        "projectedPoints": 1775.8,
+        "projectedPoints": 1776.3,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2220.7,
+        "projectedPotentialPoints": 2221.2,
         "winDetails": {
-          "currentWins": 2.5,
+          "currentWins": 3.0,
           "matchups": [],
           "bonusGames": []
         },
@@ -5531,10 +5531,10 @@
             },
             {
               "week": 12,
-              "points": 161.5,
-              "potentialPoints": 195.2,
+              "points": 162.0,
+              "potentialPoints": 195.7,
               "offensePoints": 36.5,
-              "defensePoints": 125.0,
+              "defensePoints": 125.5,
               "weeklyMoney": false,
               "allPlayRecord": "5-26",
               "allPlayPct": 0.16129032258064516
@@ -5657,8 +5657,8 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
               "opponentAbbr": "DET",
               "site": "@",
-              "teamScore": 161.5,
-              "opponentScore": 165.3,
+              "teamScore": 162.0,
+              "opponentScore": 166.8,
               "result": "L"
             }
           ],
@@ -5688,8 +5688,8 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 50.0,
-              "rank": 16,
-              "result": "T"
+              "rank": 15,
+              "result": "W"
             },
             {
               "label": "Regular Season Bonus Game",
@@ -5702,7 +5702,7 @@
         },
         "potentialApRecord": "49-323",
         "h2hRecord": "2-10",
-        "bonusRecord": "0-4-1",
+        "bonusRecord": "1-4",
         "apRecord": "65-306-1",
         "remainingSos": null,
         "ranks": {
@@ -6058,7 +6058,7 @@
             }
           ]
         },
-        "potentialApRecord": "287-85",
+        "potentialApRecord": "286-86",
         "h2hRecord": "10-2",
         "bonusRecord": "5-0",
         "apRecord": "274-98",
@@ -6080,7 +6080,7 @@
       },
       {
         "division": "07",
-        "potentialPointsTotal": 3010.5,
+        "potentialPointsTotal": 3008.0,
         "pointsTotal": 2617.3,
         "franchise_id": "0031",
         "name": "Las Vegas Raiders",
@@ -6092,7 +6092,7 @@
         "record": "13-3-1",
         "apPct": 0.6908602150537635,
         "ppg": "218.1",
-        "pot": 250.875,
+        "pot": 250.66666666666666,
         "off": 109.98333333333333,
         "deff": 108.12500000000001,
         "wins": 13.5,
@@ -6125,7 +6125,7 @@
         ],
         "projectedPoints": 2617.3,
         "projectedPPG": null,
-        "projectedPotentialPoints": 3010.5,
+        "projectedPotentialPoints": 3008.0,
         "winDetails": {
           "currentWins": 13.5,
           "matchups": [],
@@ -6246,7 +6246,7 @@
             {
               "week": 12,
               "points": 232.9,
-              "potentialPoints": 277.0,
+              "potentialPoints": 274.5,
               "offensePoints": 128.2,
               "defensePoints": 104.7,
               "weeklyMoney": false,
@@ -6426,7 +6426,7 @@
           },
           "deff": {
             "rank": 8,
-            "tied": false
+            "tied": true
           },
           "pot": {
             "rank": 7,
@@ -6770,7 +6770,7 @@
             }
           ]
         },
-        "potentialApRecord": "240-132",
+        "potentialApRecord": "239-133",
         "h2hRecord": "7-5",
         "bonusRecord": "4-1",
         "apRecord": "237-134-1",
@@ -6792,8 +6792,8 @@
       },
       {
         "division": "05",
-        "potentialPointsTotal": 2995.6000000000004,
-        "pointsTotal": 2531.9,
+        "potentialPointsTotal": 2997.1000000000004,
+        "pointsTotal": 2533.4,
         "franchise_id": "0021",
         "name": "Baltimore Ravens",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
@@ -6802,13 +6802,13 @@
         "projectedQual": "y",
         "qual": "y",
         "record": "10-7",
-        "apPct": 0.5725806451612904,
-        "ppg": "211.0",
-        "pot": 249.63333333333335,
+        "apPct": 0.5739247311827957,
+        "ppg": "211.1",
+        "pot": 249.75833333333335,
         "off": 114.13333333333334,
-        "deff": 96.85833333333335,
+        "deff": 96.98333333333335,
         "wins": 10.0,
-        "predPct": 57.25806451612904,
+        "predPct": 57.392473118279575,
         "finish": 4,
         "playoffSeed": "4",
         "odds": "100%",
@@ -6835,9 +6835,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2531.8999999999996,
+        "projectedPoints": 2533.3999999999996,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2995.6000000000004,
+        "projectedPotentialPoints": 2997.1000000000004,
         "winDetails": {
           "currentWins": 10.0,
           "matchups": [],
@@ -6957,13 +6957,13 @@
             },
             {
               "week": 12,
-              "points": 222.2,
-              "potentialPoints": 266.1,
+              "points": 223.7,
+              "potentialPoints": 267.6,
               "offensePoints": 104.7,
-              "defensePoints": 117.5,
+              "defensePoints": 119.0,
               "weeklyMoney": false,
-              "allPlayRecord": "20-11",
-              "allPlayPct": 0.6451612903225806
+              "allPlayRecord": "20-10-1",
+              "allPlayPct": 0.6612903225806451
             }
           ],
           "matchups": [
@@ -7083,7 +7083,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
               "opponentAbbr": "CLE",
               "site": "@",
-              "teamScore": 222.2,
+              "teamScore": 223.7,
               "opponentScore": 270.4,
               "result": "L"
             }
@@ -7113,23 +7113,23 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 75.0,
-              "rank": 5,
+              "allPlayWins": 75.5,
+              "rank": 4,
               "result": "W"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 213.0,
+              "allPlayWins": 213.5,
               "rank": 8,
               "result": "W"
             }
           ]
         },
-        "potentialApRecord": "208-164",
+        "potentialApRecord": "209-163",
         "h2hRecord": "7-5",
         "bonusRecord": "3-2",
-        "apRecord": "212-158-2",
+        "apRecord": "212-157-3",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -7440,7 +7440,7 @@
               "opponentAbbr": "KCC",
               "site": "@",
               "teamScore": 260.4,
-              "opponentScore": 143.7,
+              "opponentScore": 144.2,
               "result": "W"
             }
           ],
@@ -7826,7 +7826,7 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 36.5,
-              "rank": 23,
+              "rank": 24,
               "result": "L"
             },
             {
@@ -8508,7 +8508,7 @@
               "opponentAbbr": "NYJ",
               "site": "v.",
               "teamScore": 181.2,
-              "opponentScore": 190.3,
+              "opponentScore": 191.8,
               "result": "L"
             }
           ],
@@ -8864,7 +8864,7 @@
               "opponentAbbr": "IND",
               "site": "v.",
               "teamScore": 208.1,
-              "opponentScore": 208.7,
+              "opponentScore": 212.7,
               "result": "L"
             }
           ],
@@ -8928,8 +8928,8 @@
       },
       {
         "division": "04",
-        "potentialPointsTotal": 2812.4,
-        "pointsTotal": 2392.9,
+        "potentialPointsTotal": 2813.4,
+        "pointsTotal": 2394.4,
         "franchise_id": "0020",
         "name": "New York Jets",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
@@ -8939,10 +8939,10 @@
         "qual": "",
         "record": "8-8-1",
         "apPct": 0.5080645161290323,
-        "ppg": "199.4",
-        "pot": 234.36666666666667,
+        "ppg": "199.5",
+        "pot": 234.45000000000002,
         "off": 92.60833333333335,
-        "deff": 106.8,
+        "deff": 106.925,
         "wins": 8.5,
         "predPct": 50.806451612903224,
         "finish": 10,
@@ -8971,9 +8971,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2392.9,
+        "projectedPoints": 2394.4,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2812.4,
+        "projectedPotentialPoints": 2813.4,
         "winDetails": {
           "currentWins": 8.5,
           "matchups": [],
@@ -9093,10 +9093,10 @@
             },
             {
               "week": 12,
-              "points": 190.3,
-              "potentialPoints": 233.1,
+              "points": 191.8,
+              "potentialPoints": 234.1,
               "offensePoints": 87.70000000000002,
-              "defensePoints": 102.6,
+              "defensePoints": 104.1,
               "weeklyMoney": false,
               "allPlayRecord": "12-19",
               "allPlayPct": 0.3870967741935484
@@ -9219,7 +9219,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
               "opponentAbbr": "MIA",
               "site": "@",
-              "teamScore": 190.3,
+              "teamScore": 191.8,
               "opponentScore": 181.2,
               "result": "W"
             }
@@ -9250,7 +9250,7 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 37.0,
-              "rank": 21,
+              "rank": 20,
               "result": "L"
             },
             {
@@ -9262,7 +9262,7 @@
             }
           ]
         },
-        "potentialApRecord": "182-190",
+        "potentialApRecord": "183-189",
         "h2hRecord": "6-6",
         "bonusRecord": "2-2-1",
         "apRecord": "189-183",
@@ -9576,7 +9576,7 @@
               "opponentAbbr": "BAL",
               "site": "v.",
               "teamScore": 270.4,
-              "opponentScore": 222.2,
+              "opponentScore": 223.7,
               "result": "W"
             }
           ],
@@ -9606,7 +9606,7 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 50.0,
-              "rank": 15,
+              "rank": 14,
               "result": "W"
             },
             {
@@ -9640,8 +9640,8 @@
       },
       {
         "division": "06",
-        "potentialPointsTotal": 2606.0999999999995,
-        "pointsTotal": 2257.0999999999995,
+        "potentialPointsTotal": 2610.0999999999995,
+        "pointsTotal": 2261.0999999999995,
         "franchise_id": "0026",
         "name": "Indianapolis Colts",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
@@ -9650,13 +9650,13 @@
         "projectedQual": "",
         "qual": "",
         "record": "6-11",
-        "apPct": 0.4543010752688172,
-        "ppg": "188.1",
-        "pot": 217.17499999999995,
+        "apPct": 0.45698924731182794,
+        "ppg": "188.4",
+        "pot": 217.5083333333333,
         "off": 93.31666666666665,
-        "deff": 94.77500000000002,
+        "deff": 95.10833333333335,
         "wins": 6.0,
-        "predPct": 45.43010752688172,
+        "predPct": 45.69892473118279,
         "finish": 12,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -9683,9 +9683,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2257.1,
+        "projectedPoints": 2261.1,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2606.0999999999995,
+        "projectedPotentialPoints": 2610.0999999999995,
         "winDetails": {
           "currentWins": 6.0,
           "matchups": [],
@@ -9805,13 +9805,13 @@
             },
             {
               "week": 12,
-              "points": 208.7,
-              "potentialPoints": 247.7,
+              "points": 212.7,
+              "potentialPoints": 251.7,
               "offensePoints": 114.0,
-              "defensePoints": 94.7,
+              "defensePoints": 98.7,
               "weeklyMoney": false,
-              "allPlayRecord": "18-13",
-              "allPlayPct": 0.5806451612903226
+              "allPlayRecord": "19-12",
+              "allPlayPct": 0.6129032258064516
             }
           ],
           "matchups": [
@@ -9931,7 +9931,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
               "opponentAbbr": "TEN",
               "site": "@",
-              "teamScore": 208.7,
+              "teamScore": 212.7,
               "opponentScore": 208.1,
               "result": "W"
             }
@@ -9961,23 +9961,23 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 36.0,
-              "rank": 24,
+              "allPlayWins": 37.0,
+              "rank": 22,
               "result": "L"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 169.0,
+              "allPlayWins": 170.0,
               "rank": 21,
               "result": "L"
             }
           ]
         },
-        "potentialApRecord": "135-237",
+        "potentialApRecord": "137-235",
         "h2hRecord": "5-7",
         "bonusRecord": "1-4",
-        "apRecord": "169-203",
+        "apRecord": "170-202",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -9996,8 +9996,8 @@
       },
       {
         "division": "07",
-        "potentialPointsTotal": 2612.0000000000005,
-        "pointsTotal": 2231.1,
+        "potentialPointsTotal": 2611.5000000000005,
+        "pointsTotal": 2231.6,
         "franchise_id": "0030",
         "name": "Kansas City Chiefs",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
@@ -10007,10 +10007,10 @@
         "qual": "",
         "record": "4-13",
         "apPct": 0.42876344086021506,
-        "ppg": "185.9",
-        "pot": 217.6666666666667,
+        "ppg": "186.0",
+        "pot": 217.62500000000003,
         "off": 94.8,
-        "deff": 91.125,
+        "deff": 91.16666666666667,
         "wins": 4.0,
         "predPct": 42.876344086021504,
         "finish": 13,
@@ -10039,9 +10039,9 @@
           0.0,
           0.0
         ],
-        "projectedPoints": 2231.1,
+        "projectedPoints": 2231.6,
         "projectedPPG": null,
-        "projectedPotentialPoints": 2612.0000000000005,
+        "projectedPotentialPoints": 2611.5000000000005,
         "winDetails": {
           "currentWins": 4.0,
           "matchups": [],
@@ -10161,10 +10161,10 @@
             },
             {
               "week": 12,
-              "points": 143.7,
-              "potentialPoints": 157.4,
+              "points": 144.2,
+              "potentialPoints": 156.9,
               "offensePoints": 51.29999999999998,
-              "defensePoints": 92.4,
+              "defensePoints": 92.9,
               "weeklyMoney": false,
               "allPlayRecord": "2-29",
               "allPlayPct": 0.06451612903225806
@@ -10287,7 +10287,7 @@
               "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
               "opponentAbbr": "LAC",
               "site": "v.",
-              "teamScore": 143.7,
+              "teamScore": 144.2,
               "opponentScore": 260.4,
               "result": "L"
             }
@@ -10318,7 +10318,7 @@
               "label": "Q4 Bonus Game",
               "week": 12,
               "allPlayWins": 37.0,
-              "rank": 22,
+              "rank": 21,
               "result": "L"
             },
             {
@@ -10361,14 +10361,14 @@
         "clinch": "e",
         "projectedQual": "",
         "qual": "",
-        "record": "6-11",
-        "apPct": 0.40725806451612906,
+        "record": "5-11-1",
+        "apPct": 0.40591397849462363,
         "ppg": "184.7",
         "pot": 225.42499999999995,
         "off": 84.11666666666667,
         "deff": 100.59166666666665,
-        "wins": 6.0,
-        "predPct": 40.725806451612904,
+        "wins": 5.5,
+        "predPct": 40.59139784946236,
         "finish": 14,
         "playoffSeed": "NA",
         "odds": "0%",
@@ -10399,7 +10399,7 @@
         "projectedPPG": null,
         "projectedPotentialPoints": 2705.0999999999995,
         "winDetails": {
-          "currentWins": 6.0,
+          "currentWins": 5.5,
           "matchups": [],
           "bonusGames": []
         },
@@ -10522,8 +10522,8 @@
               "offensePoints": 113.7,
               "defensePoints": 110.0,
               "weeklyMoney": false,
-              "allPlayRecord": "21-10",
-              "allPlayPct": 0.6774193548387096
+              "allPlayRecord": "20-10-1",
+              "allPlayPct": 0.6612903225806451
             }
           ],
           "matchups": [
@@ -10673,23 +10673,23 @@
             {
               "label": "Q4 Bonus Game",
               "week": 12,
-              "allPlayWins": 50.0,
-              "rank": 14,
-              "result": "W"
+              "allPlayWins": 49.5,
+              "rank": 16,
+              "result": "T"
             },
             {
               "label": "Regular Season Bonus Game",
               "week": 12,
-              "allPlayWins": 151.5,
+              "allPlayWins": 151.0,
               "rank": 25,
               "result": "L"
             }
           ]
         },
-        "potentialApRecord": "164-208",
+        "potentialApRecord": "163-209",
         "h2hRecord": "4-8",
-        "bonusRecord": "2-3",
-        "apRecord": "151-220-1",
+        "bonusRecord": "1-3-1",
+        "apRecord": "150-220-2",
         "remainingSos": null,
         "ranks": {
           "off": {
@@ -11042,7 +11042,7 @@
             }
           ]
         },
-        "potentialApRecord": "129-243",
+        "potentialApRecord": "129-242-1",
         "h2hRecord": "4-8",
         "bonusRecord": "0-5",
         "apRecord": "134-238",

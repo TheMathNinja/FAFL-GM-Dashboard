@@ -1,7 +1,7 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "throughWeek": 12,
+  "throughWeek": 13,
   "awards": [
     {
       "period": "Week 1",
@@ -434,7 +434,7 @@
           "CHI"
         ],
         [
-          "CHI"
+          "ARI"
         ],
         [
           "ARI"
@@ -515,16 +515,32 @@
     },
     {
       "period": "Week 13",
-      "settled": false,
+      "settled": true,
       "winners": [
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          "WAS"
+        ],
+        [
+          "WAS"
+        ],
+        [
+          "PHI"
+        ],
+        [
+          "WAS"
+        ],
+        [
+          "MIA"
+        ],
+        [
+          "MIA"
+        ],
+        [
+          "PIT"
+        ],
+        [
+          "MIA"
+        ]
       ]
     },
     {
@@ -1038,10 +1054,14 @@
       "scope": "conference",
       "group": "Weekly",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "WAS"
+        ],
+        "AFC": [
+          "MIA"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Week 14 High Score",
@@ -1284,9 +1304,9 @@
       "name": "Miami Dolphins",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-      "earned": 0.0,
+      "earned": 15.0,
       "adjustment": 0.0,
-      "payout": 0.0,
+      "payout": 15.0,
       "adjustmentNote": null
     },
     {
@@ -1404,9 +1424,9 @@
       "name": "Washington Commanders",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-      "earned": 15.0,
+      "earned": 30.0,
       "adjustment": 0.0,
-      "payout": 15.0,
+      "payout": 30.0,
       "adjustmentNote": null
     }
   ],
@@ -1414,9 +1434,9 @@
     "payIn": 3200.0,
     "pool": 3000.0,
     "hostingFee": 200.0,
-    "earned": 1870.0,
+    "earned": 1900.0,
     "adjustments": 200.0,
-    "payout": 2070.0,
-    "remaining": 1130.0
+    "payout": 2100.0,
+    "remaining": 1100.0
   }
 }
