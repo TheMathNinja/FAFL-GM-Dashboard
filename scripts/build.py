@@ -167,7 +167,11 @@ def fetch_current(week):
  positions={p['id']:p['position'] for p in players}
  divmap={d['id']:d['conference'] for d in league['divisions']['division']}
  meta=sorted(league['franchises']['franchise'],key=lambda f:f['id']);ids=[f['id'] for f in meta]
- if len(ids)!=32 or len(set(ids))!=32 or int(league['lastRegularSeasonWeek'])!=12:raise ValueError('Unexpected FAFL structure')
+ # MFL can extend its scheduling boundary during the postseason.
+ # The model's regular season is always the first 12 weeks.
+ mfl_boundary=int(league['lastRegularSeasonWeek'])
+ if len(ids)!=32 or len(set(ids))!=32 or not 12<=mfl_boundary<=17:
+  raise ValueError('Unexpected FAFL structure')
  opp=np.full((12,32),-1,int);home=np.zeros((12,32),bool)
  for w in schedule['weeklySchedule']:
   k=int(w['week'])-1
@@ -181,6 +185,8 @@ def fetch_current(week):
   result=export('weeklyResults',W=w)
   franchises={f['id']:f for game in result.get('matchup',[]) for f in game['franchise']}
   franchises.update({f['id']:f for f in result.get('franchise',[])})
+  franchises.pop('BYE',None)
+  if set(franchises)!=set(ids):raise ValueError(f'Unexpected Week {w} franchise coverage')
   for game in [dict(franchise=list(franchises.values()))]:
    for f in game['franchise']:
     starters=[p for p in f.get('player',[]) if p['status']=='starter']
