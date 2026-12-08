@@ -36,6 +36,7 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: read
   id-token: write
 concurrency:
   group: fafl-dashboard-publish
@@ -233,7 +234,13 @@ jobs:
           if [ "${{ steps.schedule.outputs.score_status }}" = official ]; then
             test "${{ steps.bonus_mfl.outcome }}" = success
           fi
-          python scripts/write_mfl.py --league FAFL --official-week "$OFFICIAL_WEEK"
+          args=(--league FAFL --official-week "$OFFICIAL_WEEK")
+          if [ "${{ steps.schedule.outputs.score_status }}" = official ]; then
+            previous_bracket="$(mktemp)"
+            git show HEAD:docs/playoff-picture/bracket-data.json > "$previous_bracket"
+            args+=(--previous-bracket "$previous_bracket")
+          fi
+          python scripts/write_mfl.py "${args[@]}"
 
       - name: Build and reconcile dashboard Payouts
         id: payouts
@@ -313,6 +320,20 @@ jobs:
         with:
           path: docs
           name: github-pages-${{ github.run_attempt }}
+      - name: Wait for the uploaded Pages artifact to be visible
+        if: steps.schedule.outputs.should_run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq ".artifacts[] | select(.name == \"$ARTIFACT_NAME\" and .expired == false) | .id" | grep -q '[0-9]'; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Pages artifact upload has not appeared in the Actions API."
+          exit 1
       - uses: actions/deploy-pages@v4
         if: steps.schedule.outputs.should_run == 'true'
         id: deploy
