@@ -327,9 +327,10 @@ def render(data,week,status,n_sims,updated,through_week=None,write_index=True):
  template=(ROOT/'scripts/templates/playoff.html').read_text(encoding='utf8')
  out=ROOT/'docs/playoff-picture';out.mkdir(parents=True,exist_ok=True)
  through_week=week if through_week is None else through_week
- options=''.join(f'<option value="week-{w+1:02}.html"'+(' selected' if w==week else '')+f'>Week {w+1} Outlook</option>' for w in range(through_week,0,-1))
+ def outlook_label(w):return 'FINAL' if w>=12 else f'Week {w+1} Outlook'
+ options=''.join(f'<option value="week-{w+1:02}.html"'+(' selected' if w==week else '')+f'>{outlook_label(w)}</option>' for w in range(through_week,0,-1))
  dropdown=f'<div class="fafl-outlook-nav"><select aria-label="Weekly outlook" onchange="location.href=this.value">{options}</select></div>'
- replacements={'__GM_PROFILES__':json.dumps(profiles,allow_nan=False).replace('</','<\\/'),'__DATA__':json.dumps(data,allow_nan=False).replace('</','<\\/'),'__DRAFT__':json.dumps(draft,allow_nan=False).replace('</','<\\/'),'__SHIELD__':'https://www43.myfantasyleague.com/fflnetdynamic2019/22686_league_logo.jpg','__SEASON__':str(SEASON),'__OUTLOOK__':str(week+1),'__WEEK__':str(week),'__STATUS__':status.lower(),'__SIMS__':f'{n_sims:,}','__TRAINING__':'2021–2025','__UPDATED__':updated,'__DROPDOWN__':dropdown,'__FULL_FILE__':f'week-{week+1:02}.csv'}
+ replacements={'__GM_PROFILES__':json.dumps(profiles,allow_nan=False).replace('</','<\\/'),'__DATA__':json.dumps(data,allow_nan=False).replace('</','<\\/'),'__DRAFT__':json.dumps(draft,allow_nan=False).replace('</','<\\/'),'__SHIELD__':'https://www43.myfantasyleague.com/fflnetdynamic2019/22686_league_logo.jpg','__SEASON__':str(SEASON),'__HEADING__':outlook_label(week),'__WEEK__':str(week),'__STATUS__':status.lower(),'__SIMS__':f'{n_sims:,}','__TRAINING__':'2021–2025','__UPDATED__':updated,'__DROPDOWN__':dropdown,'__FULL_FILE__':f'week-{week+1:02}.csv'}
  for k,v in replacements.items():template=template.replace(k,v)
  page='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="clinch-method" content="score-coupled-clinch-v1-real"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FAFL Playoff Picture</title><style>:root{color-scheme:light dark}body{margin:0;padding:12px;background:light-dark(#f5f7fa,#151c25)}#fafl-playoff-design{max-width:1100px;margin:auto}a{color:light-dark(#235789,#89bce8)}</style></head><body>'+template+'</body></html>'
  filenames=[f'week-{week+1:02}.html']+(['index.html'] if write_index else [])
