@@ -2901,6 +2901,12 @@
       "team_a": "CAR",
       "team_b": "NOS",
       "blurb": "Carolina has swept this rivalry, but the Saints know they're the better team."
+    },
+    {
+      "week": 14,
+      "team_a": "HOU",
+      "team_b": "LVR",
+      "blurb": "Houston looks to avenge their last-place preseason ranking in a big way"
     }
   ]
 }
