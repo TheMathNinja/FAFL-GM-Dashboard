@@ -20,7 +20,8 @@
           "aggregate": 222.7,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "294-78"
+          "allPlayRecord": "294-78",
+          "abbrev": "CHI"
         }
       ],
       "remainingWeeks": 1,
@@ -43,7 +44,8 @@
           "aggregate": 236.6,
           "bankedPoints": 0,
           "odds": 70.67492442840427,
-          "allPlayRecord": "263-107-2"
+          "allPlayRecord": "263-107-2",
+          "abbrev": "PHI"
         },
         {
           "name": "New York Giants",
@@ -56,7 +58,8 @@
           "aggregate": 172.4,
           "bankedPoints": 0,
           "odds": 29.325075571595654,
-          "allPlayRecord": "173-199"
+          "allPlayRecord": "173-199",
+          "abbrev": "NYG"
         }
       ],
       "remainingWeeks": 2,
@@ -79,7 +82,8 @@
           "aggregate": 216.2,
           "bankedPoints": 0,
           "odds": 53.25837390156375,
-          "allPlayRecord": "237-135"
+          "allPlayRecord": "237-135",
+          "abbrev": "SFO"
         },
         {
           "name": "Dallas Cowboys",
@@ -92,7 +96,8 @@
           "aggregate": 196.5,
           "bankedPoints": 0,
           "odds": 46.74162609843627,
-          "allPlayRecord": "200-172"
+          "allPlayRecord": "200-172",
+          "abbrev": "DAL"
         }
       ],
       "remainingWeeks": 2,
@@ -115,7 +120,8 @@
           "aggregate": 166.5,
           "bankedPoints": 0,
           "odds": 55.19420500748238,
-          "allPlayRecord": "229-143"
+          "allPlayRecord": "229-143",
+          "abbrev": "NOS"
         },
         {
           "name": "Carolina Panthers",
@@ -128,7 +134,8 @@
           "aggregate": 174.4,
           "bankedPoints": 0,
           "odds": 44.8057949925176,
-          "allPlayRecord": "210-162"
+          "allPlayRecord": "210-162",
+          "abbrev": "CAR"
         }
       ],
       "remainingWeeks": 2,
@@ -151,7 +158,8 @@
           "aggregate": 168.0,
           "bankedPoints": 0,
           "odds": 55.77856792281146,
-          "allPlayRecord": "189-182-1"
+          "allPlayRecord": "189-182-1",
+          "abbrev": "TBB"
         },
         {
           "name": "Atlanta Falcons",
@@ -164,7 +172,8 @@
           "aggregate": 224.2,
           "bankedPoints": 0,
           "odds": 44.22143207718854,
-          "allPlayRecord": "182-190"
+          "allPlayRecord": "182-190",
+          "abbrev": "ATL"
         }
       ],
       "remainingWeeks": 1,
@@ -203,7 +212,8 @@
           "aggregate": 229.9,
           "bankedPoints": 0,
           "odds": 47.01649544295879,
-          "allPlayRecord": "166-206"
+          "allPlayRecord": "166-206",
+          "abbrev": "SEA"
         },
         {
           "name": "Washington Commanders",
@@ -216,7 +226,8 @@
           "aggregate": 260.8,
           "bankedPoints": 0,
           "odds": 52.98350455704121,
-          "allPlayRecord": "159-213"
+          "allPlayRecord": "159-213",
+          "abbrev": "WAS"
         }
       ],
       "remainingWeeks": 1,
@@ -239,7 +250,8 @@
           "aggregate": 233.4,
           "bankedPoints": 0,
           "odds": 48.69739014251916,
-          "allPlayRecord": "150-222"
+          "allPlayRecord": "150-222",
+          "abbrev": "DET"
         },
         {
           "name": "Arizona Cardinals",
@@ -252,7 +264,8 @@
           "aggregate": 159.0,
           "bankedPoints": 0,
           "odds": 51.30260985748084,
-          "allPlayRecord": "146-226"
+          "allPlayRecord": "146-226",
+          "abbrev": "ARI"
         }
       ],
       "remainingWeeks": 1,
@@ -275,7 +288,8 @@
           "aggregate": 101.9,
           "bankedPoints": 0,
           "odds": 37.22399117790335,
-          "allPlayRecord": "135-236-1"
+          "allPlayRecord": "135-236-1",
+          "abbrev": "GBP"
         },
         {
           "name": "Los Angeles Rams",
@@ -288,7 +302,8 @@
           "aggregate": 158.3,
           "bankedPoints": 0,
           "odds": 34.79564963588354,
-          "allPlayRecord": "114-258"
+          "allPlayRecord": "114-258",
+          "abbrev": "LAR"
         },
         {
           "name": "Minnesota Vikings",
@@ -301,7 +316,8 @@
           "aggregate": 179.8,
           "bankedPoints": 0,
           "odds": 27.980359186213104,
-          "allPlayRecord": "65-306-1"
+          "allPlayRecord": "65-306-1",
+          "abbrev": "MIN"
         }
       ],
       "remainingWeeks": 1,
@@ -324,7 +340,8 @@
           "aggregate": 184.0,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "274-98"
+          "allPlayRecord": "274-98",
+          "abbrev": "JAC"
         }
       ],
       "remainingWeeks": 1,
@@ -347,7 +364,8 @@
           "aggregate": 213.2,
           "bankedPoints": 0,
           "odds": 64.498980478805,
-          "allPlayRecord": "257-115"
+          "allPlayRecord": "257-115",
+          "abbrev": "LVR"
         },
         {
           "name": "Houston Texans",
@@ -360,7 +378,8 @@
           "aggregate": 192.5,
           "bankedPoints": 0,
           "odds": 35.50101952119491,
-          "allPlayRecord": "185-187"
+          "allPlayRecord": "185-187",
+          "abbrev": "HOU"
         }
       ],
       "remainingWeeks": 2,
@@ -383,7 +402,8 @@
           "aggregate": 173.0,
           "bankedPoints": 0,
           "odds": 69.31443756157162,
-          "allPlayRecord": "237-134-1"
+          "allPlayRecord": "237-134-1",
+          "abbrev": "DEN"
         },
         {
           "name": "Buffalo Bills",
@@ -396,7 +416,8 @@
           "aggregate": 228.1,
           "bankedPoints": 0,
           "odds": 30.685562438428338,
-          "allPlayRecord": "192-179-1"
+          "allPlayRecord": "192-179-1",
+          "abbrev": "BUF"
         }
       ],
       "remainingWeeks": 2,
@@ -419,7 +440,8 @@
           "aggregate": 215.5,
           "bankedPoints": 0,
           "odds": 46.466043953774054,
-          "allPlayRecord": "212-157-3"
+          "allPlayRecord": "212-157-3",
+          "abbrev": "BAL"
         },
         {
           "name": "Los Angeles Chargers",
@@ -432,7 +454,8 @@
           "aggregate": 184.7,
           "bankedPoints": 0,
           "odds": 53.533956046225875,
-          "allPlayRecord": "207-165"
+          "allPlayRecord": "207-165",
+          "abbrev": "LAC"
         }
       ],
       "remainingWeeks": 2,
@@ -455,7 +478,8 @@
           "aggregate": 258.1,
           "bankedPoints": 0,
           "odds": 57.71375519761948,
-          "allPlayRecord": "196-175-1"
+          "allPlayRecord": "196-175-1",
+          "abbrev": "MIA"
         },
         {
           "name": "Tennessee Titans",
@@ -468,7 +492,8 @@
           "aggregate": 213.3,
           "bankedPoints": 0,
           "odds": 42.28624480238052,
-          "allPlayRecord": "193-179"
+          "allPlayRecord": "193-179",
+          "abbrev": "TEN"
         }
       ],
       "remainingWeeks": 1,
@@ -507,7 +532,8 @@
           "aggregate": 189.8,
           "bankedPoints": 0,
           "odds": 48.45695780602363,
-          "allPlayRecord": "189-183"
+          "allPlayRecord": "189-183",
+          "abbrev": "NYJ"
         },
         {
           "name": "Cleveland Browns",
@@ -520,7 +546,8 @@
           "aggregate": 155.6,
           "bankedPoints": 0,
           "odds": 51.54304219397636,
-          "allPlayRecord": "173-199"
+          "allPlayRecord": "173-199",
+          "abbrev": "CLE"
         }
       ],
       "remainingWeeks": 1,
@@ -543,7 +570,8 @@
           "aggregate": 171.6,
           "bankedPoints": 0,
           "odds": 55.23235167579963,
-          "allPlayRecord": "170-202"
+          "allPlayRecord": "170-202",
+          "abbrev": "IND"
         },
         {
           "name": "Kansas City Chiefs",
@@ -556,7 +584,8 @@
           "aggregate": 76.6,
           "bankedPoints": 0,
           "odds": 44.76764832420037,
-          "allPlayRecord": "159-212-1"
+          "allPlayRecord": "159-212-1",
+          "abbrev": "KCC"
         }
       ],
       "remainingWeeks": 1,
@@ -579,7 +608,8 @@
           "aggregate": 176.5,
           "bankedPoints": 0,
           "odds": 41.59539746012611,
-          "allPlayRecord": "150-220-2"
+          "allPlayRecord": "150-220-2",
+          "abbrev": "NEP"
         },
         {
           "name": "Pittsburgh Steelers",
@@ -592,7 +622,8 @@
           "aggregate": 194.6,
           "bankedPoints": 0,
           "odds": 30.535588525633,
-          "allPlayRecord": "134-238"
+          "allPlayRecord": "134-238",
+          "abbrev": "PIT"
         },
         {
           "name": "Cincinnati Bengals",
@@ -605,7 +636,8 @@
           "aggregate": 175.7,
           "bankedPoints": 0,
           "odds": 27.869014014240896,
-          "allPlayRecord": "104-266-2"
+          "allPlayRecord": "104-266-2",
+          "abbrev": "CIN"
         }
       ],
       "remainingWeeks": 1,
@@ -628,7 +660,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "318-85"
+          "allPlayRecord": "318-85",
+          "abbrev": "CHI"
         }
       ],
       "remainingWeeks": 1,
@@ -651,7 +684,8 @@
           "aggregate": null,
           "bankedPoints": 236.6,
           "odds": 94.94732737825723,
-          "allPlayRecord": "292-109-2"
+          "allPlayRecord": "292-109-2",
+          "abbrev": "PHI"
         },
         {
           "name": "New York Giants",
@@ -664,7 +698,8 @@
           "aggregate": null,
           "bankedPoints": 172.4,
           "odds": 5.052672621742765,
-          "allPlayRecord": "181-222"
+          "allPlayRecord": "181-222",
+          "abbrev": "NYG"
         }
       ],
       "remainingWeeks": 1,
@@ -687,7 +722,8 @@
           "aggregate": null,
           "bankedPoints": 216.2,
           "odds": 67.65552706164021,
-          "allPlayRecord": "260-143"
+          "allPlayRecord": "260-143",
+          "abbrev": "SFO"
         },
         {
           "name": "Dallas Cowboys",
@@ -700,7 +736,8 @@
           "aggregate": null,
           "bankedPoints": 196.5,
           "odds": 32.34447293835978,
-          "allPlayRecord": "219-184"
+          "allPlayRecord": "219-184",
+          "abbrev": "DAL"
         }
       ],
       "remainingWeeks": 1,
@@ -723,7 +760,8 @@
           "aggregate": null,
           "bankedPoints": 166.5,
           "odds": 47.57121644014016,
-          "allPlayRecord": "234-169"
+          "allPlayRecord": "234-169",
+          "abbrev": "NOS"
         },
         {
           "name": "Carolina Panthers",
@@ -736,7 +774,8 @@
           "aggregate": null,
           "bankedPoints": 174.4,
           "odds": 52.42878355985982,
-          "allPlayRecord": "220-183"
+          "allPlayRecord": "220-183",
+          "abbrev": "CAR"
         }
       ],
       "remainingWeeks": 1,
@@ -759,7 +798,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 45.152602300076076,
-          "allPlayRecord": "207-196"
+          "allPlayRecord": "207-196",
+          "abbrev": "ATL"
         },
         {
           "name": "Washington Commanders",
@@ -772,7 +812,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 54.84739769992393,
-          "allPlayRecord": "190-213"
+          "allPlayRecord": "190-213",
+          "abbrev": "WAS"
         }
       ],
       "remainingWeeks": 1,
@@ -806,7 +847,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 51.22160424074556,
-          "allPlayRecord": "195-207-1"
+          "allPlayRecord": "195-207-1",
+          "abbrev": "TBB"
         },
         {
           "name": "Detroit Lions",
@@ -819,7 +861,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 48.77839575925444,
-          "allPlayRecord": "178-225"
+          "allPlayRecord": "178-225",
+          "abbrev": "DET"
         }
       ],
       "remainingWeeks": 1,
@@ -842,7 +885,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 65.44808054001415,
-          "allPlayRecord": "193-210"
+          "allPlayRecord": "193-210",
+          "abbrev": "SEA"
         },
         {
           "name": "Minnesota Vikings",
@@ -855,7 +899,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 34.55191945998586,
-          "allPlayRecord": "78-324-1"
+          "allPlayRecord": "78-324-1",
+          "abbrev": "MIN"
         }
       ],
       "remainingWeeks": 1,
@@ -878,7 +923,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 39.59120365427792,
-          "allPlayRecord": "150-253"
+          "allPlayRecord": "150-253",
+          "abbrev": "ARI"
         },
         {
           "name": "Green Bay Packers",
@@ -891,7 +937,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 30.708329324243515,
-          "allPlayRecord": "136-266-1"
+          "allPlayRecord": "136-266-1",
+          "abbrev": "GBP"
         },
         {
           "name": "Los Angeles Rams",
@@ -904,7 +951,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 29.700467021478577,
-          "allPlayRecord": "117-286"
+          "allPlayRecord": "117-286",
+          "abbrev": "LAR"
         }
       ],
       "remainingWeeks": 1,
@@ -927,7 +975,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "288-115"
+          "allPlayRecord": "288-115",
+          "abbrev": "JAC"
         }
       ],
       "remainingWeeks": 1,
@@ -950,7 +999,8 @@
           "aggregate": null,
           "bankedPoints": 213.2,
           "odds": 75.44462652000226,
-          "allPlayRecord": "277-126"
+          "allPlayRecord": "277-126",
+          "abbrev": "LVR"
         },
         {
           "name": "Houston Texans",
@@ -963,7 +1013,8 @@
           "aggregate": null,
           "bankedPoints": 192.5,
           "odds": 24.55537347999775,
-          "allPlayRecord": "202-201"
+          "allPlayRecord": "202-201",
+          "abbrev": "HOU"
         }
       ],
       "remainingWeeks": 1,
@@ -986,7 +1037,8 @@
           "aggregate": null,
           "bankedPoints": 173.0,
           "odds": 18.648706459488338,
-          "allPlayRecord": "246-156-1"
+          "allPlayRecord": "246-156-1",
+          "abbrev": "DEN"
         },
         {
           "name": "Buffalo Bills",
@@ -999,7 +1051,8 @@
           "aggregate": null,
           "bankedPoints": 228.1,
           "odds": 81.35129354051166,
-          "allPlayRecord": "218-184-1"
+          "allPlayRecord": "218-184-1",
+          "abbrev": "BUF"
         }
       ],
       "remainingWeeks": 1,
@@ -1022,7 +1075,8 @@
           "aggregate": null,
           "bankedPoints": 215.5,
           "odds": 72.6126240545315,
-          "allPlayRecord": "234-166-3"
+          "allPlayRecord": "234-166-3",
+          "abbrev": "BAL"
         },
         {
           "name": "Los Angeles Chargers",
@@ -1035,7 +1089,8 @@
           "aggregate": null,
           "bankedPoints": 184.7,
           "odds": 27.387375945468502,
-          "allPlayRecord": "222-181"
+          "allPlayRecord": "222-181",
+          "abbrev": "LAC"
         }
       ],
       "remainingWeeks": 1,
@@ -1058,7 +1113,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 86.21433126914087,
-          "allPlayRecord": "226-176-1"
+          "allPlayRecord": "226-176-1",
+          "abbrev": "MIA"
         },
         {
           "name": "Tennessee Titans",
@@ -1071,7 +1127,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 13.785668730859136,
-          "allPlayRecord": "214-189"
+          "allPlayRecord": "214-189",
+          "abbrev": "TEN"
         }
       ],
       "remainingWeeks": 1,
@@ -1105,7 +1162,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 54.197113427016305,
-          "allPlayRecord": "205-198"
+          "allPlayRecord": "205-198",
+          "abbrev": "NYJ"
         },
         {
           "name": "Indianapolis Colts",
@@ -1118,7 +1176,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 45.80288657298369,
-          "allPlayRecord": "177-226"
+          "allPlayRecord": "177-226",
+          "abbrev": "IND"
         }
       ],
       "remainingWeeks": 1,
@@ -1141,7 +1200,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 55.35071170443796,
-          "allPlayRecord": "175-228"
+          "allPlayRecord": "175-228",
+          "abbrev": "CLE"
         },
         {
           "name": "Pittsburgh Steelers",
@@ -1154,7 +1214,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 44.64928829556204,
-          "allPlayRecord": "152-251"
+          "allPlayRecord": "152-251",
+          "abbrev": "PIT"
         }
       ],
       "remainingWeeks": 1,
@@ -1177,7 +1238,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 31.673298643934157,
-          "allPlayRecord": "159-243-1"
+          "allPlayRecord": "159-243-1",
+          "abbrev": "KCC"
         },
         {
           "name": "New England Patriots",
@@ -1190,7 +1252,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 40.91425984000669,
-          "allPlayRecord": "162-239-2"
+          "allPlayRecord": "162-239-2",
+          "abbrev": "NEP"
         },
         {
           "name": "Cincinnati Bengals",
@@ -1203,7 +1266,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 27.412441516059143,
-          "allPlayRecord": "115-286-2"
+          "allPlayRecord": "115-286-2",
+          "abbrev": "CIN"
         }
       ],
       "remainingWeeks": 1,
@@ -1228,7 +1292,8 @@
           "aggregate": 222.7,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "294-78"
+          "allPlayRecord": "294-78",
+          "abbrev": "CHI"
         }
       ],
       "remainingWeeks": 1,
@@ -1251,7 +1316,8 @@
           "aggregate": 236.6,
           "bankedPoints": 0,
           "odds": 70.67492442840427,
-          "allPlayRecord": "263-107-2"
+          "allPlayRecord": "263-107-2",
+          "abbrev": "PHI"
         },
         {
           "name": "New York Giants",
@@ -1264,7 +1330,8 @@
           "aggregate": 172.4,
           "bankedPoints": 0,
           "odds": 29.325075571595654,
-          "allPlayRecord": "173-199"
+          "allPlayRecord": "173-199",
+          "abbrev": "NYG"
         }
       ],
       "remainingWeeks": 2,
@@ -1287,7 +1354,8 @@
           "aggregate": 216.2,
           "bankedPoints": 0,
           "odds": 53.25837390156375,
-          "allPlayRecord": "237-135"
+          "allPlayRecord": "237-135",
+          "abbrev": "SFO"
         },
         {
           "name": "Dallas Cowboys",
@@ -1300,7 +1368,8 @@
           "aggregate": 196.5,
           "bankedPoints": 0,
           "odds": 46.74162609843627,
-          "allPlayRecord": "200-172"
+          "allPlayRecord": "200-172",
+          "abbrev": "DAL"
         }
       ],
       "remainingWeeks": 2,
@@ -1323,7 +1392,8 @@
           "aggregate": 166.5,
           "bankedPoints": 0,
           "odds": 55.19420500748238,
-          "allPlayRecord": "229-143"
+          "allPlayRecord": "229-143",
+          "abbrev": "NOS"
         },
         {
           "name": "Carolina Panthers",
@@ -1336,7 +1406,8 @@
           "aggregate": 174.4,
           "bankedPoints": 0,
           "odds": 44.8057949925176,
-          "allPlayRecord": "210-162"
+          "allPlayRecord": "210-162",
+          "abbrev": "CAR"
         }
       ],
       "remainingWeeks": 2,
@@ -1359,7 +1430,8 @@
           "aggregate": 168.0,
           "bankedPoints": 0,
           "odds": 55.77856792281146,
-          "allPlayRecord": "189-182-1"
+          "allPlayRecord": "189-182-1",
+          "abbrev": "TBB"
         },
         {
           "name": "Atlanta Falcons",
@@ -1372,7 +1444,8 @@
           "aggregate": 224.2,
           "bankedPoints": 0,
           "odds": 44.22143207718854,
-          "allPlayRecord": "182-190"
+          "allPlayRecord": "182-190",
+          "abbrev": "ATL"
         }
       ],
       "remainingWeeks": 1,
@@ -1411,7 +1484,8 @@
           "aggregate": 229.9,
           "bankedPoints": 0,
           "odds": 47.01649544295879,
-          "allPlayRecord": "166-206"
+          "allPlayRecord": "166-206",
+          "abbrev": "SEA"
         },
         {
           "name": "Washington Commanders",
@@ -1424,7 +1498,8 @@
           "aggregate": 260.8,
           "bankedPoints": 0,
           "odds": 52.98350455704121,
-          "allPlayRecord": "159-213"
+          "allPlayRecord": "159-213",
+          "abbrev": "WAS"
         }
       ],
       "remainingWeeks": 1,
@@ -1447,7 +1522,8 @@
           "aggregate": 233.4,
           "bankedPoints": 0,
           "odds": 48.69739014251916,
-          "allPlayRecord": "150-222"
+          "allPlayRecord": "150-222",
+          "abbrev": "DET"
         },
         {
           "name": "Arizona Cardinals",
@@ -1460,7 +1536,8 @@
           "aggregate": 159.0,
           "bankedPoints": 0,
           "odds": 51.30260985748084,
-          "allPlayRecord": "146-226"
+          "allPlayRecord": "146-226",
+          "abbrev": "ARI"
         }
       ],
       "remainingWeeks": 1,
@@ -1483,7 +1560,8 @@
           "aggregate": 101.9,
           "bankedPoints": 0,
           "odds": 37.22399117790335,
-          "allPlayRecord": "135-236-1"
+          "allPlayRecord": "135-236-1",
+          "abbrev": "GBP"
         },
         {
           "name": "Los Angeles Rams",
@@ -1496,7 +1574,8 @@
           "aggregate": 158.3,
           "bankedPoints": 0,
           "odds": 34.79564963588354,
-          "allPlayRecord": "114-258"
+          "allPlayRecord": "114-258",
+          "abbrev": "LAR"
         },
         {
           "name": "Minnesota Vikings",
@@ -1509,7 +1588,8 @@
           "aggregate": 179.8,
           "bankedPoints": 0,
           "odds": 27.980359186213104,
-          "allPlayRecord": "65-306-1"
+          "allPlayRecord": "65-306-1",
+          "abbrev": "MIN"
         }
       ],
       "remainingWeeks": 1,
@@ -1532,7 +1612,8 @@
           "aggregate": 184.0,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "274-98"
+          "allPlayRecord": "274-98",
+          "abbrev": "JAC"
         }
       ],
       "remainingWeeks": 1,
@@ -1555,7 +1636,8 @@
           "aggregate": 213.2,
           "bankedPoints": 0,
           "odds": 64.498980478805,
-          "allPlayRecord": "257-115"
+          "allPlayRecord": "257-115",
+          "abbrev": "LVR"
         },
         {
           "name": "Houston Texans",
@@ -1568,7 +1650,8 @@
           "aggregate": 192.5,
           "bankedPoints": 0,
           "odds": 35.50101952119491,
-          "allPlayRecord": "185-187"
+          "allPlayRecord": "185-187",
+          "abbrev": "HOU"
         }
       ],
       "remainingWeeks": 2,
@@ -1591,7 +1674,8 @@
           "aggregate": 173.0,
           "bankedPoints": 0,
           "odds": 69.31443756157162,
-          "allPlayRecord": "237-134-1"
+          "allPlayRecord": "237-134-1",
+          "abbrev": "DEN"
         },
         {
           "name": "Buffalo Bills",
@@ -1604,7 +1688,8 @@
           "aggregate": 228.1,
           "bankedPoints": 0,
           "odds": 30.685562438428338,
-          "allPlayRecord": "192-179-1"
+          "allPlayRecord": "192-179-1",
+          "abbrev": "BUF"
         }
       ],
       "remainingWeeks": 2,
@@ -1627,7 +1712,8 @@
           "aggregate": 215.5,
           "bankedPoints": 0,
           "odds": 46.466043953774054,
-          "allPlayRecord": "212-157-3"
+          "allPlayRecord": "212-157-3",
+          "abbrev": "BAL"
         },
         {
           "name": "Los Angeles Chargers",
@@ -1640,7 +1726,8 @@
           "aggregate": 184.7,
           "bankedPoints": 0,
           "odds": 53.533956046225875,
-          "allPlayRecord": "207-165"
+          "allPlayRecord": "207-165",
+          "abbrev": "LAC"
         }
       ],
       "remainingWeeks": 2,
@@ -1663,7 +1750,8 @@
           "aggregate": 258.1,
           "bankedPoints": 0,
           "odds": 57.71375519761948,
-          "allPlayRecord": "196-175-1"
+          "allPlayRecord": "196-175-1",
+          "abbrev": "MIA"
         },
         {
           "name": "Tennessee Titans",
@@ -1676,7 +1764,8 @@
           "aggregate": 213.3,
           "bankedPoints": 0,
           "odds": 42.28624480238052,
-          "allPlayRecord": "193-179"
+          "allPlayRecord": "193-179",
+          "abbrev": "TEN"
         }
       ],
       "remainingWeeks": 1,
@@ -1715,7 +1804,8 @@
           "aggregate": 189.8,
           "bankedPoints": 0,
           "odds": 48.45695780602363,
-          "allPlayRecord": "189-183"
+          "allPlayRecord": "189-183",
+          "abbrev": "NYJ"
         },
         {
           "name": "Cleveland Browns",
@@ -1728,7 +1818,8 @@
           "aggregate": 155.6,
           "bankedPoints": 0,
           "odds": 51.54304219397636,
-          "allPlayRecord": "173-199"
+          "allPlayRecord": "173-199",
+          "abbrev": "CLE"
         }
       ],
       "remainingWeeks": 1,
@@ -1751,7 +1842,8 @@
           "aggregate": 171.6,
           "bankedPoints": 0,
           "odds": 55.23235167579963,
-          "allPlayRecord": "170-202"
+          "allPlayRecord": "170-202",
+          "abbrev": "IND"
         },
         {
           "name": "Kansas City Chiefs",
@@ -1764,7 +1856,8 @@
           "aggregate": 76.6,
           "bankedPoints": 0,
           "odds": 44.76764832420037,
-          "allPlayRecord": "159-212-1"
+          "allPlayRecord": "159-212-1",
+          "abbrev": "KCC"
         }
       ],
       "remainingWeeks": 1,
@@ -1787,7 +1880,8 @@
           "aggregate": 176.5,
           "bankedPoints": 0,
           "odds": 41.59539746012611,
-          "allPlayRecord": "150-220-2"
+          "allPlayRecord": "150-220-2",
+          "abbrev": "NEP"
         },
         {
           "name": "Pittsburgh Steelers",
@@ -1800,7 +1894,8 @@
           "aggregate": 194.6,
           "bankedPoints": 0,
           "odds": 30.535588525633,
-          "allPlayRecord": "134-238"
+          "allPlayRecord": "134-238",
+          "abbrev": "PIT"
         },
         {
           "name": "Cincinnati Bengals",
@@ -1813,7 +1908,8 @@
           "aggregate": 175.7,
           "bankedPoints": 0,
           "odds": 27.869014014240896,
-          "allPlayRecord": "104-266-2"
+          "allPlayRecord": "104-266-2",
+          "abbrev": "CIN"
         }
       ],
       "remainingWeeks": 1,
@@ -1836,7 +1932,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "318-85"
+          "allPlayRecord": "318-85",
+          "abbrev": "CHI"
         }
       ],
       "remainingWeeks": 1,
@@ -1859,7 +1956,8 @@
           "aggregate": null,
           "bankedPoints": 236.6,
           "odds": 94.94732737825723,
-          "allPlayRecord": "292-109-2"
+          "allPlayRecord": "292-109-2",
+          "abbrev": "PHI"
         },
         {
           "name": "New York Giants",
@@ -1872,7 +1970,8 @@
           "aggregate": null,
           "bankedPoints": 172.4,
           "odds": 5.052672621742765,
-          "allPlayRecord": "181-222"
+          "allPlayRecord": "181-222",
+          "abbrev": "NYG"
         }
       ],
       "remainingWeeks": 1,
@@ -1895,7 +1994,8 @@
           "aggregate": null,
           "bankedPoints": 216.2,
           "odds": 67.65552706164021,
-          "allPlayRecord": "260-143"
+          "allPlayRecord": "260-143",
+          "abbrev": "SFO"
         },
         {
           "name": "Dallas Cowboys",
@@ -1908,7 +2008,8 @@
           "aggregate": null,
           "bankedPoints": 196.5,
           "odds": 32.34447293835978,
-          "allPlayRecord": "219-184"
+          "allPlayRecord": "219-184",
+          "abbrev": "DAL"
         }
       ],
       "remainingWeeks": 1,
@@ -1931,7 +2032,8 @@
           "aggregate": null,
           "bankedPoints": 166.5,
           "odds": 47.57121644014016,
-          "allPlayRecord": "234-169"
+          "allPlayRecord": "234-169",
+          "abbrev": "NOS"
         },
         {
           "name": "Carolina Panthers",
@@ -1944,7 +2046,8 @@
           "aggregate": null,
           "bankedPoints": 174.4,
           "odds": 52.42878355985982,
-          "allPlayRecord": "220-183"
+          "allPlayRecord": "220-183",
+          "abbrev": "CAR"
         }
       ],
       "remainingWeeks": 1,
@@ -1967,7 +2070,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 45.152602300076076,
-          "allPlayRecord": "207-196"
+          "allPlayRecord": "207-196",
+          "abbrev": "ATL"
         },
         {
           "name": "Washington Commanders",
@@ -1980,7 +2084,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 54.84739769992393,
-          "allPlayRecord": "190-213"
+          "allPlayRecord": "190-213",
+          "abbrev": "WAS"
         }
       ],
       "remainingWeeks": 1,
@@ -2014,7 +2119,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 51.22160424074556,
-          "allPlayRecord": "195-207-1"
+          "allPlayRecord": "195-207-1",
+          "abbrev": "TBB"
         },
         {
           "name": "Detroit Lions",
@@ -2027,7 +2133,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 48.77839575925444,
-          "allPlayRecord": "178-225"
+          "allPlayRecord": "178-225",
+          "abbrev": "DET"
         }
       ],
       "remainingWeeks": 1,
@@ -2050,7 +2157,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 65.44808054001415,
-          "allPlayRecord": "193-210"
+          "allPlayRecord": "193-210",
+          "abbrev": "SEA"
         },
         {
           "name": "Minnesota Vikings",
@@ -2063,7 +2171,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 34.55191945998586,
-          "allPlayRecord": "78-324-1"
+          "allPlayRecord": "78-324-1",
+          "abbrev": "MIN"
         }
       ],
       "remainingWeeks": 1,
@@ -2086,7 +2195,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 39.59120365427792,
-          "allPlayRecord": "150-253"
+          "allPlayRecord": "150-253",
+          "abbrev": "ARI"
         },
         {
           "name": "Green Bay Packers",
@@ -2099,7 +2209,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 30.708329324243515,
-          "allPlayRecord": "136-266-1"
+          "allPlayRecord": "136-266-1",
+          "abbrev": "GBP"
         },
         {
           "name": "Los Angeles Rams",
@@ -2112,7 +2223,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 29.700467021478577,
-          "allPlayRecord": "117-286"
+          "allPlayRecord": "117-286",
+          "abbrev": "LAR"
         }
       ],
       "remainingWeeks": 1,
@@ -2135,7 +2247,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 100.0,
-          "allPlayRecord": "288-115"
+          "allPlayRecord": "288-115",
+          "abbrev": "JAC"
         }
       ],
       "remainingWeeks": 1,
@@ -2158,7 +2271,8 @@
           "aggregate": null,
           "bankedPoints": 213.2,
           "odds": 75.44462652000226,
-          "allPlayRecord": "277-126"
+          "allPlayRecord": "277-126",
+          "abbrev": "LVR"
         },
         {
           "name": "Houston Texans",
@@ -2171,7 +2285,8 @@
           "aggregate": null,
           "bankedPoints": 192.5,
           "odds": 24.55537347999775,
-          "allPlayRecord": "202-201"
+          "allPlayRecord": "202-201",
+          "abbrev": "HOU"
         }
       ],
       "remainingWeeks": 1,
@@ -2194,7 +2309,8 @@
           "aggregate": null,
           "bankedPoints": 173.0,
           "odds": 18.648706459488338,
-          "allPlayRecord": "246-156-1"
+          "allPlayRecord": "246-156-1",
+          "abbrev": "DEN"
         },
         {
           "name": "Buffalo Bills",
@@ -2207,7 +2323,8 @@
           "aggregate": null,
           "bankedPoints": 228.1,
           "odds": 81.35129354051166,
-          "allPlayRecord": "218-184-1"
+          "allPlayRecord": "218-184-1",
+          "abbrev": "BUF"
         }
       ],
       "remainingWeeks": 1,
@@ -2230,7 +2347,8 @@
           "aggregate": null,
           "bankedPoints": 215.5,
           "odds": 72.6126240545315,
-          "allPlayRecord": "234-166-3"
+          "allPlayRecord": "234-166-3",
+          "abbrev": "BAL"
         },
         {
           "name": "Los Angeles Chargers",
@@ -2243,7 +2361,8 @@
           "aggregate": null,
           "bankedPoints": 184.7,
           "odds": 27.387375945468502,
-          "allPlayRecord": "222-181"
+          "allPlayRecord": "222-181",
+          "abbrev": "LAC"
         }
       ],
       "remainingWeeks": 1,
@@ -2266,7 +2385,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 86.21433126914087,
-          "allPlayRecord": "226-176-1"
+          "allPlayRecord": "226-176-1",
+          "abbrev": "MIA"
         },
         {
           "name": "Tennessee Titans",
@@ -2279,7 +2399,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 13.785668730859136,
-          "allPlayRecord": "214-189"
+          "allPlayRecord": "214-189",
+          "abbrev": "TEN"
         }
       ],
       "remainingWeeks": 1,
@@ -2313,7 +2434,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 54.197113427016305,
-          "allPlayRecord": "205-198"
+          "allPlayRecord": "205-198",
+          "abbrev": "NYJ"
         },
         {
           "name": "Indianapolis Colts",
@@ -2326,7 +2448,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 45.80288657298369,
-          "allPlayRecord": "177-226"
+          "allPlayRecord": "177-226",
+          "abbrev": "IND"
         }
       ],
       "remainingWeeks": 1,
@@ -2349,7 +2472,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 55.35071170443796,
-          "allPlayRecord": "175-228"
+          "allPlayRecord": "175-228",
+          "abbrev": "CLE"
         },
         {
           "name": "Pittsburgh Steelers",
@@ -2362,7 +2486,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 44.64928829556204,
-          "allPlayRecord": "152-251"
+          "allPlayRecord": "152-251",
+          "abbrev": "PIT"
         }
       ],
       "remainingWeeks": 1,
@@ -2385,7 +2510,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 31.673298643934157,
-          "allPlayRecord": "159-243-1"
+          "allPlayRecord": "159-243-1",
+          "abbrev": "KCC"
         },
         {
           "name": "New England Patriots",
@@ -2398,7 +2524,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 40.91425984000669,
-          "allPlayRecord": "162-239-2"
+          "allPlayRecord": "162-239-2",
+          "abbrev": "NEP"
         },
         {
           "name": "Cincinnati Bengals",
@@ -2411,7 +2538,8 @@
           "aggregate": null,
           "bankedPoints": 0,
           "odds": 27.412441516059143,
-          "allPlayRecord": "115-286-2"
+          "allPlayRecord": "115-286-2",
+          "abbrev": "CIN"
         }
       ],
       "remainingWeeks": 1,

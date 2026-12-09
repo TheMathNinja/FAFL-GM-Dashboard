@@ -8,6 +8,8 @@ import argparse, csv, html, io, json, math, re, urllib.request
 import numpy as np
 import openpyxl
 import probability as prob
+from import_trophy_results import codes_for
+from nfl_teams import mfl_team
 
 ROOT=Path(__file__).resolve().parents[1]
 BOOKS={'ADL':'1iu7oJUQ8IEhHDTp5RiArK7oTD4-DmjTbI1xtOwuwRBI','FAFL':'1yWEzFx8hKhhlTQ47gacHSQXmZtPsX9k7hB2s6D6-g3k'}
@@ -105,6 +107,7 @@ def update_postseason_records(games):
 
 def make_games(field,completed,scoreweeks,elo,scale):
     prob.scale=scale
+    franchise_codes=codes_for("FAFL", 2026)
     ap_records=all_play_records(field,completed,scoreweeks)
     teams={html.unescape(t['name']):dict(t,name=html.unescape(t['name'])) for ts in field.values() for t in ts}
     if len(teams)!=32:raise ValueError('Expected 32 distinct teams')
@@ -122,7 +125,7 @@ def make_games(field,completed,scoreweeks,elo,scale):
         for n in ns:
             t=teams[n];bank=points(n,first) if first and first<w else 0
             now=points(n,w) if w<=completed else None
-            ts.append(dict(name=n,logo=t['logo'],seed=ranks[n],record=t['record'],allPlayRecord=ap_records.get(n, {}).get(min(completed,w-1)),allPlayPct=ap[n]/(31*min(completed,w-1))*100,elo=es[n],points=now,aggregate=now+bank if now is not None else None,bankedPoints=bank))
+            ts.append(dict(name=n,abbrev=mfl_team(franchise_codes[int(t['franchise_id'])-1], strict=True) if 'franchise_id' in t else None,logo=t['logo'],seed=ranks[n],record=t['record'],allPlayRecord=ap_records.get(n, {}).get(min(completed,w-1)),allPlayPct=ap[n]/(31*min(completed,w-1))*100,elo=es[n],points=now,aggregate=now+bank if now is not None else None,bankedPoints=bank))
         legs=2 if first==w else 1
         odds=prob.two_leg(ts) if legs==2 and len(ts)>1 else prob.softmax([prob.c*t['elo']+t['bankedPoints']/scale for t in ts])
         g=dict(week=w,conference=conf,category=cat,title=title,teams=ts,remainingWeeks=legs,probabilityLabel='win prob')
