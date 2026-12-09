@@ -228,7 +228,7 @@ def main():
     for report in out.glob('*.html'):
         if report.name.startswith('bracket'):continue
         content=report.read_text(encoding='utf8')
-        if 'src="bracket.html"' in content:report.write_text(content.replace('src="bracket.html"',f'src="{archive}"'),encoding='utf8')
+        if 'src="bracket.html"' in content:report.write_text(content.replace('src="bracket.html"',f'src="{archive}?v=series-divider-2"'),encoding='utf8')
     (out/'bracket.html').write_text(text,encoding='utf8');(out/'bracket-data.json').write_text(json.dumps(data,indent=2,allow_nan=False),encoding='utf8')
     print(f'{league}: built {len(games)} games from completed Week {completed}; points scale {scale:.3f}')
 if __name__=='__main__':main()
