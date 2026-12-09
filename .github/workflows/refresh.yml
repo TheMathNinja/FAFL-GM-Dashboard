@@ -197,26 +197,6 @@ jobs:
         if: steps.schedule.outputs.should_run == 'true'
         run: python scripts/build.py --stage playoff --status '${{ steps.schedule.outputs.score_status }}'
 
-      - name: Build selected Bonus Games dashboard
-        id: bonus_dashboard
-        continue-on-error: true
-        if: steps.schedule.outputs.should_run == 'true' && steps.playoffs.outcome == 'success'
-        run: |
-          pip install numpy==2.3.5 pandas==2.3.3
-          python -m unittest discover -s tests -p test_bonus_predictor.py -v
-          python -m unittest discover -s tests -p test_bonus_outlook_archive.py -v
-          python scripts/bonus_module.py --league FAFL --root . --out docs/bonus-games --simulations 12000 ${{ inputs.score_revision != '' && '--current-week-only' || '' }}
-          python scripts/verify_quarterly_sync.py --league FAFL --root .
-
-      - name: Require synchronized quarterly forecasts before publication
-        if: steps.schedule.outputs.should_run == 'true'
-        env:
-          PLAYOFF_RESULT: ${{ steps.playoffs.outcome }}
-          BONUS_RESULT: ${{ steps.bonus_dashboard.outcome }}
-        run: |
-          test "$PLAYOFF_RESULT" = success
-          test "$BONUS_RESULT" = success
-
       - name: Build playoff bracket from official workbook Elo
         id: bracket
         continue-on-error: true
@@ -240,7 +220,30 @@ jobs:
             git show HEAD:docs/playoff-picture/bracket-data.json > "$previous_bracket"
             args+=(--previous-bracket "$previous_bracket")
           fi
-          python scripts/write_mfl.py "${args[@]}"
+          python scripts/write_mfl.py "${args[@]}" --verified-plan "$RUNNER_TEMP/verified-postseason-plan.json"
+
+      - name: Build selected Bonus Games dashboard
+        id: bonus_dashboard
+        continue-on-error: true
+        if: steps.schedule.outputs.should_run == 'true' && steps.playoffs.outcome == 'success'
+        run: |
+          pip install numpy==2.3.5 pandas==2.3.3
+          python -m unittest discover -s tests -p test_bonus_predictor.py -v
+          python -m unittest discover -s tests -p test_bonus_outlook_archive.py -v
+          python scripts/bonus_module.py --league FAFL --root . --out docs/bonus-games --simulations 12000 ${{ inputs.score_revision != '' && '--current-week-only' || '' }}
+          python scripts/verify_quarterly_sync.py --league FAFL --root .
+          if [ -f "$RUNNER_TEMP/verified-postseason-plan.json" ]; then
+            python scripts/verify_gameday_schedule.py "$RUNNER_TEMP/verified-postseason-plan.json"
+          fi
+
+      - name: Require synchronized quarterly forecasts before publication
+        if: steps.schedule.outputs.should_run == 'true'
+        env:
+          PLAYOFF_RESULT: ${{ steps.playoffs.outcome }}
+          BONUS_RESULT: ${{ steps.bonus_dashboard.outcome }}
+        run: |
+          test "$PLAYOFF_RESULT" = success
+          test "$BONUS_RESULT" = success
 
       - name: Build and reconcile dashboard Payouts
         id: payouts
