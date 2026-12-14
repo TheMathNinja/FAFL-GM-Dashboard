@@ -8,9 +8,11 @@ ordered_steps = [
     "Publish official workbook Elo",
     "Synchronize and collect official Bonus Games verification",
     "Build playoff forecast and Game of the Week swing data",
+    "Build playoff bracket from official workbook Elo",
+    "Reconcile completed three-team postseason matchups in MFL",
+    "Enter and verify next postseason schedule in MFL",
     "Build selected Bonus Games dashboard",
     "Require synchronized quarterly forecasts before publication",
-    "Build playoff bracket from official workbook Elo",
     "Confirm weekly publication and record processed scores",
 ]
 positions = [workflow.find(f"- name: {name}") for name in ordered_steps]
