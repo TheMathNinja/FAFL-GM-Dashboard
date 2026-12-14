@@ -1,10 +1,39 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "week": 11,
-  "run_id": "45792546042",
-  "score_revision": "980f6c9b1668ec68cc7eeb0acf5e104612fc57a69611de7a9cb73dff3f5dcb42",
+  "week": 13,
+  "run_id": "49187428119",
+  "score_revision": "f22a055b321757ee1d389e03e0b266f1fd09ffa72ae75295207cb2abc4f14f74",
   "ext_pr": [],
-  "all_play": [],
+  "all_play": [
+    {
+      "franchise_id": "0015",
+      "franchise": "San Francisco 49ers",
+      "old_wins": 23,
+      "new_wins": 22,
+      "score_corrected": false
+    },
+    {
+      "franchise_id": "0021",
+      "franchise": "Baltimore Ravens",
+      "old_wins": 22,
+      "new_wins": 23,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0024",
+      "franchise": "Pittsburgh Steelers",
+      "old_wins": 18,
+      "new_wins": 17,
+      "score_corrected": false
+    },
+    {
+      "franchise_id": "0025",
+      "franchise": "Houston Texans",
+      "old_wins": 17,
+      "new_wins": 18,
+      "score_corrected": true
+    }
+  ],
   "bonus_games": []
 }
