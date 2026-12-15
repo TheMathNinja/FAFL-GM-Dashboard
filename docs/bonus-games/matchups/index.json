@@ -1,8 +1,8 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "currentWeek": 14,
-  "publishedThroughWeek": 13,
+  "currentWeek": 15,
+  "publishedThroughWeek": 14,
   "weeks": [
     1,
     2,
@@ -17,7 +17,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
-  "generatedAt": "2026-12-14T00:54:05.170091+00:00"
+  "generatedAt": "2026-12-15T05:21:07.200746+00:00"
 }

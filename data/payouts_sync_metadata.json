@@ -1,11 +1,11 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "through_week": 13,
-  "run_id": "49187428119",
+  "through_week": 14,
+  "run_id": "49469641388",
   "status": "success",
-  "verified_at": "2026-12-14T00:56:18.188974+00:00",
-  "source_sha256": "4c944973241ce742b22b9a1d453739bf9a0f83cfed4b752c887dc16c438ffd0c",
+  "verified_at": "2026-12-15T05:23:31.939898+00:00",
+  "source_sha256": "6a12078d200db5aea4807dfc60eb14b711e472b95b5f91bf63989e8e3ee87f0c",
   "awards": {
     "Week 1": [
       "WAS",
@@ -138,14 +138,14 @@
       "MIA"
     ],
     "Week 14": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "CHI",
+      "CAR",
+      "CHI",
+      "CHI",
+      "BUF",
+      "BUF",
+      "PIT",
+      "BUF"
     ],
     "Week 15": [
       "",
