@@ -3,6 +3,7 @@
 No future workbook rating or unpublished game result is used. Current-season
 qualification stays owned by the existing forecast, with postseason progression here.
 """
+from football_season import current_season
 from pathlib import Path
 import argparse, csv, html, io, json, math, re, urllib.request
 import numpy as np
@@ -116,7 +117,7 @@ def score_order_key(team, total):
 
 def make_games(field,completed,scoreweeks,elo,scale):
     prob.scale=scale
-    franchise_codes=codes_for("FAFL", 2026)
+    franchise_codes=codes_for("FAFL", current_season())
     ap_records=all_play_records(field,completed,scoreweeks)
     teams={html.unescape(t['name']):dict(t,name=html.unescape(t['name'])) for ts in field.values() for t in ts}
     if len(teams)!=32:raise ValueError('Expected 32 distinct teams')
@@ -192,7 +193,7 @@ def make_games(field,completed,scoreweeks,elo,scale):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--league',choices=BOOKS,required=True);p.add_argument('--book');a=p.parse_args();league=a.league
-    year=2026;out=ROOT/'docs/playoff-picture';page=(out/'index.html').read_text(encoding='utf8');field=json.JSONDecoder().raw_decode(page.split('const data=',1)[1].lstrip())[0]
+    year=current_season();out=ROOT/'docs/playoff-picture';page=(out/'index.html').read_text(encoding='utf8');field=json.JSONDecoder().raw_decode(page.split('const data=',1)[1].lstrip())[0]
     if league=='ADL':completed=int(next(csv.DictReader((ROOT/'data/playoff_picture_metadata.csv').open()))['through_week'])
     else:completed=int(json.loads((ROOT/'data/current_forecast.json').read_text())['through_week'])
     if league=='FAFL' and not a.book:

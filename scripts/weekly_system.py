@@ -6,7 +6,8 @@ import numpy as np
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[1]
-SEASON=2026
+from football_season import current_season
+SEASON=current_season()
 ELO_CONFIG={
  2026:dict(base=10.0,scale=400.0,weights=np.array([0.3153683886,0.3527872871,0.3318443243]),
            k=np.array([1.814857758,2.64520699,2.035659131,1.585434349,1.280374471,
@@ -14,6 +15,10 @@ ELO_CONFIG={
                        1.705620523,2.020286138,2.366851274,2.731157759,3.099047419,
                        3.456362083,3.788943577]))
 }
+
+# Carry forward the reviewed model. Each year still needs its own verified seed.
+if SEASON > 2026:
+ ELO_CONFIG.setdefault(SEASON, ELO_CONFIG[max(y for y in ELO_CONFIG if y < SEASON)])
 
 def all_play(values):
  values=np.asarray(values,float)

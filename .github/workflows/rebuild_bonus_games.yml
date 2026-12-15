@@ -26,7 +26,7 @@ on:
       - scripts/verify_quarterly_sync.py
       - data/historical_weekly.csv
       - data/predecessors.csv
-      - data/predecessors_2026.csv
+      - data/predecessors_*.csv
 permissions:
   contents: write
   pages: write

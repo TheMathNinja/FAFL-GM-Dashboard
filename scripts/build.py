@@ -10,7 +10,8 @@ from rules import fafl_outcomes,rank_field,orderkeys
 from weekly_system import calculate_elo,calculate_bonus_games
 
 ROOT=Path(__file__).resolve().parents[1]
-SEASON=2026
+from football_season import current_season
+SEASON=current_season()
 FEATURES=['current_pot','prior_ap','prior_pot']
 
 def pool_unstarted_quarter_bonus(bonus_prob,through_week,league_total=16.):
@@ -46,10 +47,9 @@ def export(kind,year=SEASON,**params):
    time.sleep(2**attempt)
 
 def completed_week(today=None):
- today=today or datetime.now(timezone.utc).date()
- september=date(SEASON,9,1);labor=september+timedelta(days=(-september.weekday())%7)
- first_tuesday=labor+timedelta(days=8)
- return min(17,max(0,(today-first_tuesday).days//7+1))
+ from football_season import EASTERN, correction_dates
+ today=today or datetime.now(EASTERN).date()
+ return sum(today >= due-timedelta(days=2) for due in correction_dates(SEASON).values())
 
 def historical():
  d=pd.read_csv(ROOT/'data/historical_weekly.csv',dtype={'franchise_id':str,'division':str,'conference':str})
@@ -64,7 +64,7 @@ def prior_features(history,links):
  return links.merge(prior,on=['season','previous_id'],how='left')
 
 def load_links():
- links=pd.concat([pd.read_csv(ROOT/'data'/name,dtype={'franchise_id':str,'previous_id':str}) for name in ['predecessors.csv','predecessors_2026.csv']],ignore_index=True)
+ links=pd.concat([pd.read_csv(ROOT/'data'/name,dtype={'franchise_id':str,'previous_id':str}) for name in ['predecessors.csv']+[f'predecessors_{y}.csv' for y in range(2026,SEASON+1)]],ignore_index=True)
  for c in ['franchise_id','previous_id']:links[c]=links[c].str.zfill(4)
  if links.duplicated(['season','franchise_id']).any():raise ValueError('Duplicate predecessor mapping')
  return links

@@ -2,13 +2,14 @@
 import json
 from pathlib import Path
 from collections import defaultdict, Counter
+from football_season import current_season
 from gm_profiles import GM_ALIASES, _career_rows, _normalized
 
 ROOT=Path(__file__).resolve().parents[1]
 canonical={}
 for row in sorted(json.loads((ROOT/'data/gm_career_seasons.json').read_text()),key=lambda r:r['season']):
     for name in row['gm'].split(','):canonical[_normalized(name)]=name.strip()
-for row in json.loads((ROOT/'data/current_gms_2026.json').read_text())['profiles'].values():
+for row in json.loads((ROOT/f'data/current_gms_{current_season()}.json').read_text())['profiles'].values():
     for name in row['gm'].split(','):canonical[_normalized(name)]=name.strip()
 for name,aliases in GM_ALIASES.items():
     canonical[_normalized(name)]=name
@@ -26,7 +27,7 @@ def majority_franchise(rows, active):
     return max((r for r in rows if identity(r) in tied),key=lambda r:r['season'])['name']
 def build():
     history=json.loads((ROOT/'data/gm_career_seasons.json').read_text())
-    roster=json.loads((ROOT/'data/current_gms_2026.json').read_text())
+    roster=json.loads((ROOT/f'data/current_gms_{current_season()}.json').read_text())
     current=roster['profiles']; groups=defaultdict(list)
     names=sorted({p for r in history for p in people(r['gm'])}|{p for r in current.values() for p in people(r['gm'])})
     for person in names:

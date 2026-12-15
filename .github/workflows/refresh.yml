@@ -45,7 +45,6 @@ jobs:
   refresh:
     runs-on: ubuntu-24.04
     env:
-      CURRENT_SEASON: "2026"
       LEAGUE_ID: "22686"
       READY_WEEK: ${{ inputs.ready_week }}
       TRIGGERED_AT: ${{ inputs.triggered_at }}
@@ -55,6 +54,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      - name: Select football season including January playoffs
+        run: |
+          read -r year month <<< "$(TZ=America/New_York date '+%Y %m')"
+          echo "CURRENT_SEASON=$((year - (10#$month == 1)))" >> "$GITHUB_ENV"
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
@@ -66,18 +69,20 @@ jobs:
       - name: Select Eastern-time schedule slot
         id: schedule
         env:
-          CURRENT_SEASON: '2026'
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           SCORE_STATUS: ${{ inputs.score_status || 'reported' }}
         run: python scripts/score_schedule.py
+      - name: Validate season inputs before any league writes
+        if: steps.schedule.outputs.should_run == 'true'
+        run: python3 scripts/check_season_inputs.py FAFL --archive-previous
       - name: Install dependencies and validate
         if: steps.schedule.outputs.should_run == 'true'
         run: |
           pip install -r requirements.txt
           python -m unittest discover -s tests -p test_exact_clinching.py -v
           python -m unittest discover -s tests -p test_forecast_import_boundary.py -v
-          python scripts/fit_fafl_scoring.py --root . --all-seasons
+          python scripts/fit_fafl_scoring.py --season "$CURRENT_SEASON" --root . --all-seasons
           python scripts/check_weekly_workflow_order.py
           python -m unittest discover -s tests -v
       - name: Restore pinned Playoff Picture browser cache
@@ -115,7 +120,7 @@ jobs:
         run: python scripts/build.py --stage source --status '${{ steps.schedule.outputs.score_status }}'
       - name: Refresh scoring-model forecast bye inputs
         if: steps.schedule.outputs.should_run == 'true' && inputs.score_revision == ''
-        run: python scripts/forecast_byes.py --root . --refresh-current
+        run: python scripts/forecast_byes.py --season "$CURRENT_SEASON" --root . --refresh-current
 
       - name: Build comparison-only Elo shadow
         id: elo_shadow

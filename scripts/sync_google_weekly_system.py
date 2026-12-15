@@ -18,8 +18,10 @@ def column_name(index):
 
 credentials=json.loads(os.environ['GOOGLE_SERVICE_ACCOUNT_JSON'])
 client=gspread.service_account_from_dict(credentials, http_client=gspread.BackOffHTTPClient)
-elo=client.open_by_key(ELO_ID).worksheet('2026')
+season=int(os.environ['CURRENT_SEASON'])
+elo=client.open_by_key(ELO_ID).worksheet(str(season))
 scores=pd.read_csv(ROOT/'data/current_weekly.csv',dtype={'franchise_id':str})
+if set(scores.season) != {season}: raise ValueError('Weekly scores from wrong season')
 context=json.loads((ROOT/'data/weekly_source_context.json').read_text(encoding='utf8'))
 name_by_id={str(f['id']).zfill(4):f['name'] for f in context['meta']}
 scores['franchise_id']=scores.franchise_id.map(lambda x:str(x).zfill(4))
@@ -52,7 +54,7 @@ for _ in range(12):
  for w,col in enumerate(cols):
   raw=elo.get(f'{column_name(col)}2:{column_name(col)}33',value_render_option='UNFORMATTED_VALUE')
   vals=[float(r[0]) if r and isinstance(r[0],(int,float)) else np.nan for r in raw]
-  parts.extend(dict(season=2026,week=w,franchise_name=n,elo=v) for n,v in zip(team_names,vals))
+  parts.extend(dict(season=season,week=w,franchise_name=n,elo=v) for n,v in zip(team_names,vals))
  candidate=pd.DataFrame(parts)
  if np.isfinite(candidate.elo).all():official=candidate;break
  time.sleep(5)
@@ -65,5 +67,5 @@ comparison['within_tolerance']=comparison.absolute_difference.le(.001)
 comparison.to_csv(ROOT/'data/elo_shadow_comparison.csv',index=False)
 official_output=shadow.drop(columns=['elo']).merge(official,on=['season','week','franchise_name'],how='right')
 official_output.to_csv(ROOT/'data/elo_ratings.csv',index=False)
-pd.DataFrame([dict(league='FAFL',season=2026,through_week=week,source_rows=len(scores),official_elo_rows=len(official),shadow_mismatches=int((~comparison.within_tolerance).sum()),synced_at=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'))]).to_csv(ROOT/'data/google_weekly_sync_metadata.csv',index=False)
+pd.DataFrame([dict(league='FAFL',season=season,through_week=week,source_rows=len(scores),official_elo_rows=len(official),shadow_mismatches=int((~comparison.within_tolerance).sum()),synced_at=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'))]).to_csv(ROOT/'data/google_weekly_sync_metadata.csv',index=False)
 print(f'FAFL workbook Elo published through Week {week}; shadow mismatches: {(~comparison.within_tolerance).sum()}')
