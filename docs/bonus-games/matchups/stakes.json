@@ -2907,6 +2907,12 @@
       "team_a": "HOU",
       "team_b": "LVR",
       "blurb": "Houston looks to avenge their last-place preseason ranking in a big way"
+    },
+    {
+      "week": 15,
+      "team_a": "BUF",
+      "team_b": "JAC",
+      "blurb": "Elo's favorite collides with the AFC's hottest team"
     }
   ]
 }
