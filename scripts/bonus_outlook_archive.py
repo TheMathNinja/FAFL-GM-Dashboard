@@ -2,6 +2,7 @@
 from pathlib import Path
 from copy import deepcopy
 import json
+import re
 import numpy as np
 DESCRIPTIONS={
  'ADL':'Quarterly and Reg Season forecasts estimate team scoring ability from Potential PPG using Empirical-Bayes estimates trained on normalized seasons beginning in 2018. The simulations include Normal weekly scoring variation and week-specific uncertainty about team strength. Bonus Games and Playoffs share these Bonus Game forecasts.',
@@ -28,6 +29,11 @@ def merge_outlooks(payload,previous):
     if key in previous.get(section,{}):payload.setdefault(section,{})[key]=deepcopy(previous[section][key])
  return payload
 
+def playoff_assets(page, *, archive):
+ # The frozen copy lives two directories deeper than the Playoff page.
+ prefix = '../../../assets/' if archive else '../assets/'
+ return re.sub(r'''((?:src|href)=["'])(?:\.\./){1,3}assets/''',lambda m:m[1]+prefix,page)
+
 def preserve_playoff_pages(root,out,payload):
  """Keep past Playoffs and Bonus outlooks on the same saved forecast."""
  season=int(payload['season']);last=int(payload['through_week']);archive=out/'outlooks'/str(season);archive.mkdir(parents=True,exist_ok=True)
@@ -37,13 +43,13 @@ def preserve_playoff_pages(root,out,payload):
   if w<last:
    if payload['outlooks'][str(w)].get('kind')=='reconstructed':
     if not target.exists():raise ValueError('Missing reconstructed Playoff page')
-    saved.write_bytes(target.read_bytes())
+    saved.write_bytes(playoff_assets(target.read_bytes().decode(),archive=True).encode())
    else:
     if not saved.exists():raise ValueError(f'Missing archived Playoff outlook: {saved}')
-    target.write_bytes(saved.read_bytes())
+    target.write_bytes(playoff_assets(saved.read_bytes().decode(),archive=False).encode())
   else:
    if not target.exists():raise ValueError('Missing current Playoff page')
-   saved.write_bytes(target.read_bytes())
+   saved.write_bytes(playoff_assets(target.read_bytes().decode(),archive=True).encode())
  for w in range(1,last+1):
   key=str(w);packet={name:payload[name][key] for name in ['weeks','cutoffs','models','observations','outlooks']};packet.update(league=payload['league'],season=season,through_week=w)
   (archive/f'through-week-{w:02}.json').write_text(json.dumps(packet,indent=2,allow_nan=False),encoding='utf8')

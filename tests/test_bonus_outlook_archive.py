@@ -40,3 +40,20 @@ class OutlookArchiveTests(unittest.TestCase):
  def test_weekly_ties_and_records_use_own_scores(self):
   ids=[str(i).zfill(4) for i in range(32)];s=np.array([np.arange(32,dtype=float),np.arange(32,dtype=float)]);s[0,0]=1;p=s+10;data=observed_weeks(ids,s,p);self.assertEqual(data['1'][0]['record'],'0-30-1');self.assertEqual(data['1'][0]['ap'],.5);self.assertTrue(data['1'][0]['tied']);self.assertEqual(data['2'][0]['record'],'0-31-0')
 if __name__=='__main__':unittest.main()
+
+class ArchiveAssetTests(unittest.TestCase):
+ def test_asset_depth_and_restore(self):
+  from bonus_outlook_archive import playoff_assets
+  import re
+  root=Path(__file__).resolve().parents[1]
+  pages=list((root/'docs/bonus-games/outlooks').glob('*/*-playoffs.html'))
+  self.assertTrue(pages)
+  for path in pages:
+   page=path.read_text()
+   self.assertEqual(page,playoff_assets(page,archive=True))
+   restored=playoff_assets(page,archive=False)
+   self.assertEqual(page,playoff_assets(restored,archive=True))
+   for folder,html in [(path.parent,page),(root/'docs/playoff-picture',restored)]:
+    for asset in re.findall(r'''(?:src|href)=["']([^"'?]*?/assets/[^"'?]+)''',html):
+     if asset.startswith('../'):
+      self.assertTrue((folder/asset).is_file(),(path,asset))
