@@ -1,9 +1,9 @@
 {
-  "run_id": "49187428119",
-  "source_sha256": "77eab12603f2a12e86dd22b05844cc59674626103f6ccf9fd88961b42ff291eb",
+  "run_id": "50019270799",
+  "source_sha256": "79054cb67f5c4dc92415d2d777c6b892927230dcd22b300dc48dcc4a3751f8c3",
   "league": "FAFL",
   "season": 2026,
-  "week": 13,
+  "week": 14,
   "mode": "official",
   "status": "success",
   "due_weeks": [
@@ -1062,5 +1062,5 @@
       "missing_before": 0
     }
   ],
-  "verified_at": "2026-12-14T00:50:23.998Z"
+  "verified_at": "2026-12-17T09:22:40.213Z"
 }

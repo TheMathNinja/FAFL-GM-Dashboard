@@ -1,9 +1,9 @@
 component,status,score_status,run_id
-source,success,unofficial,49469641388
-elo,success,unofficial,49469641388
-bonus_games,success,unofficial,49469641388
-playoff_forecast,success,unofficial,49469641388
-playoff_bracket,success,unofficial,49469641388
-bonus_dashboard,success,unofficial,49469641388
-bonus_mfl,skipped,unofficial,49469641388
-payouts,success,unofficial,49469641388
+source,success,official,50019270799
+elo,success,official,50019270799
+bonus_games,success,official,50019270799
+playoff_forecast,success,official,50019270799
+playoff_bracket,success,official,50019270799
+bonus_dashboard,success,official,50019270799
+bonus_mfl,success,official,50019270799
+payouts,success,official,50019270799

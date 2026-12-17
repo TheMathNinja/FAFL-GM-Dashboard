@@ -720,8 +720,8 @@
           "allPlayRecord": "259-144",
           "allPlayPct": 64.26799007444168,
           "elo": 1535.8098523646615,
-          "points": 212.0,
-          "aggregate": 428.2,
+          "points": 212.5,
+          "aggregate": 428.7,
           "bankedPoints": 216.2,
           "odds": 66.95867900015348
         },
@@ -734,8 +734,8 @@
           "allPlayRecord": "219-184",
           "allPlayPct": 54.3424317617866,
           "elo": 1515.9879497421175,
-          "points": 173.3,
-          "aggregate": 370.8,
+          "points": 173.8,
+          "aggregate": 371.3,
           "bankedPoints": 197.5,
           "odds": 33.041320999846505
         }
@@ -810,8 +810,8 @@
           "allPlayRecord": "190-213",
           "allPlayPct": 47.146401985111666,
           "elo": 1535.1420006223125,
-          "points": 142.0,
-          "aggregate": 142.0,
+          "points": 145.0,
+          "aggregate": 145.0,
           "bankedPoints": 0,
           "odds": 54.84739769992393
         }
@@ -940,8 +940,8 @@
           "allPlayRecord": "136-266-1",
           "allPlayPct": 33.87096774193548,
           "elo": 1402.958277242214,
-          "points": 192.1,
-          "aggregate": 192.1,
+          "points": 192.6,
+          "aggregate": 192.6,
           "bankedPoints": 0,
           "odds": 30.708329324243515
         },
@@ -954,8 +954,8 @@
           "allPlayRecord": "117-286",
           "allPlayPct": 29.03225806451613,
           "elo": 1397.1611128159905,
-          "points": 156.9,
-          "aggregate": 156.9,
+          "points": 156.4,
+          "aggregate": 156.4,
           "bankedPoints": 0,
           "odds": 29.700467021478577
         }
@@ -1016,8 +1016,8 @@
           "allPlayRecord": "203-200",
           "allPlayPct": 50.37220843672456,
           "elo": 1482.5152546210338,
-          "points": 176.0,
-          "aggregate": 372.5,
+          "points": 176.5,
+          "aggregate": 373.0,
           "bankedPoints": 196.5,
           "odds": 26.976962043172303
         }
@@ -1222,8 +1222,8 @@
           "allPlayRecord": "151-252",
           "allPlayPct": 37.468982630272954,
           "elo": 1433.2866158640586,
-          "points": 207.6,
-          "aggregate": 207.6,
+          "points": 208.1,
+          "aggregate": 208.1,
           "bankedPoints": 0,
           "odds": 44.64928829556204
         }
@@ -1274,8 +1274,8 @@
           "allPlayRecord": "115-286-2",
           "allPlayPct": 28.78411910669975,
           "elo": 1388.2162779631446,
-          "points": 156.7,
-          "aggregate": 156.7,
+          "points": 156.2,
+          "aggregate": 156.2,
           "bankedPoints": 0,
           "odds": 27.412441516059143
         }
@@ -1474,11 +1474,11 @@
           "record": "9-10",
           "allPlayRecord": "190-244",
           "allPlayPct": 43.77880184331797,
-          "elo": 1491.2627859388713,
+          "elo": 1493.993943697529,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 61.054573964692004
+          "odds": 61.427750285799746
         },
         {
           "name": "Minnesota Vikings",
@@ -1492,7 +1492,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 38.945426035308
+          "odds": 38.57224971420027
         }
       ],
       "remainingWeeks": 1,
@@ -1554,7 +1554,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 48.230191514595596
+          "odds": 48.410506068876195
         },
         {
           "name": "Green Bay Packers",
@@ -1568,7 +1568,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 27.891797357592747
+          "odds": 27.996074302192834
         },
         {
           "name": "Los Angeles Rams",
@@ -1578,11 +1578,11 @@
           "record": "3-15",
           "allPlayRecord": "120-314",
           "allPlayPct": 27.64976958525346,
-          "elo": 1372.464528818211,
+          "elo": 1369.7333710595533,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 23.878011127811654
+          "odds": 23.593419628930974
         }
       ],
       "remainingWeeks": 1,
@@ -1640,11 +1640,11 @@
           "record": "15-3-1",
           "allPlayRecord": "291-143",
           "allPlayPct": 67.05069124423963,
-          "elo": 1568.2410253612031,
+          "elo": 1565.5098676025455,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 51.59540042569345
+          "odds": 51.20266497823641
         },
         {
           "name": "Los Angeles Chargers",
@@ -1658,7 +1658,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 48.40459957430655
+          "odds": 48.7973350217636
         }
       ],
       "remainingWeeks": 1,
@@ -1734,7 +1734,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 60.3689326668863
+          "odds": 60.74445469370614
         },
         {
           "name": "Indianapolis Colts",
@@ -1744,11 +1744,11 @@
           "record": "8-11",
           "allPlayRecord": "196-238",
           "allPlayPct": 45.16129032258064,
-          "elo": 1477.93384436624,
+          "elo": 1475.2026866075823,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 39.6310673331137
+          "odds": 39.25554530629386
         }
       ],
       "remainingWeeks": 1,
@@ -1817,11 +1817,11 @@
           "record": "9-9-1",
           "allPlayRecord": "222-212",
           "allPlayPct": 51.1520737327189,
-          "elo": 1500.249909638255,
+          "elo": 1505.7122251555702,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 56.326168944695056
+          "odds": 57.098076414611164
         },
         {
           "name": "New England Patriots",
@@ -1835,7 +1835,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 43.67383105530494
+          "odds": 42.901923585388836
         }
       ],
       "remainingWeeks": 1,
@@ -2612,8 +2612,8 @@
           "allPlayRecord": "259-144",
           "allPlayPct": 64.26799007444168,
           "elo": 1535.8098523646615,
-          "points": 212.0,
-          "aggregate": 428.2,
+          "points": 212.5,
+          "aggregate": 428.7,
           "bankedPoints": 216.2,
           "odds": 66.95867900015348
         },
@@ -2626,8 +2626,8 @@
           "allPlayRecord": "219-184",
           "allPlayPct": 54.3424317617866,
           "elo": 1515.9879497421175,
-          "points": 173.3,
-          "aggregate": 370.8,
+          "points": 173.8,
+          "aggregate": 371.3,
           "bankedPoints": 197.5,
           "odds": 33.041320999846505
         }
@@ -2702,8 +2702,8 @@
           "allPlayRecord": "190-213",
           "allPlayPct": 47.146401985111666,
           "elo": 1535.1420006223125,
-          "points": 142.0,
-          "aggregate": 142.0,
+          "points": 145.0,
+          "aggregate": 145.0,
           "bankedPoints": 0,
           "odds": 54.84739769992393
         }
@@ -2832,8 +2832,8 @@
           "allPlayRecord": "136-266-1",
           "allPlayPct": 33.87096774193548,
           "elo": 1402.958277242214,
-          "points": 192.1,
-          "aggregate": 192.1,
+          "points": 192.6,
+          "aggregate": 192.6,
           "bankedPoints": 0,
           "odds": 30.708329324243515
         },
@@ -2846,8 +2846,8 @@
           "allPlayRecord": "117-286",
           "allPlayPct": 29.03225806451613,
           "elo": 1397.1611128159905,
-          "points": 156.9,
-          "aggregate": 156.9,
+          "points": 156.4,
+          "aggregate": 156.4,
           "bankedPoints": 0,
           "odds": 29.700467021478577
         }
@@ -2908,8 +2908,8 @@
           "allPlayRecord": "203-200",
           "allPlayPct": 50.37220843672456,
           "elo": 1482.5152546210338,
-          "points": 176.0,
-          "aggregate": 372.5,
+          "points": 176.5,
+          "aggregate": 373.0,
           "bankedPoints": 196.5,
           "odds": 26.976962043172303
         }
@@ -3114,8 +3114,8 @@
           "allPlayRecord": "151-252",
           "allPlayPct": 37.468982630272954,
           "elo": 1433.2866158640586,
-          "points": 207.6,
-          "aggregate": 207.6,
+          "points": 208.1,
+          "aggregate": 208.1,
           "bankedPoints": 0,
           "odds": 44.64928829556204
         }
@@ -3166,8 +3166,8 @@
           "allPlayRecord": "115-286-2",
           "allPlayPct": 28.78411910669975,
           "elo": 1388.2162779631446,
-          "points": 156.7,
-          "aggregate": 156.7,
+          "points": 156.2,
+          "aggregate": 156.2,
           "bankedPoints": 0,
           "odds": 27.412441516059143
         }
@@ -3366,11 +3366,11 @@
           "record": "9-10",
           "allPlayRecord": "190-244",
           "allPlayPct": 43.77880184331797,
-          "elo": 1491.2627859388713,
+          "elo": 1493.993943697529,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 61.054573964692004
+          "odds": 61.427750285799746
         },
         {
           "name": "Minnesota Vikings",
@@ -3384,7 +3384,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 38.945426035308
+          "odds": 38.57224971420027
         }
       ],
       "remainingWeeks": 1,
@@ -3446,7 +3446,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 48.230191514595596
+          "odds": 48.410506068876195
         },
         {
           "name": "Green Bay Packers",
@@ -3460,7 +3460,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 27.891797357592747
+          "odds": 27.996074302192834
         },
         {
           "name": "Los Angeles Rams",
@@ -3470,11 +3470,11 @@
           "record": "3-15",
           "allPlayRecord": "120-314",
           "allPlayPct": 27.64976958525346,
-          "elo": 1372.464528818211,
+          "elo": 1369.7333710595533,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 23.878011127811654
+          "odds": 23.593419628930974
         }
       ],
       "remainingWeeks": 1,
@@ -3532,11 +3532,11 @@
           "record": "15-3-1",
           "allPlayRecord": "291-143",
           "allPlayPct": 67.05069124423963,
-          "elo": 1568.2410253612031,
+          "elo": 1565.5098676025455,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 51.59540042569345
+          "odds": 51.20266497823641
         },
         {
           "name": "Los Angeles Chargers",
@@ -3550,7 +3550,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 48.40459957430655
+          "odds": 48.7973350217636
         }
       ],
       "remainingWeeks": 1,
@@ -3626,7 +3626,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 60.3689326668863
+          "odds": 60.74445469370614
         },
         {
           "name": "Indianapolis Colts",
@@ -3636,11 +3636,11 @@
           "record": "8-11",
           "allPlayRecord": "196-238",
           "allPlayPct": 45.16129032258064,
-          "elo": 1477.93384436624,
+          "elo": 1475.2026866075823,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 39.6310673331137
+          "odds": 39.25554530629386
         }
       ],
       "remainingWeeks": 1,
@@ -3709,11 +3709,11 @@
           "record": "9-9-1",
           "allPlayRecord": "222-212",
           "allPlayPct": 51.1520737327189,
-          "elo": 1500.249909638255,
+          "elo": 1505.7122251555702,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 56.326168944695056
+          "odds": 57.098076414611164
         },
         {
           "name": "New England Patriots",
@@ -3727,7 +3727,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 43.67383105530494
+          "odds": 42.901923585388836
         }
       ],
       "remainingWeeks": 1,
