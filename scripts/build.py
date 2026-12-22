@@ -323,11 +323,12 @@ def render(data,week,status,n_sims,updated,through_week=None,write_index=True):
  _,_,_,_,career_current,career_week,_=load_source()
  profiles=gm_profiles(ROOT,SEASON,career_week,career_current)
  from playoff_display import display_payload
- data,draft=display_payload(data,week,career_current)
+ data,draft=display_payload(data,min(week,12),career_current)
  template=(ROOT/'scripts/templates/playoff.html').read_text(encoding='utf8')
+ template=template.replace('src="bracket.html"',f'src="bracket-week-{week+1:02}.html?v=series-divider-2"')
  out=ROOT/'docs/playoff-picture';out.mkdir(parents=True,exist_ok=True)
  through_week=week if through_week is None else through_week
- def outlook_label(w):return 'Week 13 outlook' if w>=12 else f'Week {w+1} Outlook'
+ def outlook_label(w):return f'Week {w+1} Outlook'
  options=''.join(f'<option value="week-{w+1:02}.html"'+(' selected' if w==week else '')+f'>{outlook_label(w)}</option>' for w in range(through_week,0,-1))
  dropdown=f'<div class="fafl-outlook-nav"><select aria-label="Weekly outlook" onchange="location.href=this.value">{options}</select></div>'
  replacements={'__GM_PROFILES__':json.dumps(profiles,allow_nan=False).replace('</','<\\/'),'__DATA__':json.dumps(data,allow_nan=False).replace('</','<\\/'),'__DRAFT__':json.dumps(draft,allow_nan=False).replace('</','<\\/'),'__SHIELD__':'https://www43.myfantasyleague.com/fflnetdynamic2019/22686_league_logo.jpg','__SEASON__':str(SEASON),'__HEADING__':outlook_label(week),'__WEEK__':str(week),'__STATUS__':status.lower(),'__SIMS__':f'{n_sims:,}','__TRAINING__':'2021–2025','__UPDATED__':updated,'__DROPDOWN__':dropdown,'__FULL_FILE__':f'week-{week+1:02}.csv'}
@@ -337,6 +338,13 @@ def render(data,week,status,n_sims,updated,through_week=None,write_index=True):
  for filename in filenames:(out/filename).write_text(page,encoding='utf8')
  flat=[{k:v for k,v in r.items() if k!='ranks'} for c in data.values() for r in c]
  pd.DataFrame(flat).to_csv(out/f'week-{week+1:02}.csv',index=False)
+
+def render_outlooks(data,completed,status,n_sims,updated):
+ # Standings freeze after Week 12. The bracket continues through the postseason.
+ for through in range(min(completed,12),completed+1):
+  latest=through==completed
+  render(data,through,status if latest else 'official',n_sims,updated,
+         through_week=completed,write_index=latest)
 
 def save_source(meta,divmap,opp,home,current,week,status):
  current.to_csv(ROOT/'data/current_weekly.csv',index=False)
@@ -379,7 +387,7 @@ def main():
  stamp=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
  for prior in range(1,report_week):
   prior_data,_,_=forecast(history,regular[regular.week<=prior],meta,divmap,opp,home,prior,args.simulations)
-  render(prior_data,prior,'official',args.simulations,stamp,through_week=report_week,write_index=False)
+  render(prior_data,prior,'official',args.simulations,stamp,through_week=week,write_index=False)
  model_started=time.perf_counter()
  data,details,swing=forecast(history,regular,meta,divmap,opp,home,report_week,args.simulations)
  details['forecast_runtime_seconds']=round(time.perf_counter()-model_started,3)
@@ -390,7 +398,7 @@ def main():
   # Reuse the last identifiable regular-season fit with completed Week 12
   # features. Do not import lineup-based or in-game projections.
   write_postseason_gotw_points(history,regular,week)
- render(data,report_week,args.status,args.simulations,stamp,through_week=report_week)
+ render_outlooks(data,week,args.status,args.simulations,stamp)
  payload=dict(season=SEASON,through_week=week,status=args.status,updated_at=stamp,simulations=args.simulations,model=details,conferences=data)
  (ROOT/'data/current_forecast.json').write_text(json.dumps(payload,indent=2,allow_nan=False),encoding='utf8')
  current.to_csv(ROOT/'data/current_weekly.csv',index=False)
