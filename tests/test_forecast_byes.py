@@ -18,6 +18,23 @@ class ForecastByeTests(unittest.TestCase):
    self.assertIn(('rosters',{}),calls)
    self.assertFalse(any(kind=='rosters' and 'W' in kwargs for kind,kwargs in calls))
 
+ def test_postseason_preserves_complete_archive_and_shares_missing_reads(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);(root/'data').mkdir();path=root/'data/forward_bye_exposure.csv'
+   def rows(w):
+    return pd.DataFrame([dict(season=2026,week=w,target_week=j,franchise_id=f'{i:04}',bye_loss=0.) for j in range(w+1,13) for i in range(1,33)])
+   pd.concat([rows(w) for w in range(1,12)]).to_csv(path,index=False)
+   before=path.read_bytes()
+   with patch.object(b,'export',side_effect=AssertionError('unexpected MFL request')):
+    for week in (12,15):b.refresh(root,2026,week,True)
+   self.assertEqual(before,path.read_bytes())
+   pd.concat([rows(w) for w in range(1,10)]).to_csv(path,index=False)
+   with patch.object(b,'export',return_value={}) as read,patch.object(b,'calculate',side_effect=lambda payload,w:rows(w)):
+    b.refresh(root,2026,15,True)
+   self.assertEqual([c.kwargs for c in read.call_args_list if c.args[0]=='rosters'],[{'W':10},{'W':11}])
+   for kind in ('playerScores','injuries'):
+    self.assertEqual([c.kwargs['W'] for c in read.call_args_list if c.args[0]==kind],list(range(1,12)))
+
  def test_exact_optimizer_uses_eligible_same_roster_replacement(self):
   roster=[dict(id='a',pos='WR',points=30,team='CHI'),dict(id='b',pos='WR',points=15,team='GB')]
   limits={'WR':(1,1,'off')};totals={'off':1}

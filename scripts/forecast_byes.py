@@ -87,22 +87,31 @@ def calculate(payload,week):
 
 def refresh(root,season,week,force=False):
  root=Path(root);path=root/'data/forward_bye_exposure.csv';d=pd.read_csv(path,dtype={'franchise_id':str});cache=root/'data/forecast_bye_inputs'/str(season);cache.mkdir(parents=True,exist_ok=True)
+ # Only a real current bye week can use live ownership. After Week 11
+ # retain the point-in-time archive, even on --refresh-current rebuilds.
+ changed=False
  common=None
+ observations={}
  for w in range(1,min(week,11)+1):
   exists=((d.season==season)&(d.week==w)).any()
-  if exists and not (force and w==min(week,11)):continue
+  if exists and not (force and w==week):continue
   saved=cache/f'through-week-{w:02}.json'
-  payload=json.loads(saved.read_text(encoding='utf8')) if saved.exists() and not (force and w==min(week,11)) else None
+  payload=json.loads(saved.read_text(encoding='utf8')) if saved.exists() and not (force and w==week) else None
   if payload and any('error' in payload.get(k,{}) for k in ['league','players','nfl','preseason','rosters']):payload=None
   if payload is None:
    if common is None:common={k:export(kind,season,**params) for k,kind,params in [('league','league',{}),('players','players',{}),('nfl','nflSchedule',{'W':'ALL'}),('preseason','projectedScores',{'W':1})]}
-   payload=dict(common,season=season,through_week=w,rosters=export('rosters',season,**({} if force and w==min(week,11) else {'W':w})),scores={},injuries={})
-   for j in range(1,w+1):payload['scores'][str(j)]=export('playerScores',season,W=j);payload['injuries'][str(j)]=export('injuries',season,W=j)
+   payload=dict(common,season=season,through_week=w,rosters=export('rosters',season,**({} if force and w==week else {'W':w})),scores={},injuries={})
+   for j in range(1,w+1):
+    if j not in observations:
+     observations[j]=(export('playerScores',season,W=j),export('injuries',season,W=j))
+    payload['scores'][str(j)],payload['injuries'][str(j)]=observations[j]
    saved.write_text(json.dumps(payload,separators=(',',':')),encoding='utf8')
+  changed=True
   rows=calculate(payload,w)
   if len(rows)!=(12-w)*32:raise ValueError('Incomplete roster-based forecast bye exposures')
   d=pd.concat([d[~((d.season==season)&(d.week==w))],rows],ignore_index=True)
- d=d.sort_values(['season','week','target_week','franchise_id']);d.to_csv(path,index=False)
+ if changed:
+  d=d.sort_values(['season','week','target_week','franchise_id']);d.to_csv(path,index=False)
  print('Updated point-in-time forecast bye exposures through',week)
 
 if __name__=='__main__':
