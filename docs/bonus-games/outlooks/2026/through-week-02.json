@@ -3555,8 +3555,8 @@
       ]
     ],
     "upcoming_sharks_weight": 0.5,
-    "source_signature": "ee1e9c05628ea6b5948b45a55458df6b9ed6d1b5b72de266ee01e354044706c7",
-    "fit_signature": "aa6c9378278497aaf63147d12061b20e14a17e0c6bbb6342a4a2926430d65849",
+    "source_signature": "f90db365e26d4976f90eae7091e0bc53aca7b4564eb9ef950fc5894860e4889d",
+    "fit_signature": "758053c4e58af293a75b33aa073b14df5d4761e2da616bd5db491ee14710f301",
     "version": "fafl-f315-sharks50-relative-interval-lognormal-v3",
     "model": "F315 + 50% Sharks / selected relative interval team + linear lognormal league uncertainty",
     "family": "NIG",
@@ -4323,7 +4323,7 @@
   },
   "outlooks": {
     "kind": "reconstructed",
-    "published_at": "2026-12-24T19:44:10.678762+00:00",
+    "published_at": "2026-12-24T19:54:58.853112+00:00",
     "status": "official"
   },
   "league": "FAFL",
