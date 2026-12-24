@@ -1,4 +1,8 @@
 """Point-in-time same-roster bye losses for F315; no future player projections."""
+if __package__:
+    from .mfl_budget import guarded_open
+else:
+    from mfl_budget import guarded_open
 from pathlib import Path
 import argparse,json,urllib.request,time
 import numpy as np
@@ -41,7 +45,7 @@ def export(kind,season,**kwargs):
  url=f'https://api.myfantasyleague.com/{season}/export?'+urlencode(params)
  for attempt in range(3):
   try:
-   with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'FAFL-GM-Dashboard/1.0'}),timeout=60) as response:result=json.load(response)
+   with guarded_open(urllib.request.urlopen, urllib.request.Request(url,headers={'User-Agent':'FAFL-GM-Dashboard/1.0'}),timeout=60) as response:result=json.load(response)
    if 'error' in result:raise ValueError(f'MFL {kind} returned an error')
    return result
   except Exception:

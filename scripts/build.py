@@ -1,4 +1,8 @@
 """FAFL 2026 playoff forecast. Run from the repository root."""
+if __package__:
+    from .mfl_budget import guarded_open
+else:
+    from mfl_budget import guarded_open
 import argparse,json,html,os,time,urllib.request
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
@@ -39,7 +43,7 @@ def export(kind,year=SEASON,**params):
  for attempt in range(3):
   try:
    request=urllib.request.Request(url,headers={'User-Agent':'FAFL-GM-Dashboard/1.0 (league 22686)'})
-   with urllib.request.urlopen(request,timeout=60) as response:result=json.load(response)
+   with guarded_open(urllib.request.urlopen, request,timeout=60) as response:result=json.load(response)
    if kind not in result:raise ValueError(f'MFL {kind} response missing required payload')
    return result[kind]
   except Exception:
