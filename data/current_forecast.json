@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 15,
   "status": "official",
-  "updated_at": "2026-12-24 09:22 UTC",
+  "updated_at": "2026-12-24 19:41 UTC",
   "simulations": 12000,
   "model": {
     "training_years": [
@@ -18,8 +18,8 @@
       "complete": true,
       "unresolved_checks": 0
     },
-    "forecast_runtime_seconds": 0.087,
-    "base_forecast_runtime_seconds": 0.087,
+    "forecast_runtime_seconds": 0.214,
+    "base_forecast_runtime_seconds": 0.214,
     "playoff_swing_matchups": 0
   },
   "conferences": {

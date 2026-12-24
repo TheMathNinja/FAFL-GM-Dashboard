@@ -1,6 +1,6 @@
 {
   "2023": {
-    "source_signature": "7aecb54a73e0f770e4d1543e2b75d394e84d9418581181602fc658dd349b32b6",
+    "source_signature": "a78f6f12f6222e8aacbed5e8432a27f5a96fd753ae9f159d2ce1b5e1a25a9047",
     "version": "fafl-f315-upcoming-sharks50-nig-v2",
     "model": "F315 + 50% upcoming-week calibrated Sharks / retained NIG uncertainty",
     "family": "NIG",
@@ -43,7 +43,7 @@
     "growth_factor": 0.0
   },
   "2024": {
-    "source_signature": "9cfb147283b6022e4534859ead915e56f4e14a1d5e7236ceee2311b99263fd1b",
+    "source_signature": "3fdc531ab408d107bb77b0be0ea5a5ffb7bf4f466c74daf79262806a52cf607d",
     "version": "fafl-f315-upcoming-sharks50-nig-v2",
     "model": "F315 + 50% upcoming-week calibrated Sharks / retained NIG uncertainty",
     "family": "NIG",
@@ -89,7 +89,7 @@
     "growth_factor": 0.0
   },
   "2025": {
-    "source_signature": "a652743da8926b890f2425693b9380f1f85e4725406d60f770ad0a9235b5ae46",
+    "source_signature": "6bcf330374f0821da9bef5b4d269000f1aa5d6f395dea721ae4333c6ec20bc63",
     "version": "fafl-f315-upcoming-sharks50-nig-v2",
     "model": "F315 + 50% upcoming-week calibrated Sharks / retained NIG uncertainty",
     "family": "NIG",
@@ -138,7 +138,7 @@
     "growth_factor": 0.0
   },
   "2026": {
-    "source_signature": "e207c02d14216b554613e689df2557ab78e702dd93dd7f40bb618bfc7b235bc3",
+    "source_signature": "aa6c9378278497aaf63147d12061b20e14a17e0c6bbb6342a4a2926430d65849",
     "version": "fafl-f315-upcoming-sharks50-nig-v2",
     "model": "F315 + 50% upcoming-week calibrated Sharks / retained NIG uncertainty",
     "family": "NIG",
