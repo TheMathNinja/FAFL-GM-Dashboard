@@ -1,10 +1,39 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "week": 14,
-  "run_id": "50019270799",
-  "score_revision": "7d69dc5ba6c9750c821e0fc0b570aeb2f2e8ef2255bb4ee79f381d89e3d2b452",
+  "week": 15,
+  "run_id": "51554230139",
+  "score_revision": "41dbab5ab292cb3acda5cd3f041dc12cdf9f589bc3a2d9e4393b64085b5233c0",
   "ext_pr": [],
-  "all_play": [],
+  "all_play": [
+    {
+      "franchise_id": "0007",
+      "franchise": "Green Bay Packers",
+      "old_wins": 24,
+      "new_wins": 23,
+      "score_corrected": false
+    },
+    {
+      "franchise_id": "0016",
+      "franchise": "Seattle Seahawks",
+      "old_wins": 23,
+      "new_wins": 24,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0017",
+      "franchise": "Buffalo Bills",
+      "old_wins": 26,
+      "new_wins": 27,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0028",
+      "franchise": "Tennessee Titans",
+      "old_wins": 27,
+      "new_wins": 26,
+      "score_corrected": false
+    }
+  ],
   "bonus_games": []
 }
