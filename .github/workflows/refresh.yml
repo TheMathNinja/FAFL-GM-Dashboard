@@ -100,10 +100,10 @@ jobs:
         run: |
           python -m pip install -r requirements-playoff-browser.txt
           python scripts/prepare_playoff_browser.py
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Capture player-score baseline before refresh
+      - name: Capture player-score baseline before refresh
         if: inputs.ready_week != '' && steps.schedule.outputs.should_run == 'true'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: |
           python3 scripts/correction_impact.py capture --league FAFL --week "$READY_WEEK"
           python3 scripts/score_corrections.py --capture --week "$READY_WEEK"
@@ -118,30 +118,30 @@ jobs:
           if-no-files-found: ignore
           retention-days: 90
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Scrape and validate the shared MFL source
+      - name: Scrape and validate the shared MFL source
         if: steps.schedule.outputs.should_run == 'true'
-        run: python scripts/build.py --stage source --status '${{ steps.schedule.outputs.score_status }}'
-      - env:
+        env:
           MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Refresh scoring-model forecast bye inputs
+        run: python scripts/build.py --stage source --status '${{ steps.schedule.outputs.score_status }}'
+      - name: Refresh scoring-model forecast bye inputs
         if: steps.schedule.outputs.should_run == 'true' && inputs.score_revision == ''
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python scripts/forecast_byes.py --season "$CURRENT_SEASON" --root . --refresh-current
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build comparison-only Elo shadow
+      - name: Build comparison-only Elo shadow
         id: elo_shadow
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true'
-        run: python scripts/build.py --stage elo-shadow --status '${{ steps.schedule.outputs.score_status }}'
-      - env:
+        env:
           MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build Bonus Games
+        run: python scripts/build.py --stage elo-shadow --status '${{ steps.schedule.outputs.score_status }}'
+      - name: Build Bonus Games
         id: bonus
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python scripts/build.py --stage bonus --status '${{ steps.schedule.outputs.score_status }}'
       - name: Publish official workbook Elo
         id: elo
@@ -165,10 +165,10 @@ jobs:
       - name: Preserve previous official Elo after an Elo-only failure
         if: steps.schedule.outputs.should_run == 'true' && steps.elo.outcome == 'failure'
         run: git restore data/elo_ratings.csv data/google_weekly_sync_metadata.csv data/elo_shadow_comparison.csv 2>/dev/null || true
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Capture exact Bonus Games verification source
+      - name: Capture exact Bonus Games verification source
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true && steps.schedule.outputs.score_status == 'official' && steps.elo.outcome == 'success'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python scripts/bonus_source_snapshot.py --league FAFL --out artifacts/bonus-mfl-source/bonus-mfl-source.json
 
       - name: Hand off exact Bonus Games verification source
@@ -210,20 +210,20 @@ jobs:
           cp "$receipt" data/bonus_mfl_sync_metadata.json
           python scripts/verify_bonus_receipt.py --league FAFL --source-snapshot artifacts/bonus-mfl-source/bonus-mfl-source.json
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build playoff forecast and Game of the Week swing data
+      - name: Build playoff forecast and Game of the Week swing data
         id: playoffs
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python scripts/build.py --stage playoff --status '${{ steps.schedule.outputs.score_status }}'
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build playoff bracket from official workbook Elo
+      - name: Build playoff bracket from official workbook Elo
         id: bracket
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true && steps.elo.outcome == 'success'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python scripts/bracket.py --league FAFL
 
       - name: Reconcile completed three-team postseason matchups in MFL
@@ -260,12 +260,12 @@ jobs:
           fi
           python scripts/write_mfl.py "${args[@]}" --verified-plan "$RUNNER_TEMP/verified-postseason-plan.json"
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build selected Bonus Games dashboard
+      - name: Build selected Bonus Games dashboard
         id: bonus_dashboard
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true' && steps.playoffs.outcome == 'success'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: |
           pip install numpy==2.3.5 pandas==2.3.3
           python -m unittest discover -s tests -p test_bonus_predictor.py -v
@@ -285,12 +285,12 @@ jobs:
           test "$PLAYOFF_RESULT" = success
           test "$BONUS_RESULT" = success
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build and reconcile dashboard Payouts
+      - name: Build and reconcile dashboard Payouts
         id: payouts
         continue-on-error: true
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true && steps.bracket.outcome == 'success' && steps.playoffs.outcome == 'success'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: |
           python -m unittest discover -s tests -p test_payouts.py -v
           python scripts/build_payouts.py --league FAFL
@@ -322,24 +322,24 @@ jobs:
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true
         run: python3 scripts/publication_marker.py
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Refresh Top Weekly Scores from completed MFL weeks
+      - name: Refresh Top Weekly Scores from completed MFL weeks
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true
         continue-on-error: true
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python3 scripts/import_top_performances.py --league FAFL --cache artifacts/top-performance-cache
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Refresh Top Seasonlong Scores from completed MFL weeks
+      - name: Refresh Top Seasonlong Scores from completed MFL weeks
         if: steps.schedule.outputs.should_run == 'true' && inputs.authorize_official_writes == true
         continue-on-error: true
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python3 scripts/import_seasonlong_performances.py --league FAFL --cache artifacts/top-performance-cache
 
-      - env:
-          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Rebuild Trophy Room from canonical history
+      - name: Rebuild Trophy Room from canonical history
         if: steps.schedule.outputs.should_run == 'true'
+        env:
+          MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
         run: python3 scripts/build_trophy_room.py
 
       - name: Record score-correction impact

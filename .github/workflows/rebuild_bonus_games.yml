@@ -43,9 +43,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - env:
+      - name: Build and validate selected module from published score cache
+        env:
           MFL_ACTIONS_TOKEN: ${{ secrets.MFL_ACTIONS_TOKEN }}
-        name: Build and validate selected module from published score cache
         run: |
           pip install -r requirements.txt
           bash scripts/rebuild_bonus_games.sh
