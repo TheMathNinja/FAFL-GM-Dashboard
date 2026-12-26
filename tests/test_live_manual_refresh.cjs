@@ -57,3 +57,20 @@ assert.equal(globalThis.BonusLiveWatchCore.matchupDone([{starters:[{gameStatus:'
  await assert.rejects(read({...context,week:17},unavailable),{forecastStatus:503});
  assert.equal(calls,3);
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+{
+ const {eligibleBench,reserveLabel,lineupEfficiency}=globalThis.BonusLiveWatchCore;
+ const feed=structuredClone(fresh);
+ for(const roster of feed.rosters){
+  roster.players.find(p=>p.id==='a').status='INJURED_RESERVE';
+  roster.players.find(p=>p.id==='new').status='TAXI_SQUAD';
+ }
+ for(const t of feed.teams)t.players=t.players.filter(p=>p.id!=='a');
+ const team=applyMflRefresh(prior,feed,true).teams[0];
+ assert.deepEqual(team.bench.map(reserveLabel),['IR','Taxi']);
+ assert(team.bench.every(p=>p.seconds===0&&p.projectionSeconds===0&&p.gameStatus===reserveLabel(p)));
+ assert.equal(eligibleBench(team.bench).length,0);
+ assert.equal(eligibleBench([{injuryStatus:'IR',rosterStatus:'ROSTER'}]).length,1);
+ const bench=team.bench.map(p=>({...p,score:999,liveProjection:999,seconds:3600}));
+ assert.deepEqual(lineupEfficiency({...team,bench}),lineupEfficiency({...team,bench:[]}));
+}
