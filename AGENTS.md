@@ -19,3 +19,5 @@ Before a production push, run every validation command in the private Guardian
 checkouts, plus focused tests. Repeat after edits or rebases. Publish compatible
 consumers before checkers that require their files. Record audited revisions
 and distinguish local tests from actual production recovery.
+
+During Gameday monitoring, check the existing Watch samples and score-only hover path for every nonzero starter and bench score. Verify scoringDetails week, player, event sum and total. Record persistent gaps in the private repair ledger even when team totals pass. Avoid additional provider calls.
