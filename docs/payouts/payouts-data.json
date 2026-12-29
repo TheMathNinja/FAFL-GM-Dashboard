@@ -1,7 +1,7 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "throughWeek": 15,
+  "throughWeek": 16,
   "awards": [
     {
       "period": "Week 1",
@@ -605,16 +605,32 @@
     },
     {
       "period": "Week 16",
-      "settled": false,
+      "settled": true,
       "winners": [
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          "LAR"
+        ],
+        [
+          "PHI"
+        ],
+        [
+          "LAR"
+        ],
+        [
+          "LAR"
+        ],
+        [
+          "JAC"
+        ],
+        [
+          "JAC"
+        ],
+        [
+          "JAC"
+        ],
+        [
+          "KCC"
+        ]
       ]
     },
     {
@@ -675,10 +691,14 @@
       "scope": "conference",
       "group": "Postseason",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "PHI"
+        ],
+        "AFC": [
+          "BUF"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Third Place Winner",
@@ -686,10 +706,14 @@
       "scope": "conference",
       "group": "Postseason",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "SFO"
+        ],
+        "AFC": [
+          "JAC"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Third Place Runner-Up",
@@ -697,10 +721,14 @@
       "scope": "conference",
       "group": "Postseason",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "CHI"
+        ],
+        "AFC": [
+          "LVR"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Fifth Place Winner",
@@ -708,10 +736,14 @@
       "scope": "conference",
       "group": "Postseason",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "NOS"
+        ],
+        "AFC": [
+          "HOU"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Fifth Place Runner-Up",
@@ -719,10 +751,14 @@
       "scope": "conference",
       "group": "Postseason",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "NYG"
+        ],
+        "AFC": [
+          "DEN"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Playoff Participant 1",
@@ -1131,10 +1167,14 @@
       "scope": "conference",
       "group": "Weekly",
       "recipients": {
-        "NFC": [],
-        "AFC": []
+        "NFC": [
+          "LAR"
+        ],
+        "AFC": [
+          "JAC"
+        ]
       },
-      "settled": false
+      "settled": true
     },
     {
       "label": "Week 17 High Score",
@@ -1184,9 +1224,9 @@
       "name": "Buffalo Bills",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-      "earned": 100.0,
+      "earned": 200.0,
       "adjustment": 0.0,
-      "payout": 100.0,
+      "payout": 200.0,
       "adjustmentNote": null
     },
     {
@@ -1204,9 +1244,9 @@
       "name": "Chicago Bears",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "earned": 260.0,
+      "earned": 285.0,
       "adjustment": 200.0,
-      "payout": 460.0,
+      "payout": 485.0,
       "adjustmentNote": "Hosting fee reimbursement"
     },
     {
@@ -1244,9 +1284,9 @@
       "name": "Denver Broncos",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-      "earned": 145.0,
+      "earned": 150.0,
       "adjustment": 0.0,
-      "payout": 145.0,
+      "payout": 150.0,
       "adjustmentNote": null
     },
     {
@@ -1274,9 +1314,9 @@
       "name": "Houston Texans",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-      "earned": 85.0,
+      "earned": 95.0,
       "adjustment": 0.0,
-      "payout": 85.0,
+      "payout": 95.0,
       "adjustmentNote": null
     },
     {
@@ -1294,9 +1334,9 @@
       "name": "Jacksonville Jaguars",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-      "earned": 215.0,
+      "earned": 280.0,
       "adjustment": 0.0,
-      "payout": 215.0,
+      "payout": 280.0,
       "adjustmentNote": null
     },
     {
@@ -1314,9 +1354,9 @@
       "name": "Las Vegas Raiders",
       "conference": "AFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-      "earned": 115.0,
+      "earned": 140.0,
       "adjustment": 0.0,
-      "payout": 115.0,
+      "payout": 140.0,
       "adjustmentNote": null
     },
     {
@@ -1334,9 +1374,9 @@
       "name": "Los Angeles Rams",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "earned": 15.0,
+      "earned": 30.0,
       "adjustment": 0.0,
-      "payout": 15.0,
+      "payout": 30.0,
       "adjustmentNote": null
     },
     {
@@ -1374,9 +1414,9 @@
       "name": "New Orleans Saints",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-      "earned": 85.0,
+      "earned": 95.0,
       "adjustment": 0.0,
-      "payout": 85.0,
+      "payout": 95.0,
       "adjustmentNote": null
     },
     {
@@ -1384,9 +1424,9 @@
       "name": "New York Giants",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "earned": 85.0,
+      "earned": 90.0,
       "adjustment": 0.0,
-      "payout": 85.0,
+      "payout": 90.0,
       "adjustmentNote": null
     },
     {
@@ -1404,9 +1444,9 @@
       "name": "Philadelphia Eagles",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-      "earned": 145.0,
+      "earned": 245.0,
       "adjustment": 0.0,
-      "payout": 145.0,
+      "payout": 245.0,
       "adjustmentNote": null
     },
     {
@@ -1424,9 +1464,9 @@
       "name": "San Francisco 49ers",
       "conference": "NFC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "earned": 115.0,
+      "earned": 165.0,
       "adjustment": 0.0,
-      "payout": 115.0,
+      "payout": 165.0,
       "adjustmentNote": null
     },
     {
@@ -1474,9 +1514,9 @@
     "payIn": 3200.0,
     "pool": 3000.0,
     "hostingFee": 200.0,
-    "earned": 1960.0,
+    "earned": 2370.0,
     "adjustments": 200.0,
-    "payout": 2160.0,
-    "remaining": 1040.0
+    "payout": 2570.0,
+    "remaining": 630.0
   }
 }
