@@ -2919,6 +2919,12 @@
       "team_a": "CAR",
       "team_b": "PHI",
       "blurb": "Don't be surprised by 500+ points of total scoring"
+    },
+    {
+      "week": 17,
+      "team_a": "PHI",
+      "team_b": "LAC",
+      "blurb": "An Age-old clash of birds vs. bolts"
     }
   ]
 }
