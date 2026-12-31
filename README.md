@@ -108,3 +108,15 @@ to update only chart ranges. It shares the weekly worker's concurrency group.
 ADL uses the 2018-onward PPG + Potential PPG regression with independent normal weekly noise and week-specific persistent strength uncertainty. FAFL imports its existing native PPG, weekly SD and strength uncertainty, replacing only independent weekly normal noise with variance-standardized Student-t df 5. It does not change playoff forecasts or official Bonus Games awards. Historical outlooks are reconstructed using scores through the selected week, corrected as of the current source. Unstarted quarters have identical marginal probabilities. Q1 preseason is unavailable.
 
 `data/bonus_history.csv` is ADL’s reconciled 2018–2025 weekly scoring/Potential history. Future completed seasons should be appended during annual rollover. FAFL reuses its native historical data and predecessor mappings. See `docs/bonus-games/snapshots.json` for per-week model parameters, training years and cutoffs.
+
+### Post-correction scoring details
+
+The correction refresh re-reads MFL's weekly IDP files for completed weeks and
+compares them with league playerScores. The live files can stop updating before
+Elias publishes corrections. The dashboard reads the season's MFL Site News
+and applies a change only when the player's identity is unique, the original
+stat counts match and the recalculated total agrees with the official score.
+Special teams tackles and assists roll into the combined scoring categories.
+The breakdown retains the original subtotal and the published changes in
+`siteNews`. Unconfirmed changes never alter official scores, lineups or payouts.
+The correction receipt includes a separate fresh event audit for the target week.
