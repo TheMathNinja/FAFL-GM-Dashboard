@@ -1,37 +1,65 @@
 {
   "league": "FAFL",
   "season": 2026,
-  "week": 15,
-  "run_id": "51554230139",
-  "score_revision": "41dbab5ab292cb3acda5cd3f041dc12cdf9f589bc3a2d9e4393b64085b5233c0",
+  "week": 16,
+  "run_id": "52938583143",
+  "score_revision": "d1406a8eab0f01bb420c547cf56ed14bb2e19d6ea077fac5cb71bc5c3ae17e89",
   "ext_pr": [],
   "all_play": [
     {
-      "franchise_id": "0007",
-      "franchise": "Green Bay Packers",
-      "old_wins": 24,
-      "new_wins": 23,
-      "score_corrected": false
-    },
-    {
-      "franchise_id": "0016",
-      "franchise": "Seattle Seahawks",
+      "franchise_id": "0003",
+      "franchise": "Philadelphia Eagles",
       "old_wins": 23,
       "new_wins": 24,
       "score_corrected": true
     },
     {
-      "franchise_id": "0017",
-      "franchise": "Buffalo Bills",
-      "old_wins": 26,
-      "new_wins": 27,
+      "franchise_id": "0006",
+      "franchise": "Detroit Lions",
+      "old_wins": 27,
+      "new_wins": 28,
       "score_corrected": true
+    },
+    {
+      "franchise_id": "0010",
+      "franchise": "Carolina Panthers",
+      "old_wins": 24,
+      "new_wins": 23,
+      "score_corrected": false
+    },
+    {
+      "franchise_id": "0018",
+      "franchise": "Miami Dolphins",
+      "old_wins": 4,
+      "new_wins": 5,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0023",
+      "franchise": "Cleveland Browns",
+      "old_wins": 5,
+      "new_wins": 4,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0025",
+      "franchise": "Houston Texans",
+      "old_wins": 28,
+      "new_wins": 27,
+      "score_corrected": false
     },
     {
       "franchise_id": "0028",
       "franchise": "Tennessee Titans",
-      "old_wins": 27,
-      "new_wins": 26,
+      "old_wins": 10.5,
+      "new_wins": 10,
+      "score_corrected": true
+    },
+    {
+      "franchise_id": "0030",
+      "franchise": "Kansas City Chiefs",
+      "old_wins": 10.5,
+      "new_wins": 11,
       "score_corrected": false
     }
   ],

@@ -2,10 +2,10 @@
   "league": "FAFL",
   "season": 2026,
   "through_week": 16,
-  "run_id": "52468267821",
+  "run_id": "52938583143",
   "status": "success",
-  "verified_at": "2026-12-29T07:08:58.331192+00:00",
-  "source_sha256": "6079fb3ba829c23ee3a5e8fc4871db1ea132dbe7ca7dc23283c050fddb3bce77",
+  "verified_at": "2026-12-31T09:31:53.102751+00:00",
+  "source_sha256": "63132dd1d9bba74f69cc09fafcdff0652b25757f64b9d3cfe2689ebfc10d51eb",
   "awards": {
     "Week 1": [
       "WAS",

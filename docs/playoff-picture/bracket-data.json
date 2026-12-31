@@ -45,7 +45,7 @@
           "points": 236.6,
           "aggregate": 236.6,
           "bankedPoints": 0,
-          "odds": 70.67492442840431
+          "odds": 70.67492442840427
         },
         {
           "name": "New York Giants",
@@ -59,7 +59,7 @@
           "points": 172.4,
           "aggregate": 172.4,
           "bankedPoints": 0,
-          "odds": 29.325075571595626
+          "odds": 29.325075571595654
         }
       ],
       "remainingWeeks": 2,
@@ -83,7 +83,7 @@
           "points": 216.2,
           "aggregate": 216.2,
           "bankedPoints": 0,
-          "odds": 53.258373901563736
+          "odds": 53.25837390156375
         },
         {
           "name": "Dallas Cowboys",
@@ -97,7 +97,7 @@
           "points": 197.5,
           "aggregate": 197.5,
           "bankedPoints": 0,
-          "odds": 46.74162609843631
+          "odds": 46.74162609843627
         }
       ],
       "remainingWeeks": 2,
@@ -121,7 +121,7 @@
           "points": 166.5,
           "aggregate": 166.5,
           "bankedPoints": 0,
-          "odds": 55.194205007482275
+          "odds": 55.19420500748238
         },
         {
           "name": "Carolina Panthers",
@@ -135,7 +135,7 @@
           "points": 174.9,
           "aggregate": 174.9,
           "bankedPoints": 0,
-          "odds": 44.80579499251767
+          "odds": 44.8057949925176
         }
       ],
       "remainingWeeks": 2,
@@ -365,7 +365,7 @@
           "points": 213.2,
           "aggregate": 213.2,
           "bankedPoints": 0,
-          "odds": 64.49898047880482
+          "odds": 64.498980478805
         },
         {
           "name": "Houston Texans",
@@ -379,7 +379,7 @@
           "points": 196.5,
           "aggregate": 196.5,
           "bankedPoints": 0,
-          "odds": 35.50101952119509
+          "odds": 35.50101952119491
         }
       ],
       "remainingWeeks": 2,
@@ -417,7 +417,7 @@
           "points": 228.1,
           "aggregate": 228.1,
           "bankedPoints": 0,
-          "odds": 30.68556243842833
+          "odds": 30.685562438428338
         }
       ],
       "remainingWeeks": 2,
@@ -441,7 +441,7 @@
           "points": 216.5,
           "aggregate": 216.5,
           "bankedPoints": 0,
-          "odds": 46.466043953774246
+          "odds": 46.466043953774054
         },
         {
           "name": "Los Angeles Chargers",
@@ -455,7 +455,7 @@
           "points": 184.7,
           "aggregate": 184.7,
           "bankedPoints": 0,
-          "odds": 53.533956046225626
+          "odds": 53.533956046225875
         }
       ],
       "remainingWeeks": 2,
@@ -1377,7 +1377,7 @@
           "points": 165.9,
           "aggregate": 165.9,
           "bankedPoints": 0,
-          "odds": 50.52327178908731
+          "odds": 50.523271789087296
         },
         {
           "name": "Dallas Cowboys",
@@ -1391,7 +1391,7 @@
           "points": 177.6,
           "aggregate": 177.6,
           "bankedPoints": 0,
-          "odds": 29.825003688503532
+          "odds": 29.82500368850352
         },
         {
           "name": "New York Giants",
@@ -1405,7 +1405,7 @@
           "points": 154.5,
           "aggregate": 154.5,
           "bankedPoints": 0,
-          "odds": 19.65172452240925
+          "odds": 19.651724522409143
         }
       ],
       "remainingWeeks": 2,
@@ -1687,7 +1687,7 @@
           "points": 226.7,
           "aggregate": 226.7,
           "bankedPoints": 0,
-          "odds": 54.59404071439653
+          "odds": 54.5940407143965
         },
         {
           "name": "Baltimore Ravens",
@@ -1701,7 +1701,7 @@
           "points": 177.9,
           "aggregate": 177.9,
           "bankedPoints": 0,
-          "odds": 25.727105887098713
+          "odds": 25.727105887098723
         },
         {
           "name": "Houston Texans",
@@ -1715,7 +1715,7 @@
           "points": 269.3,
           "aggregate": 269.3,
           "bankedPoints": 0,
-          "odds": 19.678853398504913
+          "odds": 19.678853398504934
         }
       ],
       "remainingWeeks": 2,
@@ -1932,8 +1932,8 @@
           "allPlayRecord": "349-114-2",
           "allPlayPct": 75.26881720430107,
           "elo": 1655.491818731085,
-          "points": 207.4,
-          "aggregate": 207.4,
+          "points": 211.4,
+          "aggregate": 211.4,
           "bankedPoints": 0,
           "odds": 61.724557533894256
         }
@@ -1956,8 +1956,8 @@
           "allPlayRecord": "364-101",
           "allPlayPct": 78.27956989247312,
           "elo": 1672.210404680421,
-          "points": 166.4,
-          "aggregate": 166.4,
+          "points": 166.2,
+          "aggregate": 166.2,
           "bankedPoints": 0,
           "odds": 69.03293419452477
         },
@@ -2138,8 +2138,8 @@
           "allPlayRecord": "200-265",
           "allPlayPct": 43.01075268817204,
           "elo": 1477.7346064096614,
-          "points": 169.5,
-          "aggregate": 169.5,
+          "points": 171.5,
+          "aggregate": 171.5,
           "bankedPoints": 0,
           "odds": 44.59494782804998
         },
@@ -2176,8 +2176,8 @@
           "allPlayRecord": "217-248",
           "allPlayPct": 46.666666666666664,
           "elo": 1508.561615168034,
-          "points": 216.7,
-          "aggregate": 216.7,
+          "points": 218.2,
+          "aggregate": 218.2,
           "bankedPoints": 0,
           "odds": 48.83543785043771
         },
@@ -2204,8 +2204,8 @@
           "allPlayRecord": "129-336",
           "allPlayPct": 27.741935483870968,
           "elo": 1363.5997285228443,
-          "points": 255.5,
-          "aggregate": 255.5,
+          "points": 255.0,
+          "aggregate": 255.0,
           "bankedPoints": 0,
           "odds": 21.199731927526937
         }
@@ -2228,8 +2228,8 @@
           "allPlayRecord": "275-189-1",
           "allPlayPct": 59.24731182795699,
           "elo": 1583.804986868238,
-          "points": 150.2,
-          "aggregate": 150.2,
+          "points": 151.2,
+          "aggregate": 151.2,
           "bankedPoints": 0,
           "odds": 48.046189645492966
         },
@@ -2304,8 +2304,8 @@
           "allPlayRecord": "290-174-1",
           "allPlayPct": 62.473118279569896,
           "elo": 1603.5589402945416,
-          "points": 213.4,
-          "aggregate": 440.1,
+          "points": 212.2,
+          "aggregate": 438.9,
           "bankedPoints": 226.7,
           "odds": 30.092796945131155
         },
@@ -2356,8 +2356,8 @@
           "allPlayRecord": "252-212-1",
           "allPlayPct": 54.3010752688172,
           "elo": 1542.5150722374499,
-          "points": 154.8,
-          "aggregate": 154.8,
+          "points": 160.8,
+          "aggregate": 160.8,
           "bankedPoints": 0,
           "odds": 58.527419381879
         },
@@ -2370,8 +2370,8 @@
           "allPlayRecord": "241-224",
           "allPlayPct": 51.82795698924731,
           "elo": 1482.6757460846677,
-          "points": 180.2,
-          "aggregate": 180.2,
+          "points": 179.7,
+          "aggregate": 179.7,
           "bankedPoints": 0,
           "odds": 41.472580618121
         }
@@ -2410,8 +2410,8 @@
           "allPlayRecord": "199-266",
           "allPlayPct": 42.795698924731184,
           "elo": 1442.9179650152648,
-          "points": 193.0,
-          "aggregate": 193.0,
+          "points": 194.5,
+          "aggregate": 194.5,
           "bankedPoints": 0,
           "odds": 51.04332852709721
         },
@@ -2462,8 +2462,8 @@
           "allPlayRecord": "202-263",
           "allPlayPct": 43.44086021505376,
           "elo": 1469.9056799305783,
-          "points": 157.1,
-          "aggregate": 157.1,
+          "points": 156.1,
+          "aggregate": 156.1,
           "bankedPoints": 0,
           "odds": 59.49522651894562
         }
@@ -2586,11 +2586,11 @@
           "record": "9-12",
           "allPlayRecord": "267-228-1",
           "allPlayPct": 53.931451612903224,
-          "elo": 1597.0983411059713,
+          "elo": 1593.6419790226732,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 64.41280018428124
+          "odds": 63.955423793023755
         },
         {
           "name": "Seattle Seahawks",
@@ -2604,7 +2604,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 35.58719981571877
+          "odds": 36.044576206976245
         }
       ],
       "remainingWeeks": 1,
@@ -2674,8 +2674,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
           "seed": 10,
           "record": "8-12",
-          "allPlayRecord": "244-252",
-          "allPlayPct": 49.193548387096776,
+          "allPlayRecord": "245-251",
+          "allPlayPct": 49.395161290322584,
           "elo": 1546.949990239953,
           "points": null,
           "aggregate": null,
@@ -2712,8 +2712,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
           "seed": 9,
           "record": "8-12-1",
-          "allPlayRecord": "251-244-1",
-          "allPlayPct": 50.70564516129033,
+          "allPlayRecord": "251-245",
+          "allPlayPct": 50.60483870967742,
           "elo": 1459.3230961906347,
           "points": null,
           "aggregate": null,
@@ -2761,8 +2761,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
           "seed": 8,
           "record": "11-10",
-          "allPlayRecord": "256-239-1",
-          "allPlayPct": 51.71370967741935,
+          "allPlayRecord": "257-238-1",
+          "allPlayPct": 51.91532258064516,
           "elo": 1496.2808798941774,
           "points": null,
           "aggregate": null,
@@ -2801,11 +2801,11 @@
           "record": "8-13",
           "allPlayRecord": "216-280",
           "allPlayPct": 43.54838709677419,
-          "elo": 1446.281484199976,
+          "elo": 1449.7378462832742,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 57.42660875058194
+          "odds": 57.91231175276425
         },
         {
           "name": "Cincinnati Bengals",
@@ -2819,7 +2819,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 42.57339124941806
+          "odds": 42.08768824723573
         }
       ],
       "remainingWeeks": 1,
@@ -2837,8 +2837,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
           "seed": 12,
           "record": "10-11",
-          "allPlayRecord": "207-289",
-          "allPlayPct": 41.733870967741936,
+          "allPlayRecord": "206-290",
+          "allPlayPct": 41.53225806451613,
           "elo": 1438.1164894891253,
           "points": null,
           "aggregate": null,
@@ -2865,8 +2865,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
           "seed": 15,
           "record": "4-15",
-          "allPlayRecord": "175-319-2",
-          "allPlayPct": 35.483870967741936,
+          "allPlayRecord": "176-319-1",
+          "allPlayPct": 35.58467741935484,
           "elo": 1441.1470057216097,
           "points": null,
           "aggregate": null,
@@ -2884,18 +2884,18 @@
       "title": "Super Bowl",
       "teams": [
         {
-          "name": "Carolina Panthers",
-          "abbrev": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-          "seed": 4,
-          "record": "17-3-1",
-          "allPlayRecord": "299-197",
-          "allPlayPct": 60.28225806451613,
-          "elo": 1597.846642531463,
+          "name": "Philadelphia Eagles",
+          "abbrev": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+          "seed": 1,
+          "record": "16-5",
+          "allPlayRecord": "373-121-2",
+          "allPlayPct": 75.40322580645162,
+          "elo": 1669.4297610750073,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 54.380801409791005
+          "odds": 64.28482842253237
         },
         {
           "name": "Los Angeles Chargers",
@@ -2909,7 +2909,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 45.619198590209
+          "odds": 35.71517157746762
         }
       ],
       "remainingWeeks": 1,
@@ -2922,18 +2922,18 @@
       "title": "Bragging Rights Game 2",
       "teams": [
         {
-          "name": "Philadelphia Eagles",
-          "abbrev": "PHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "seed": 1,
-          "record": "15-6",
-          "allPlayRecord": "372-122-2",
-          "allPlayPct": 75.20161290322581,
-          "elo": 1662.517036908411,
+          "name": "Carolina Panthers",
+          "abbrev": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+          "seed": 4,
+          "record": "16-4-1",
+          "allPlayRecord": "298-198",
+          "allPlayPct": 60.08064516129033,
+          "elo": 1594.3902804481647,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 68.86979980989325
+          "odds": 59.91369158124503
         },
         {
           "name": "Buffalo Bills",
@@ -2947,7 +2947,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 31.130200190106756
+          "odds": 40.08630841875496
         }
       ],
       "remainingWeeks": 1,
@@ -3043,11 +3043,11 @@
           "record": "12-8",
           "allPlayRecord": "284-212",
           "allPlayPct": 57.25806451612904,
-          "elo": 1513.1224263155136,
+          "elo": 1509.6660642322154,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 44.754391856897605
+          "odds": 44.26298523435103
         },
         {
           "name": "Houston Texans",
@@ -3055,13 +3055,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "seed": 6,
           "record": "11-9-1",
-          "allPlayRecord": "269-227",
-          "allPlayPct": 54.233870967741936,
+          "allPlayRecord": "268-228",
+          "allPlayPct": 54.03225806451613,
           "elo": 1549.7072657288647,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 55.24560814310239
+          "odds": 55.73701476564897
         }
       ],
       "remainingWeeks": 1,
@@ -3187,7 +3187,7 @@
           "points": 236.6,
           "aggregate": 236.6,
           "bankedPoints": 0,
-          "odds": 70.67492442840431
+          "odds": 70.67492442840427
         },
         {
           "name": "New York Giants",
@@ -3201,7 +3201,7 @@
           "points": 172.4,
           "aggregate": 172.4,
           "bankedPoints": 0,
-          "odds": 29.325075571595626
+          "odds": 29.325075571595654
         }
       ],
       "remainingWeeks": 2,
@@ -3225,7 +3225,7 @@
           "points": 216.2,
           "aggregate": 216.2,
           "bankedPoints": 0,
-          "odds": 53.258373901563736
+          "odds": 53.25837390156375
         },
         {
           "name": "Dallas Cowboys",
@@ -3239,7 +3239,7 @@
           "points": 197.5,
           "aggregate": 197.5,
           "bankedPoints": 0,
-          "odds": 46.74162609843631
+          "odds": 46.74162609843627
         }
       ],
       "remainingWeeks": 2,
@@ -3263,7 +3263,7 @@
           "points": 166.5,
           "aggregate": 166.5,
           "bankedPoints": 0,
-          "odds": 55.194205007482275
+          "odds": 55.19420500748238
         },
         {
           "name": "Carolina Panthers",
@@ -3277,7 +3277,7 @@
           "points": 174.9,
           "aggregate": 174.9,
           "bankedPoints": 0,
-          "odds": 44.80579499251767
+          "odds": 44.8057949925176
         }
       ],
       "remainingWeeks": 2,
@@ -3507,7 +3507,7 @@
           "points": 213.2,
           "aggregate": 213.2,
           "bankedPoints": 0,
-          "odds": 64.49898047880482
+          "odds": 64.498980478805
         },
         {
           "name": "Houston Texans",
@@ -3521,7 +3521,7 @@
           "points": 196.5,
           "aggregate": 196.5,
           "bankedPoints": 0,
-          "odds": 35.50101952119509
+          "odds": 35.50101952119491
         }
       ],
       "remainingWeeks": 2,
@@ -3559,7 +3559,7 @@
           "points": 228.1,
           "aggregate": 228.1,
           "bankedPoints": 0,
-          "odds": 30.68556243842833
+          "odds": 30.685562438428338
         }
       ],
       "remainingWeeks": 2,
@@ -3583,7 +3583,7 @@
           "points": 216.5,
           "aggregate": 216.5,
           "bankedPoints": 0,
-          "odds": 46.466043953774246
+          "odds": 46.466043953774054
         },
         {
           "name": "Los Angeles Chargers",
@@ -3597,7 +3597,7 @@
           "points": 184.7,
           "aggregate": 184.7,
           "bankedPoints": 0,
-          "odds": 53.533956046225626
+          "odds": 53.533956046225875
         }
       ],
       "remainingWeeks": 2,
@@ -4519,7 +4519,7 @@
           "points": 165.9,
           "aggregate": 165.9,
           "bankedPoints": 0,
-          "odds": 50.52327178908731
+          "odds": 50.523271789087296
         },
         {
           "name": "Dallas Cowboys",
@@ -4533,7 +4533,7 @@
           "points": 177.6,
           "aggregate": 177.6,
           "bankedPoints": 0,
-          "odds": 29.825003688503532
+          "odds": 29.82500368850352
         },
         {
           "name": "New York Giants",
@@ -4547,7 +4547,7 @@
           "points": 154.5,
           "aggregate": 154.5,
           "bankedPoints": 0,
-          "odds": 19.65172452240925
+          "odds": 19.651724522409143
         }
       ],
       "remainingWeeks": 2,
@@ -4829,7 +4829,7 @@
           "points": 226.7,
           "aggregate": 226.7,
           "bankedPoints": 0,
-          "odds": 54.59404071439653
+          "odds": 54.5940407143965
         },
         {
           "name": "Baltimore Ravens",
@@ -4843,7 +4843,7 @@
           "points": 177.9,
           "aggregate": 177.9,
           "bankedPoints": 0,
-          "odds": 25.727105887098713
+          "odds": 25.727105887098723
         },
         {
           "name": "Houston Texans",
@@ -4857,7 +4857,7 @@
           "points": 269.3,
           "aggregate": 269.3,
           "bankedPoints": 0,
-          "odds": 19.678853398504913
+          "odds": 19.678853398504934
         }
       ],
       "remainingWeeks": 2,
@@ -5074,8 +5074,8 @@
           "allPlayRecord": "349-114-2",
           "allPlayPct": 75.26881720430107,
           "elo": 1655.491818731085,
-          "points": 207.4,
-          "aggregate": 207.4,
+          "points": 211.4,
+          "aggregate": 211.4,
           "bankedPoints": 0,
           "odds": 61.724557533894256
         }
@@ -5098,8 +5098,8 @@
           "allPlayRecord": "364-101",
           "allPlayPct": 78.27956989247312,
           "elo": 1672.210404680421,
-          "points": 166.4,
-          "aggregate": 166.4,
+          "points": 166.2,
+          "aggregate": 166.2,
           "bankedPoints": 0,
           "odds": 69.03293419452477
         },
@@ -5280,8 +5280,8 @@
           "allPlayRecord": "200-265",
           "allPlayPct": 43.01075268817204,
           "elo": 1477.7346064096614,
-          "points": 169.5,
-          "aggregate": 169.5,
+          "points": 171.5,
+          "aggregate": 171.5,
           "bankedPoints": 0,
           "odds": 44.59494782804998
         },
@@ -5318,8 +5318,8 @@
           "allPlayRecord": "217-248",
           "allPlayPct": 46.666666666666664,
           "elo": 1508.561615168034,
-          "points": 216.7,
-          "aggregate": 216.7,
+          "points": 218.2,
+          "aggregate": 218.2,
           "bankedPoints": 0,
           "odds": 48.83543785043771
         },
@@ -5346,8 +5346,8 @@
           "allPlayRecord": "129-336",
           "allPlayPct": 27.741935483870968,
           "elo": 1363.5997285228443,
-          "points": 255.5,
-          "aggregate": 255.5,
+          "points": 255.0,
+          "aggregate": 255.0,
           "bankedPoints": 0,
           "odds": 21.199731927526937
         }
@@ -5370,8 +5370,8 @@
           "allPlayRecord": "275-189-1",
           "allPlayPct": 59.24731182795699,
           "elo": 1583.804986868238,
-          "points": 150.2,
-          "aggregate": 150.2,
+          "points": 151.2,
+          "aggregate": 151.2,
           "bankedPoints": 0,
           "odds": 48.046189645492966
         },
@@ -5446,8 +5446,8 @@
           "allPlayRecord": "290-174-1",
           "allPlayPct": 62.473118279569896,
           "elo": 1603.5589402945416,
-          "points": 213.4,
-          "aggregate": 440.1,
+          "points": 212.2,
+          "aggregate": 438.9,
           "bankedPoints": 226.7,
           "odds": 30.092796945131155
         },
@@ -5498,8 +5498,8 @@
           "allPlayRecord": "252-212-1",
           "allPlayPct": 54.3010752688172,
           "elo": 1542.5150722374499,
-          "points": 154.8,
-          "aggregate": 154.8,
+          "points": 160.8,
+          "aggregate": 160.8,
           "bankedPoints": 0,
           "odds": 58.527419381879
         },
@@ -5512,8 +5512,8 @@
           "allPlayRecord": "241-224",
           "allPlayPct": 51.82795698924731,
           "elo": 1482.6757460846677,
-          "points": 180.2,
-          "aggregate": 180.2,
+          "points": 179.7,
+          "aggregate": 179.7,
           "bankedPoints": 0,
           "odds": 41.472580618121
         }
@@ -5552,8 +5552,8 @@
           "allPlayRecord": "199-266",
           "allPlayPct": 42.795698924731184,
           "elo": 1442.9179650152648,
-          "points": 193.0,
-          "aggregate": 193.0,
+          "points": 194.5,
+          "aggregate": 194.5,
           "bankedPoints": 0,
           "odds": 51.04332852709721
         },
@@ -5604,8 +5604,8 @@
           "allPlayRecord": "202-263",
           "allPlayPct": 43.44086021505376,
           "elo": 1469.9056799305783,
-          "points": 157.1,
-          "aggregate": 157.1,
+          "points": 156.1,
+          "aggregate": 156.1,
           "bankedPoints": 0,
           "odds": 59.49522651894562
         }
@@ -5728,11 +5728,11 @@
           "record": "9-12",
           "allPlayRecord": "267-228-1",
           "allPlayPct": 53.931451612903224,
-          "elo": 1597.0983411059713,
+          "elo": 1593.6419790226732,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 64.41280018428124
+          "odds": 63.955423793023755
         },
         {
           "name": "Seattle Seahawks",
@@ -5746,7 +5746,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 35.58719981571877
+          "odds": 36.044576206976245
         }
       ],
       "remainingWeeks": 1,
@@ -5816,8 +5816,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
           "seed": 10,
           "record": "8-12",
-          "allPlayRecord": "244-252",
-          "allPlayPct": 49.193548387096776,
+          "allPlayRecord": "245-251",
+          "allPlayPct": 49.395161290322584,
           "elo": 1546.949990239953,
           "points": null,
           "aggregate": null,
@@ -5854,8 +5854,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
           "seed": 9,
           "record": "8-12-1",
-          "allPlayRecord": "251-244-1",
-          "allPlayPct": 50.70564516129033,
+          "allPlayRecord": "251-245",
+          "allPlayPct": 50.60483870967742,
           "elo": 1459.3230961906347,
           "points": null,
           "aggregate": null,
@@ -5903,8 +5903,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
           "seed": 8,
           "record": "11-10",
-          "allPlayRecord": "256-239-1",
-          "allPlayPct": 51.71370967741935,
+          "allPlayRecord": "257-238-1",
+          "allPlayPct": 51.91532258064516,
           "elo": 1496.2808798941774,
           "points": null,
           "aggregate": null,
@@ -5943,11 +5943,11 @@
           "record": "8-13",
           "allPlayRecord": "216-280",
           "allPlayPct": 43.54838709677419,
-          "elo": 1446.281484199976,
+          "elo": 1449.7378462832742,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 57.42660875058194
+          "odds": 57.91231175276425
         },
         {
           "name": "Cincinnati Bengals",
@@ -5961,7 +5961,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 42.57339124941806
+          "odds": 42.08768824723573
         }
       ],
       "remainingWeeks": 1,
@@ -5979,8 +5979,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
           "seed": 12,
           "record": "10-11",
-          "allPlayRecord": "207-289",
-          "allPlayPct": 41.733870967741936,
+          "allPlayRecord": "206-290",
+          "allPlayPct": 41.53225806451613,
           "elo": 1438.1164894891253,
           "points": null,
           "aggregate": null,
@@ -6007,8 +6007,8 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
           "seed": 15,
           "record": "4-15",
-          "allPlayRecord": "175-319-2",
-          "allPlayPct": 35.483870967741936,
+          "allPlayRecord": "176-319-1",
+          "allPlayPct": 35.58467741935484,
           "elo": 1441.1470057216097,
           "points": null,
           "aggregate": null,
@@ -6026,18 +6026,18 @@
       "title": "Super Bowl",
       "teams": [
         {
-          "name": "Carolina Panthers",
-          "abbrev": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-          "seed": 4,
-          "record": "17-3-1",
-          "allPlayRecord": "299-197",
-          "allPlayPct": 60.28225806451613,
-          "elo": 1597.846642531463,
+          "name": "Philadelphia Eagles",
+          "abbrev": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+          "seed": 1,
+          "record": "16-5",
+          "allPlayRecord": "373-121-2",
+          "allPlayPct": 75.40322580645162,
+          "elo": 1669.4297610750073,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 54.380801409791005
+          "odds": 64.28482842253237
         },
         {
           "name": "Los Angeles Chargers",
@@ -6051,7 +6051,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 45.619198590209
+          "odds": 35.71517157746762
         }
       ],
       "remainingWeeks": 1,
@@ -6064,18 +6064,18 @@
       "title": "Bragging Rights Game 2",
       "teams": [
         {
-          "name": "Philadelphia Eagles",
-          "abbrev": "PHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "seed": 1,
-          "record": "15-6",
-          "allPlayRecord": "372-122-2",
-          "allPlayPct": 75.20161290322581,
-          "elo": 1662.517036908411,
+          "name": "Carolina Panthers",
+          "abbrev": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+          "seed": 4,
+          "record": "16-4-1",
+          "allPlayRecord": "298-198",
+          "allPlayPct": 60.08064516129033,
+          "elo": 1594.3902804481647,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 68.86979980989325
+          "odds": 59.91369158124503
         },
         {
           "name": "Buffalo Bills",
@@ -6089,7 +6089,7 @@
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 31.130200190106756
+          "odds": 40.08630841875496
         }
       ],
       "remainingWeeks": 1,
@@ -6185,11 +6185,11 @@
           "record": "12-8",
           "allPlayRecord": "284-212",
           "allPlayPct": 57.25806451612904,
-          "elo": 1513.1224263155136,
+          "elo": 1509.6660642322154,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 44.754391856897605
+          "odds": 44.26298523435103
         },
         {
           "name": "Houston Texans",
@@ -6197,13 +6197,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "seed": 6,
           "record": "11-9-1",
-          "allPlayRecord": "269-227",
-          "allPlayPct": 54.233870967741936,
+          "allPlayRecord": "268-228",
+          "allPlayPct": 54.03225806451613,
           "elo": 1549.7072657288647,
           "points": null,
           "aggregate": null,
           "bankedPoints": 0,
-          "odds": 55.24560814310239
+          "odds": 55.73701476564897
         }
       ],
       "remainingWeeks": 1,
