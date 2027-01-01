@@ -8,6 +8,19 @@ import quarterly_bonus as shared
 from bonus_outlook_archive import DESCRIPTIONS,observed_weeks,merge_outlooks,preserve_playoff_pages
 from datetime import datetime,timezone
 
+def earlier_scores_changed(previous, observed, last):
+    # The playoff builder recalculates reconstructed prior forecasts.
+    # Recompute the matching Bonus outlooks when their scores changed.
+    through = min(last - 1, int(previous['through_week']))
+    if through < 1:
+        return False
+    saved = previous.get('observations',{}).get(str(through),{})
+    def inputs(rows):
+        return {r['id']:(round(r['points'],4),round(r['potential'],4)) for r in rows}
+    return any(inputs(saved.get(str(w),[])) != inputs(observed[str(w)])
+               for w in range(1, through+1))
+
+
 def build(league,root,out,N=shared.DEFAULT_SIMULATIONS,current_week_only=False):
     previous_path=out/'snapshots.json'
     previous=json.loads(previous_path.read_text(encoding='utf8')) if previous_path.exists() else None
@@ -38,6 +51,9 @@ def build(league,root,out,N=shared.DEFAULT_SIMULATIONS,current_week_only=False):
     names={str(t.get('franchise_id',t.get('id'))).zfill(4):html.unescape(t.get('name','Team')) for t in meta}
     teams={str(t.get('franchise_id',t.get('id'))).zfill(4):t for t in meta}
     stamp=datetime.now(timezone.utc).isoformat()
+    observed=observed_weeks(ids,s,p)
+    if current_week_only and previous and earlier_scores_changed(previous,observed,last):
+        current_week_only=False
     if current_week_only:
         if not previous or previous.get('league')!=league or previous.get('season')!=season:
             raise ValueError('Current-week correction requires a matching published Bonus Games snapshot')
@@ -46,7 +62,6 @@ def build(league,root,out,N=shared.DEFAULT_SIMULATIONS,current_week_only=False):
         for key in ('weeks','cutoffs','models','observations','outlooks'):payload.setdefault(key,{})
     else:
         payload=dict(league=league,season=season,through_week=last,status=source.get('status',source.get('score_status','unknown')),updated_at=stamp,simulations=N,weeks={},cutoffs={},models={})
-    observed=observed_weeks(ids,s,p)
     if not current_week_only:
         payload['observations']={}
         payload['outlooks']={}
