@@ -374,6 +374,8 @@ class Collector:
         timeouts = self.read_timeouts + (25, 25) if historical else self.read_timeouts
         for attempt,timeout in enumerate(timeouts):
             try:
+                if attempt == 0 and kind == 'players' and extra == '&DETAILS=1' and ttl > 0:
+                    timeout = getattr(self, 'directory_timeout', timeout)
                 with guarded_open(urllib.request.urlopen, req,timeout=timeout) as response:data=json.load(response)
                 break
             except (OSError,IncompleteRead,json.JSONDecodeError) as error:
