@@ -5,6 +5,7 @@ else:
     from mfl_budget import guarded_open
 import argparse,json,html,os,time,urllib.request
 from datetime import date,datetime,timedelta,timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from nfl_teams import provider_team
 import numpy as np
@@ -335,7 +336,7 @@ def render(data,week,status,n_sims,updated,through_week=None,write_index=True):
  def outlook_label(w):return f'Week {w+1} Outlook'
  options=''.join(f'<option value="week-{w+1:02}.html"'+(' selected' if w==week else '')+f'>{outlook_label(w)}</option>' for w in range(through_week,0,-1))
  dropdown=f'<div class="fafl-outlook-nav"><select aria-label="Weekly outlook" onchange="location.href=this.value">{options}</select></div>'
- replacements={'__GM_PROFILES__':json.dumps(profiles,allow_nan=False).replace('</','<\\/'),'__DATA__':json.dumps(data,allow_nan=False).replace('</','<\\/'),'__DRAFT__':json.dumps(draft,allow_nan=False).replace('</','<\\/'),'__SHIELD__':'https://www43.myfantasyleague.com/fflnetdynamic2019/22686_league_logo.jpg','__SEASON__':str(SEASON),'__HEADING__':outlook_label(week),'__WEEK__':str(week),'__STATUS__':status.lower(),'__SIMS__':f'{n_sims:,}','__TRAINING__':'2021–2025','__UPDATED__':updated,'__DROPDOWN__':dropdown,'__FULL_FILE__':f'week-{week+1:02}.csv'}
+ replacements={'__GM_PROFILES__':json.dumps(profiles,allow_nan=False).replace('</','<\\/'),'__DATA__':json.dumps(data,allow_nan=False).replace('</','<\\/'),'__DRAFT__':json.dumps(draft,allow_nan=False).replace('</','<\\/'),'__SHIELD__':'https://www43.myfantasyleague.com/fflnetdynamic2019/22686_league_logo.jpg','__SEASON__':str(SEASON),'__HEADING__':outlook_label(week),'__WEEK__':str(week),'__STATUS__':status.lower(),'__SIMS__':f'{n_sims:,}','__TRAINING__':'2021–2025','__UPDATED__':datetime.strptime(updated,'%Y-%m-%d %H:%M UTC').replace(tzinfo=timezone.utc).astimezone(ZoneInfo('America/New_York')).strftime('%Y-%m-%d %I:%M %p %Z') if updated.endswith(' UTC') else updated,'__DROPDOWN__':dropdown,'__FULL_FILE__':f'week-{week+1:02}.csv'}
  for k,v in replacements.items():template=template.replace(k,v)
  page='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="clinch-method" content="score-coupled-clinch-v1-real"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FAFL Playoff Picture</title><style>:root{color-scheme:light dark}body{margin:0;padding:12px;background:light-dark(#f5f7fa,#151c25)}#fafl-playoff-design{max-width:1100px;margin:auto}a{color:light-dark(#235789,#89bce8)}</style></head><body>'+template+'</body></html>'
  filenames=[f'week-{week+1:02}.html']+(['index.html'] if write_index else [])
