@@ -215,7 +215,7 @@ def build(league,root,payload=None):
         final=week<=through
         saved=out/f'week-{week:02}.json'
         existing=json.loads(saved.read_text(encoding='utf8')) if saved.exists() else {}
-        if week<through and existing.get('final') and existing.get('season')==season and existing.get('modelId')==model['id'] and existing.get('lineupSchema')==5:
+        if week<through and (week<11 or os.getenv('RECONCILE_W11')!='true') and existing.get('final') and existing.get('season')==season and existing.get('modelId')==model['id'] and existing.get('lineupSchema')==5:
             # Older published results are stable; always refresh the latest
             # completed week for Thursday corrections and the upcoming week.
             scores=collector.get('playerScores',f'&W={week}&COUNT=10000',ttl=300)
